@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-02T04:37:17.799514+00:00",
+  "updated_at_utc": "2026-12-03T09:10:16.678665+00:00",
   "football_data_downloaded": 1,
   "football_data_reused": 33,
   "fixture_feed_available": true,
@@ -7,6 +7,7 @@
   "pinnacle_status": "ok:9",
   "espn_status": "ok:309",
   "failures": [
+    "fixture_feed: HTTPSConnectionPool(host='fixturedownload.azurewebsites.net', port=443): Read timed out. (read timeout=60)",
     "football_data_weekly_fixtures: no N1 rows"
   ],
   "injury_status": "unavailable:ValueError:Transfermarkt injury table was not found",
@@ -15,7 +16,7 @@
   "suspension_rows": 2,
   "current_squad_status": "unavailable:ValueError:Transfermarkt Eredivisie club table was not found",
   "current_squad_rows": 511,
-  "injury_updated_at_utc": "2026-12-02T04:37:31.685401+00:00",
+  "injury_updated_at_utc": "2026-12-03T09:10:30.604827+00:00",
   "espn_result_check": "ok",
   "espn_completed_rows": 126,
   "espn_results_compared": 126,
