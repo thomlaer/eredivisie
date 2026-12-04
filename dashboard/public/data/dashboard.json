@@ -1,45 +1,25 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-04T16:03:18+00:00",
+    "generated_at_utc": "2026-12-04T23:56:24+00:00",
     "season": "2026/27",
-    "historical_matches": 9862,
-    "latest_result": "2026-11-29",
+    "historical_matches": 9863,
+    "latest_result": "2026-12-04",
     "model_accuracy": 0.5392156862745098,
     "model_log_loss": 0.9764018501224698,
-    "current_season_accuracy": 0.4878048780487805,
-    "current_season_rows": 82,
+    "current_season_accuracy": 0.4819277108433735,
+    "current_season_rows": 83,
     "odds_weight": 1.0,
     "draw_multiplier": 1.3,
     "espn_status": "ok:309",
-    "injury_status": "ok:73",
-    "suspension_status": "ok:2",
-    "current_squad_status": "ok:511:18clubs:performance=ok:587:18clubs",
+    "injury_status": "unavailable:ValueError:Transfermarkt injury table was not found",
+    "suspension_status": "unavailable:ValueError:Transfermarkt suspension table was not found",
+    "current_squad_status": "unavailable:ValueError:Transfermarkt Eredivisie club table was not found",
     "absences_total": 74,
     "injuries_matched": 74,
     "injuries_unmatched": 0,
     "likely_starters_unavailable": 15
   },
   "upcoming": [
-    {
-      "match_key": "2026-12-04|telstar|fc groningen",
-      "match_number": 131,
-      "round": 15,
-      "date": "2026-12-04",
-      "kickoff_utc": "2026-12-04 19:00:00+00:00",
-      "venue": "Sportpark Schoonenberg",
-      "home_team": "Telstar",
-      "away_team": "FC Groningen",
-      "odds_source": "weekly_market_consensus",
-      "odds_home": 2.99,
-      "odds_draw": 3.69,
-      "odds_away": 2.13,
-      "predicted_outcome": "away_win",
-      "predicted_winner": "FC Groningen",
-      "prob_away_win": 0.40604502189929303,
-      "prob_draw": 0.3046988253764614,
-      "prob_home_win": 0.2892561527242455,
-      "probability_source": "market_calibrated"
-    },
     {
       "match_key": "2026-12-05|willem ii|feyenoord",
       "match_number": 128,
@@ -215,9 +195,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Utrecht",
-      "prob_away_win": 0.23861906615359718,
-      "prob_draw": 0.32420346015941487,
-      "prob_home_win": 0.43717747368698795,
+      "prob_away_win": 0.2327161584200991,
+      "prob_draw": 0.32204026200225583,
+      "prob_home_win": 0.4452435795776451,
       "probability_source": "xgboost"
     },
     {
@@ -235,9 +215,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Heerenveen",
-      "prob_away_win": 0.20445768600669037,
-      "prob_draw": 0.21138613778471865,
-      "prob_home_win": 0.584156176208591,
+      "prob_away_win": 0.20625818082323327,
+      "prob_draw": 0.20402159015211005,
+      "prob_home_win": 0.5897202290246567,
       "probability_source": "xgboost"
     },
     {
@@ -253,11 +233,11 @@
       "odds_home": null,
       "odds_draw": null,
       "odds_away": null,
-      "predicted_outcome": "away_win",
-      "predicted_winner": "Excelsior",
-      "prob_away_win": 0.3739226017743874,
-      "prob_draw": 0.2602224977112432,
-      "prob_home_win": 0.3658549005143694,
+      "predicted_outcome": "home_win",
+      "predicted_winner": "PEC Zwolle",
+      "prob_away_win": 0.3641815926085676,
+      "prob_draw": 0.2649231512171195,
+      "prob_home_win": 0.3708952561743129,
       "probability_source": "xgboost"
     },
     {
@@ -275,9 +255,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.034672770696374255,
-      "prob_draw": 0.07638877527930542,
-      "prob_home_win": 0.8889384540243204,
+      "prob_away_win": 0.03935764940508295,
+      "prob_draw": 0.07021564392266212,
+      "prob_home_win": 0.8904267066722549,
       "probability_source": "xgboost"
     },
     {
@@ -295,9 +275,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "ADO Den Haag",
-      "prob_away_win": 0.4351611095781211,
-      "prob_draw": 0.2363576707247155,
-      "prob_home_win": 0.3284812196971634,
+      "prob_away_win": 0.41762485688782797,
+      "prob_draw": 0.2431202698963513,
+      "prob_home_win": 0.3392548732158207,
       "probability_source": "xgboost"
     },
     {
@@ -315,9 +295,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Feyenoord",
-      "prob_away_win": 0.5026557463142611,
-      "prob_draw": 0.2640982800587635,
-      "prob_home_win": 0.23324597362697538,
+      "prob_away_win": 0.5101893124207505,
+      "prob_draw": 0.2551738016184694,
+      "prob_home_win": 0.23463688596078006,
       "probability_source": "xgboost"
     },
     {
@@ -335,9 +315,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "AZ",
-      "prob_away_win": 0.20125428412613355,
-      "prob_draw": 0.24592229645001282,
-      "prob_home_win": 0.5528234194238536,
+      "prob_away_win": 0.19949873745410465,
+      "prob_draw": 0.23969528583529445,
+      "prob_home_win": 0.560805976710601,
       "probability_source": "xgboost"
     },
     {
@@ -355,9 +335,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.14796091943444534,
-      "prob_draw": 0.26437656064989384,
-      "prob_home_win": 0.5876625199156608,
+      "prob_away_win": 0.1461298620654042,
+      "prob_draw": 0.2590340126650083,
+      "prob_home_win": 0.5948361252695875,
       "probability_source": "xgboost"
     },
     {
@@ -375,9 +355,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Telstar",
-      "prob_away_win": 0.16723116814686906,
-      "prob_draw": 0.27087938797110434,
-      "prob_home_win": 0.5618894438820266,
+      "prob_away_win": 0.16710772942745136,
+      "prob_draw": 0.29803482502243467,
+      "prob_home_win": 0.5348574455501139,
       "probability_source": "xgboost"
     },
     {
@@ -395,9 +375,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "AZ",
-      "prob_away_win": 0.5419484676902737,
-      "prob_draw": 0.20879516760935354,
-      "prob_home_win": 0.24925636470037277,
+      "prob_away_win": 0.5338414668491336,
+      "prob_draw": 0.20788676422484725,
+      "prob_home_win": 0.25827176892601916,
       "probability_source": "xgboost"
     },
     {
@@ -415,9 +395,9 @@
       "odds_away": null,
       "predicted_outcome": "draw",
       "predicted_winner": "Gelijk",
-      "prob_away_win": 0.34082708419431906,
-      "prob_draw": 0.3443015920310689,
-      "prob_home_win": 0.314871323774612,
+      "prob_away_win": 0.33206917078025194,
+      "prob_draw": 0.34904483820178756,
+      "prob_home_win": 0.3188859910179605,
       "probability_source": "xgboost"
     },
     {
@@ -435,9 +415,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Heerenveen",
-      "prob_away_win": 0.45144570615004453,
-      "prob_draw": 0.25770327869283516,
-      "prob_home_win": 0.29085101515712036,
+      "prob_away_win": 0.44076087355798915,
+      "prob_draw": 0.2650907827506684,
+      "prob_home_win": 0.29414834369134246,
       "probability_source": "xgboost"
     },
     {
@@ -455,9 +435,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "NEC",
-      "prob_away_win": 0.10005908329075494,
-      "prob_draw": 0.2330499309530683,
-      "prob_home_win": 0.6668909857561768,
+      "prob_away_win": 0.09733345744127465,
+      "prob_draw": 0.23879572579843264,
+      "prob_home_win": 0.6638708167602927,
       "probability_source": "xgboost"
     },
     {
@@ -475,9 +455,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Groningen",
-      "prob_away_win": 0.5944896086861684,
-      "prob_draw": 0.1675233321078174,
-      "prob_home_win": 0.23798705920601418,
+      "prob_away_win": 0.5644952912681895,
+      "prob_draw": 0.1953974546950353,
+      "prob_home_win": 0.24010725403677516,
       "probability_source": "xgboost"
     },
     {
@@ -495,9 +475,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.365931914069601,
-      "prob_draw": 0.31116360577451824,
-      "prob_home_win": 0.32290448015588075,
+      "prob_away_win": 0.354370230982797,
+      "prob_draw": 0.31272079625114707,
+      "prob_home_win": 0.3329089727660559,
       "probability_source": "xgboost"
     },
     {
@@ -515,9 +495,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.5884642545063443,
-      "prob_draw": 0.21912688805818242,
-      "prob_home_win": 0.19240885743547326,
+      "prob_away_win": 0.5797081165028963,
+      "prob_draw": 0.2225445897550457,
+      "prob_home_win": 0.197747293742058,
       "probability_source": "xgboost"
     },
     {
@@ -535,9 +515,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.03548469019830897,
-      "prob_draw": 0.08329956889340265,
-      "prob_home_win": 0.8812157409082884,
+      "prob_away_win": 0.03566169910720666,
+      "prob_draw": 0.08098689086417239,
+      "prob_home_win": 0.8833514100286209,
       "probability_source": "xgboost"
     },
     {
@@ -555,9 +535,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.08604315915255939,
-      "prob_draw": 0.16538283886386618,
-      "prob_home_win": 0.7485740019835745,
+      "prob_away_win": 0.08649629079294202,
+      "prob_draw": 0.16041590570828515,
+      "prob_home_win": 0.7530878034987728,
       "probability_source": "xgboost"
     },
     {
@@ -575,9 +555,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Excelsior",
-      "prob_away_win": 0.37726807558393055,
-      "prob_draw": 0.26708069212260965,
-      "prob_home_win": 0.3556512322934598,
+      "prob_away_win": 0.3680839316587469,
+      "prob_draw": 0.27142601006686184,
+      "prob_home_win": 0.36049005827439123,
       "probability_source": "xgboost"
     },
     {
@@ -595,9 +575,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Utrecht",
-      "prob_away_win": 0.49923468392482545,
-      "prob_draw": 0.2982125925786797,
-      "prob_home_win": 0.20255272349649486,
+      "prob_away_win": 0.4808410900089824,
+      "prob_draw": 0.31635304789794827,
+      "prob_home_win": 0.20280586209306933,
       "probability_source": "xgboost"
     },
     {
@@ -615,9 +595,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.7503562341287371,
-      "prob_draw": 0.13986398050768414,
-      "prob_home_win": 0.1097797853635788,
+      "prob_away_win": 0.7488739037415237,
+      "prob_draw": 0.14700393144177912,
+      "prob_home_win": 0.10412216481669714,
       "probability_source": "xgboost"
     },
     {
@@ -635,9 +615,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Heerenveen",
-      "prob_away_win": 0.44964001052380453,
-      "prob_draw": 0.20833707530136877,
-      "prob_home_win": 0.3420229141748267,
+      "prob_away_win": 0.435397524037151,
+      "prob_draw": 0.21085045033806404,
+      "prob_home_win": 0.35375202562478497,
       "probability_source": "xgboost"
     },
     {
@@ -655,9 +635,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "NEC",
-      "prob_away_win": 0.21064603486490557,
-      "prob_draw": 0.2548904227821211,
-      "prob_home_win": 0.5344635423529733,
+      "prob_away_win": 0.2035160662685868,
+      "prob_draw": 0.2612957205422085,
+      "prob_home_win": 0.5351882131892047,
       "probability_source": "xgboost"
     },
     {
@@ -675,9 +655,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Telstar",
-      "prob_away_win": 0.4116652740810644,
-      "prob_draw": 0.23432226282869267,
-      "prob_home_win": 0.3540124630902429,
+      "prob_away_win": 0.4045422414112376,
+      "prob_draw": 0.2334179928326856,
+      "prob_home_win": 0.36203976575607677,
       "probability_source": "xgboost"
     },
     {
@@ -695,9 +675,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.4275977761385174,
-      "prob_draw": 0.28831927844102107,
-      "prob_home_win": 0.28408294542046153,
+      "prob_away_win": 0.43258758665601804,
+      "prob_draw": 0.28792097528706595,
+      "prob_home_win": 0.27949143805691606,
       "probability_source": "xgboost"
     },
     {
@@ -715,9 +695,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Groningen",
-      "prob_away_win": 0.2578222984638102,
-      "prob_draw": 0.277044787109467,
-      "prob_home_win": 0.4651329144267228,
+      "prob_away_win": 0.2620530333158624,
+      "prob_draw": 0.2559206626762083,
+      "prob_home_win": 0.48202630400792934,
       "probability_source": "xgboost"
     },
     {
@@ -735,9 +715,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Heerenveen",
-      "prob_away_win": 0.1517797121067303,
-      "prob_draw": 0.23955734183786348,
-      "prob_home_win": 0.6086629460554062,
+      "prob_away_win": 0.14784801875423767,
+      "prob_draw": 0.2291592579640771,
+      "prob_home_win": 0.6229927232816852,
       "probability_source": "xgboost"
     },
     {
@@ -755,9 +735,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "NEC",
-      "prob_away_win": 0.6050208994550496,
-      "prob_draw": 0.19269134532711185,
-      "prob_home_win": 0.20228775521783854,
+      "prob_away_win": 0.6189744360150637,
+      "prob_draw": 0.19404039988626562,
+      "prob_home_win": 0.1869851640986706,
       "probability_source": "xgboost"
     },
     {
@@ -775,9 +755,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Feyenoord",
-      "prob_away_win": 0.6529697594036635,
-      "prob_draw": 0.18925266247914602,
-      "prob_home_win": 0.15777757811719048,
+      "prob_away_win": 0.6460818060109534,
+      "prob_draw": 0.19667772363792874,
+      "prob_home_win": 0.15724047035111782,
       "probability_source": "xgboost"
     },
     {
@@ -795,9 +775,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "ADO Den Haag",
-      "prob_away_win": 0.34983837694440684,
-      "prob_draw": 0.21154958694247622,
-      "prob_home_win": 0.43861203611311694,
+      "prob_away_win": 0.352098814318906,
+      "prob_draw": 0.2114861972662807,
+      "prob_home_win": 0.43641498841481335,
       "probability_source": "xgboost"
     },
     {
@@ -815,9 +795,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.7387722928078103,
-      "prob_draw": 0.1434083187303069,
-      "prob_home_win": 0.11781938846188279,
+      "prob_away_win": 0.7372848067490274,
+      "prob_draw": 0.14412475654259654,
+      "prob_home_win": 0.11859043670837606,
       "probability_source": "xgboost"
     },
     {
@@ -835,9 +815,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.5606946364522304,
-      "prob_draw": 0.2620561941280567,
-      "prob_home_win": 0.17724916941971292,
+      "prob_away_win": 0.5535695135443954,
+      "prob_draw": 0.26709078763751765,
+      "prob_home_win": 0.17933969881808687,
       "probability_source": "xgboost"
     },
     {
@@ -855,9 +835,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.2101843892353141,
-      "prob_draw": 0.17056951925913905,
-      "prob_home_win": 0.6192460915055469,
+      "prob_away_win": 0.1813334476195359,
+      "prob_draw": 0.22553981004992277,
+      "prob_home_win": 0.5931267423305413,
       "probability_source": "xgboost"
     },
     {
@@ -875,9 +855,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "AZ",
-      "prob_away_win": 0.45726525073874535,
-      "prob_draw": 0.27273612182451085,
-      "prob_home_win": 0.26999862743674374,
+      "prob_away_win": 0.46588521540929867,
+      "prob_draw": 0.2681326533626115,
+      "prob_home_win": 0.2659821312280899,
       "probability_source": "xgboost"
     },
     {
@@ -895,9 +875,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "SC Cambuur",
-      "prob_away_win": 0.19613060633716053,
-      "prob_draw": 0.19310131563895208,
-      "prob_home_win": 0.6107680780238874,
+      "prob_away_win": 0.19358311021086597,
+      "prob_draw": 0.18641508233492063,
+      "prob_home_win": 0.6200018074542134,
       "probability_source": "xgboost"
     },
     {
@@ -915,9 +895,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Excelsior",
-      "prob_away_win": 0.3575405553258435,
-      "prob_draw": 0.2086982264019962,
-      "prob_home_win": 0.4337612182721603,
+      "prob_away_win": 0.3494385323542626,
+      "prob_draw": 0.21391030361358634,
+      "prob_home_win": 0.4366511640321511,
       "probability_source": "xgboost"
     },
     {
@@ -935,9 +915,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.09389299172259363,
-      "prob_draw": 0.19422601639689951,
-      "prob_home_win": 0.7118809918805069,
+      "prob_away_win": 0.10048488405905182,
+      "prob_draw": 0.1819257463927981,
+      "prob_home_win": 0.7175893695481501,
       "probability_source": "xgboost"
     },
     {
@@ -955,9 +935,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Feyenoord",
-      "prob_away_win": 0.07520335962207982,
-      "prob_draw": 0.2655230032648079,
-      "prob_home_win": 0.6592736371131123,
+      "prob_away_win": 0.07505446227775239,
+      "prob_draw": 0.26096362481976265,
+      "prob_home_win": 0.663981912902485,
       "probability_source": "xgboost"
     },
     {
@@ -975,9 +955,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.2155475890250791,
-      "prob_draw": 0.30070387438271523,
-      "prob_home_win": 0.4837485365922057,
+      "prob_away_win": 0.20053360245831328,
+      "prob_draw": 0.3050712869037748,
+      "prob_home_win": 0.49439511063791197,
       "probability_source": "xgboost"
     },
     {
@@ -995,9 +975,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.05454027242071565,
-      "prob_draw": 0.07784781872266465,
-      "prob_home_win": 0.8676119088566197,
+      "prob_away_win": 0.056158191578456695,
+      "prob_draw": 0.07118516459297905,
+      "prob_home_win": 0.8726566438285642,
       "probability_source": "xgboost"
     },
     {
@@ -1015,9 +995,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Go Ahead Eagles",
-      "prob_away_win": 0.2676584036966276,
-      "prob_draw": 0.21431969556414704,
-      "prob_home_win": 0.5180219007392254,
+      "prob_away_win": 0.2640185987010101,
+      "prob_draw": 0.2157224773420933,
+      "prob_home_win": 0.5202589239568967,
       "probability_source": "xgboost"
     },
     {
@@ -1035,9 +1015,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Groningen",
-      "prob_away_win": 0.5650706344320428,
-      "prob_draw": 0.193350713620804,
-      "prob_home_win": 0.2415786519471533,
+      "prob_away_win": 0.5276931481611138,
+      "prob_draw": 0.25050354961641735,
+      "prob_home_win": 0.22180330222246883,
       "probability_source": "xgboost"
     },
     {
@@ -1055,9 +1035,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "NEC",
-      "prob_away_win": 0.05671517063032372,
-      "prob_draw": 0.20538302731667996,
-      "prob_home_win": 0.7379018020529963,
+      "prob_away_win": 0.05812022251184742,
+      "prob_draw": 0.2035803697662917,
+      "prob_home_win": 0.7382994077218609,
       "probability_source": "xgboost"
     },
     {
@@ -1075,9 +1055,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "AZ",
-      "prob_away_win": 0.20872021944522184,
-      "prob_draw": 0.2295153351764164,
-      "prob_home_win": 0.5617644453783618,
+      "prob_away_win": 0.19390813299157938,
+      "prob_draw": 0.2280597651879873,
+      "prob_home_win": 0.5780321018204333,
       "probability_source": "xgboost"
     },
     {
@@ -1095,9 +1075,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Utrecht",
-      "prob_away_win": 0.21245635075976185,
-      "prob_draw": 0.3025877918962394,
-      "prob_home_win": 0.48495585734399876,
+      "prob_away_win": 0.21681811670114642,
+      "prob_draw": 0.2974951217483417,
+      "prob_home_win": 0.4856867615505119,
       "probability_source": "xgboost"
     },
     {
@@ -1115,9 +1095,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Sparta Rotterdam",
-      "prob_away_win": 0.31874552716169446,
-      "prob_draw": 0.3006930466294615,
-      "prob_home_win": 0.380561426208844,
+      "prob_away_win": 0.30825976584335885,
+      "prob_draw": 0.31174256621682733,
+      "prob_home_win": 0.3799976679398138,
       "probability_source": "xgboost"
     },
     {
@@ -1133,11 +1113,11 @@
       "odds_home": null,
       "odds_draw": null,
       "odds_away": null,
-      "predicted_outcome": "away_win",
-      "predicted_winner": "Go Ahead Eagles",
-      "prob_away_win": 0.38560799363926385,
-      "prob_draw": 0.23350739367158982,
-      "prob_home_win": 0.38088461268914636,
+      "predicted_outcome": "home_win",
+      "predicted_winner": "ADO Den Haag",
+      "prob_away_win": 0.38158367291044404,
+      "prob_draw": 0.23590470064783078,
+      "prob_home_win": 0.3825116264417252,
       "probability_source": "xgboost"
     },
     {
@@ -1155,9 +1135,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.7905852559948718,
-      "prob_draw": 0.10832760910993036,
-      "prob_home_win": 0.10108713489519781,
+      "prob_away_win": 0.786525823021459,
+      "prob_draw": 0.11185684653780634,
+      "prob_home_win": 0.10161733044073468,
       "probability_source": "xgboost"
     },
     {
@@ -1175,9 +1155,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "PEC Zwolle",
-      "prob_away_win": 0.35547147064409373,
-      "prob_draw": 0.1950265006372129,
-      "prob_home_win": 0.4495020287186934,
+      "prob_away_win": 0.3517175973957136,
+      "prob_draw": 0.19741505754944083,
+      "prob_home_win": 0.4508673450548456,
       "probability_source": "xgboost"
     },
     {
@@ -1195,9 +1175,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.5361332260289766,
-      "prob_draw": 0.21974793903380213,
-      "prob_home_win": 0.24411883493722128,
+      "prob_away_win": 0.5310020849286633,
+      "prob_draw": 0.2192007714827682,
+      "prob_home_win": 0.24979714358856853,
       "probability_source": "xgboost"
     },
     {
@@ -1215,9 +1195,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.0928021592440039,
-      "prob_draw": 0.2398731305751138,
-      "prob_home_win": 0.6673247101808824,
+      "prob_away_win": 0.08933198068731919,
+      "prob_draw": 0.24156174341596412,
+      "prob_home_win": 0.6691062758967167,
       "probability_source": "xgboost"
     },
     {
@@ -1235,9 +1215,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Feyenoord",
-      "prob_away_win": 0.5186774766412044,
-      "prob_draw": 0.22926535369754805,
-      "prob_home_win": 0.2520571696612475,
+      "prob_away_win": 0.5170078057709839,
+      "prob_draw": 0.2322811220664139,
+      "prob_home_win": 0.25071107216260213,
       "probability_source": "xgboost"
     },
     {
@@ -1255,9 +1235,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "NEC",
-      "prob_away_win": 0.4321839807530941,
-      "prob_draw": 0.2420957762352096,
-      "prob_home_win": 0.3257202430116963,
+      "prob_away_win": 0.48807159277818457,
+      "prob_draw": 0.2118571271315826,
+      "prob_home_win": 0.3000712800902328,
       "probability_source": "xgboost"
     },
     {
@@ -1275,9 +1255,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.0670249707951774,
-      "prob_draw": 0.1274206930735242,
-      "prob_home_win": 0.8055543361312985,
+      "prob_away_win": 0.06550204440388736,
+      "prob_draw": 0.11850582985969724,
+      "prob_home_win": 0.8159921257364154,
       "probability_source": "xgboost"
     },
     {
@@ -1295,9 +1275,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Utrecht",
-      "prob_away_win": 0.4909709931080244,
-      "prob_draw": 0.2280035563956342,
-      "prob_home_win": 0.2810254504963414,
+      "prob_away_win": 0.4742191290585126,
+      "prob_draw": 0.2384922163642696,
+      "prob_home_win": 0.2872886545772178,
       "probability_source": "xgboost"
     },
     {
@@ -1315,9 +1295,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Heerenveen",
-      "prob_away_win": 0.6426325794006945,
-      "prob_draw": 0.16619416778907486,
-      "prob_home_win": 0.19117325281023065,
+      "prob_away_win": 0.6048196787097891,
+      "prob_draw": 0.19714229429690383,
+      "prob_home_win": 0.19803802699330697,
       "probability_source": "xgboost"
     },
     {
@@ -1335,9 +1315,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.2603217630131033,
-      "prob_draw": 0.25179441663609525,
-      "prob_home_win": 0.4878838203508014,
+      "prob_away_win": 0.24915379829855958,
+      "prob_draw": 0.25356002010638073,
+      "prob_home_win": 0.49728618159505966,
       "probability_source": "xgboost"
     },
     {
@@ -1355,9 +1335,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Feyenoord",
-      "prob_away_win": 0.17402094658651543,
-      "prob_draw": 0.2113438465304719,
-      "prob_home_win": 0.6146352068830127,
+      "prob_away_win": 0.18231603390448742,
+      "prob_draw": 0.20371550733922356,
+      "prob_home_win": 0.613968458756289,
       "probability_source": "xgboost"
     },
     {
@@ -1375,9 +1355,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Sparta Rotterdam",
-      "prob_away_win": 0.45405271663345553,
-      "prob_draw": 0.24597893594454634,
-      "prob_home_win": 0.2999683474219981,
+      "prob_away_win": 0.43988981522990617,
+      "prob_draw": 0.25229518622616387,
+      "prob_home_win": 0.30781499854392996,
       "probability_source": "xgboost"
     },
     {
@@ -1395,9 +1375,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Fortuna Sittard",
-      "prob_away_win": 0.29380032195846834,
-      "prob_draw": 0.2309079937008984,
-      "prob_home_win": 0.4752916843406333,
+      "prob_away_win": 0.28212542278398983,
+      "prob_draw": 0.2277453553982761,
+      "prob_home_win": 0.49012922181773405,
       "probability_source": "xgboost"
     },
     {
@@ -1415,9 +1395,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "AZ",
-      "prob_away_win": 0.49992165307206315,
-      "prob_draw": 0.19969982102762093,
-      "prob_home_win": 0.3003785259003159,
+      "prob_away_win": 0.5015304842102398,
+      "prob_draw": 0.19297784792555447,
+      "prob_home_win": 0.3054916678642057,
       "probability_source": "xgboost"
     },
     {
@@ -1435,9 +1415,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Go Ahead Eagles",
-      "prob_away_win": 0.2393860185874481,
-      "prob_draw": 0.22274709848804533,
-      "prob_home_win": 0.5378668829245066,
+      "prob_away_win": 0.23932093829747572,
+      "prob_draw": 0.2184437991604089,
+      "prob_home_win": 0.5422352625421154,
       "probability_source": "xgboost"
     },
     {
@@ -1455,9 +1435,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.7016716618866988,
-      "prob_draw": 0.14332640263890883,
-      "prob_home_win": 0.1550019354743923,
+      "prob_away_win": 0.709602383395074,
+      "prob_draw": 0.14182037539677947,
+      "prob_home_win": 0.1485772412081466,
       "probability_source": "xgboost"
     },
     {
@@ -1475,9 +1455,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Feyenoord",
-      "prob_away_win": 0.07437137744301237,
-      "prob_draw": 0.18611253875529066,
-      "prob_home_win": 0.739516083801697,
+      "prob_away_win": 0.06952520734948668,
+      "prob_draw": 0.16213524738542032,
+      "prob_home_win": 0.768339545265093,
       "probability_source": "xgboost"
     },
     {
@@ -1495,9 +1475,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Utrecht",
-      "prob_away_win": 0.13011794773260094,
-      "prob_draw": 0.20519164347348934,
-      "prob_home_win": 0.6646904087939097,
+      "prob_away_win": 0.13424521889454602,
+      "prob_draw": 0.20439462621914747,
+      "prob_home_win": 0.6613601548863065,
       "probability_source": "xgboost"
     },
     {
@@ -1515,9 +1495,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.13938798739195615,
-      "prob_draw": 0.24408519473320703,
-      "prob_home_win": 0.6165268178748369,
+      "prob_away_win": 0.13702580674884193,
+      "prob_draw": 0.23460043001005718,
+      "prob_home_win": 0.628373763241101,
       "probability_source": "xgboost"
     },
     {
@@ -1535,9 +1515,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.06289839192133252,
-      "prob_draw": 0.12116183882647999,
-      "prob_home_win": 0.8159397692521875,
+      "prob_away_win": 0.06242287507132312,
+      "prob_draw": 0.11742295504828604,
+      "prob_home_win": 0.8201541698803908,
       "probability_source": "xgboost"
     },
     {
@@ -1555,9 +1535,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Heerenveen",
-      "prob_away_win": 0.07149366924762691,
-      "prob_draw": 0.10376429602573731,
-      "prob_home_win": 0.8247420347266358,
+      "prob_away_win": 0.0726587947943018,
+      "prob_draw": 0.09681500236497037,
+      "prob_home_win": 0.8305262028407279,
       "probability_source": "xgboost"
     },
     {
@@ -1575,9 +1555,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "NEC",
-      "prob_away_win": 0.12662163007489396,
-      "prob_draw": 0.2792153859230636,
-      "prob_home_win": 0.5941629840020425,
+      "prob_away_win": 0.12340836917651156,
+      "prob_draw": 0.2841271113898725,
+      "prob_home_win": 0.5924645194336159,
       "probability_source": "xgboost"
     },
     {
@@ -1595,9 +1575,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.05125590626719603,
-      "prob_draw": 0.12670455248960139,
-      "prob_home_win": 0.8220395412432026,
+      "prob_away_win": 0.05146258419501776,
+      "prob_draw": 0.12475574628533495,
+      "prob_home_win": 0.8237816695196473,
       "probability_source": "xgboost"
     },
     {
@@ -1615,9 +1595,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "AZ",
-      "prob_away_win": 0.14301357815122817,
-      "prob_draw": 0.21155609997155206,
-      "prob_home_win": 0.6454303218772198,
+      "prob_away_win": 0.13519497277003087,
+      "prob_draw": 0.20578522077011926,
+      "prob_home_win": 0.6590198064598499,
       "probability_source": "xgboost"
     },
     {
@@ -1635,9 +1615,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Groningen",
-      "prob_away_win": 0.5421250593302186,
-      "prob_draw": 0.23251545893236186,
-      "prob_home_win": 0.22535948173741951,
+      "prob_away_win": 0.5183901053346326,
+      "prob_draw": 0.26383893219870713,
+      "prob_home_win": 0.2177709624666603,
       "probability_source": "xgboost"
     },
     {
@@ -1655,9 +1635,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.33670757773270155,
-      "prob_draw": 0.3081975081077105,
-      "prob_home_win": 0.35509491415958794,
+      "prob_away_win": 0.33064497810315485,
+      "prob_draw": 0.30790286431224884,
+      "prob_home_win": 0.3614521575845963,
       "probability_source": "xgboost"
     },
     {
@@ -1675,9 +1655,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Go Ahead Eagles",
-      "prob_away_win": 0.4235392204881366,
-      "prob_draw": 0.2598139151231505,
-      "prob_home_win": 0.3166468643887129,
+      "prob_away_win": 0.42095996584943285,
+      "prob_draw": 0.27251223132919544,
+      "prob_home_win": 0.3065278028213717,
       "probability_source": "xgboost"
     },
     {
@@ -1695,9 +1675,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.7366114453426698,
-      "prob_draw": 0.16907622121845892,
-      "prob_home_win": 0.0943123334388713,
+      "prob_away_win": 0.7320193167014655,
+      "prob_draw": 0.17263038290093413,
+      "prob_home_win": 0.09535030039760034,
       "probability_source": "xgboost"
     },
     {
@@ -1715,9 +1695,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "SC Cambuur",
-      "prob_away_win": 0.3248261554484205,
-      "prob_draw": 0.26298704282342006,
-      "prob_home_win": 0.41218680172815947,
+      "prob_away_win": 0.32015338201756194,
+      "prob_draw": 0.26544534060129005,
+      "prob_home_win": 0.41440127738114807,
       "probability_source": "xgboost"
     },
     {
@@ -1735,9 +1715,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Heerenveen",
-      "prob_away_win": 0.6156440916928347,
-      "prob_draw": 0.18002421332556792,
-      "prob_home_win": 0.2043316949815974,
+      "prob_away_win": 0.628215761434849,
+      "prob_draw": 0.16821979876852863,
+      "prob_home_win": 0.20356443979662228,
       "probability_source": "xgboost"
     },
     {
@@ -1755,9 +1735,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.8171100573620818,
-      "prob_draw": 0.09068251755731084,
-      "prob_home_win": 0.09220742508060743,
+      "prob_away_win": 0.8117909388080903,
+      "prob_draw": 0.09158449362184932,
+      "prob_home_win": 0.09662456757006038,
       "probability_source": "xgboost"
     },
     {
@@ -1775,9 +1755,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Groningen",
-      "prob_away_win": 0.5626199828190623,
-      "prob_draw": 0.22377312963870583,
-      "prob_home_win": 0.21360688754223178,
+      "prob_away_win": 0.5674674205481789,
+      "prob_draw": 0.240943408129778,
+      "prob_home_win": 0.1915891713220431,
       "probability_source": "xgboost"
     },
     {
@@ -1795,9 +1775,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "AZ",
-      "prob_away_win": 0.4232954669922117,
-      "prob_draw": 0.20750479950938827,
-      "prob_home_win": 0.3691997334984,
+      "prob_away_win": 0.41321192971964915,
+      "prob_draw": 0.21082947401566787,
+      "prob_home_win": 0.375958596264683,
       "probability_source": "xgboost"
     },
     {
@@ -1815,9 +1795,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Utrecht",
-      "prob_away_win": 0.5254114934061443,
-      "prob_draw": 0.2792666332534037,
-      "prob_home_win": 0.19532187334045192,
+      "prob_away_win": 0.5004221793678996,
+      "prob_draw": 0.2994996018466005,
+      "prob_home_win": 0.20007821878549992,
       "probability_source": "xgboost"
     },
     {
@@ -1835,9 +1815,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.06913285409525403,
-      "prob_draw": 0.09356339674513801,
-      "prob_home_win": 0.8373037491596079,
+      "prob_away_win": 0.06949139598463476,
+      "prob_draw": 0.09716954598273275,
+      "prob_home_win": 0.8333390580326325,
       "probability_source": "xgboost"
     },
     {
@@ -1855,9 +1835,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Groningen",
-      "prob_away_win": 0.22499787309486344,
-      "prob_draw": 0.23049830170114863,
-      "prob_home_win": 0.5445038252039879,
+      "prob_away_win": 0.22590631202493874,
+      "prob_draw": 0.21958723947236897,
+      "prob_home_win": 0.5545064485026923,
       "probability_source": "xgboost"
     },
     {
@@ -1875,9 +1855,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.7572464609335168,
-      "prob_draw": 0.11622019898455284,
-      "prob_home_win": 0.12653334008193046,
+      "prob_away_win": 0.7504670032605814,
+      "prob_draw": 0.12011484225410422,
+      "prob_home_win": 0.1294181544853144,
       "probability_source": "xgboost"
     },
     {
@@ -1895,9 +1875,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "PEC Zwolle",
-      "prob_away_win": 0.14594084292499257,
-      "prob_draw": 0.16241254268634128,
-      "prob_home_win": 0.6916466143886661,
+      "prob_away_win": 0.1491090201962034,
+      "prob_draw": 0.16426119629750507,
+      "prob_home_win": 0.6866297835062916,
       "probability_source": "xgboost"
     },
     {
@@ -1915,9 +1895,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Go Ahead Eagles",
-      "prob_away_win": 0.24776728648397586,
-      "prob_draw": 0.21317143588954224,
-      "prob_home_win": 0.5390612776264819,
+      "prob_away_win": 0.25192021977193696,
+      "prob_draw": 0.20818008117232734,
+      "prob_home_win": 0.5398996990557356,
       "probability_source": "xgboost"
     },
     {
@@ -1935,9 +1915,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Feyenoord",
-      "prob_away_win": 0.23202304639737656,
-      "prob_draw": 0.2130162958846665,
-      "prob_home_win": 0.5549606577179569,
+      "prob_away_win": 0.22807380132632257,
+      "prob_draw": 0.20725261457538272,
+      "prob_home_win": 0.5646735840982947,
       "probability_source": "xgboost"
     },
     {
@@ -1955,9 +1935,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Sparta Rotterdam",
-      "prob_away_win": 0.34933898481422787,
-      "prob_draw": 0.1786793962927144,
-      "prob_home_win": 0.47198161889305773,
+      "prob_away_win": 0.32674710655054157,
+      "prob_draw": 0.17870828644762318,
+      "prob_home_win": 0.4945446070018352,
       "probability_source": "xgboost"
     },
     {
@@ -1975,9 +1955,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.30759719246118283,
-      "prob_draw": 0.17849747020749468,
-      "prob_home_win": 0.5139053373313225,
+      "prob_away_win": 0.3205904306621908,
+      "prob_draw": 0.1789311564094063,
+      "prob_home_win": 0.5004784129284029,
       "probability_source": "xgboost"
     },
     {
@@ -1995,9 +1975,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "NEC",
-      "prob_away_win": 0.6578424244882085,
-      "prob_draw": 0.1499528813311267,
-      "prob_home_win": 0.19220469418066485,
+      "prob_away_win": 0.6559424525515061,
+      "prob_draw": 0.14965558360272624,
+      "prob_home_win": 0.19440196384576766,
       "probability_source": "xgboost"
     },
     {
@@ -2015,9 +1995,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Feyenoord",
-      "prob_away_win": 0.5339530356127365,
-      "prob_draw": 0.2706587313713435,
-      "prob_home_win": 0.1953882330159199,
+      "prob_away_win": 0.5307030253682183,
+      "prob_draw": 0.2737342221125304,
+      "prob_home_win": 0.1955627525192512,
       "probability_source": "xgboost"
     },
     {
@@ -2035,9 +2015,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.07038716610511353,
-      "prob_draw": 0.16223544451718572,
-      "prob_home_win": 0.7673773893777007,
+      "prob_away_win": 0.06876825170273418,
+      "prob_draw": 0.15768036042677164,
+      "prob_home_win": 0.7735513878704942,
       "probability_source": "xgboost"
     },
     {
@@ -2055,9 +2035,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Utrecht",
-      "prob_away_win": 0.28403996008881127,
-      "prob_draw": 0.22149576838095023,
-      "prob_home_win": 0.4944642715302385,
+      "prob_away_win": 0.29355571722651524,
+      "prob_draw": 0.23702672012784584,
+      "prob_home_win": 0.46941756264563894,
       "probability_source": "xgboost"
     },
     {
@@ -2075,9 +2055,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "SC Cambuur",
-      "prob_away_win": 0.2826612006389489,
-      "prob_draw": 0.19472996284236535,
-      "prob_home_win": 0.5226088365186857,
+      "prob_away_win": 0.273724292856632,
+      "prob_draw": 0.19627651710110036,
+      "prob_home_win": 0.5299991900422676,
       "probability_source": "xgboost"
     },
     {
@@ -2095,9 +2075,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.8313778392675738,
-      "prob_draw": 0.08867955518048574,
-      "prob_home_win": 0.07994260555194045,
+      "prob_away_win": 0.8188237095794813,
+      "prob_draw": 0.10865803879945791,
+      "prob_home_win": 0.0725182516210608,
       "probability_source": "xgboost"
     },
     {
@@ -2115,9 +2095,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "NEC",
-      "prob_away_win": 0.5819747870719302,
-      "prob_draw": 0.19498419126103048,
-      "prob_home_win": 0.22304102166703932,
+      "prob_away_win": 0.577579569813898,
+      "prob_draw": 0.19876317484842132,
+      "prob_home_win": 0.2236572553376807,
       "probability_source": "xgboost"
     },
     {
@@ -2135,9 +2115,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Heerenveen",
-      "prob_away_win": 0.1984487237456218,
-      "prob_draw": 0.24313415866019325,
-      "prob_home_win": 0.5584171175941849,
+      "prob_away_win": 0.1989955408108906,
+      "prob_draw": 0.24178267538078427,
+      "prob_home_win": 0.5592217838083251,
       "probability_source": "xgboost"
     },
     {
@@ -2155,9 +2135,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.8416638656051979,
-      "prob_draw": 0.07178309851461605,
-      "prob_home_win": 0.08655303588018608,
+      "prob_away_win": 0.8433356485376092,
+      "prob_draw": 0.06799930872460881,
+      "prob_home_win": 0.088665042737782,
       "probability_source": "xgboost"
     },
     {
@@ -2175,9 +2155,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "AZ",
-      "prob_away_win": 0.10533049524274232,
-      "prob_draw": 0.18091281510743756,
-      "prob_home_win": 0.7137566896498201,
+      "prob_away_win": 0.100739135916051,
+      "prob_draw": 0.17194082824197146,
+      "prob_home_win": 0.7273200358419776,
       "probability_source": "xgboost"
     },
     {
@@ -2195,9 +2175,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Utrecht",
-      "prob_away_win": 0.206056518291684,
-      "prob_draw": 0.28148509365071833,
-      "prob_home_win": 0.5124583880575977,
+      "prob_away_win": 0.21167687423287174,
+      "prob_draw": 0.27750743269561673,
+      "prob_home_win": 0.5108156930715115,
       "probability_source": "xgboost"
     },
     {
@@ -2215,9 +2195,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.5647284322955668,
-      "prob_draw": 0.16325471451333876,
-      "prob_home_win": 0.2720168531910944,
+      "prob_away_win": 0.561961821218915,
+      "prob_draw": 0.1617669718577961,
+      "prob_home_win": 0.27627120692328894,
       "probability_source": "xgboost"
     },
     {
@@ -2235,9 +2215,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "AZ",
-      "prob_away_win": 0.11250598295255979,
-      "prob_draw": 0.17456040332690675,
-      "prob_home_win": 0.7129336137205334,
+      "prob_away_win": 0.1121300973970533,
+      "prob_draw": 0.16827178123758094,
+      "prob_home_win": 0.7195981213653657,
       "probability_source": "xgboost"
     },
     {
@@ -2255,9 +2235,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "ADO Den Haag",
-      "prob_away_win": 0.24047051264349714,
-      "prob_draw": 0.21899239609885665,
-      "prob_home_win": 0.5405370912576462,
+      "prob_away_win": 0.25226905572720365,
+      "prob_draw": 0.21065231265614578,
+      "prob_home_win": 0.5370786316166506,
       "probability_source": "xgboost"
     },
     {
@@ -2275,9 +2255,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.6441409082559629,
-      "prob_draw": 0.2136704378941459,
-      "prob_home_win": 0.1421886538498912,
+      "prob_away_win": 0.6674759343380057,
+      "prob_draw": 0.18757602667802273,
+      "prob_home_win": 0.14494803898397157,
       "probability_source": "xgboost"
     },
     {
@@ -2295,9 +2275,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Telstar",
-      "prob_away_win": 0.35500632950778704,
-      "prob_draw": 0.16979772458908582,
-      "prob_home_win": 0.47519594590312714,
+      "prob_away_win": 0.3557635850046702,
+      "prob_draw": 0.18243697252873645,
+      "prob_home_win": 0.4617994424665933,
       "probability_source": "xgboost"
     },
     {
@@ -2315,9 +2295,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.05370419940363,
-      "prob_draw": 0.12369052583050424,
-      "prob_home_win": 0.8226052747658658,
+      "prob_away_win": 0.056117669931512966,
+      "prob_draw": 0.11865704663512594,
+      "prob_home_win": 0.8252252834333611,
       "probability_source": "xgboost"
     },
     {
@@ -2335,9 +2315,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Heerenveen",
-      "prob_away_win": 0.6097579557171181,
-      "prob_draw": 0.20441788674783193,
-      "prob_home_win": 0.18582415753504997,
+      "prob_away_win": 0.6065264084587566,
+      "prob_draw": 0.20841961362567285,
+      "prob_home_win": 0.18505397791557054,
       "probability_source": "xgboost"
     },
     {
@@ -2355,9 +2335,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Feyenoord",
-      "prob_away_win": 0.09462563461850232,
-      "prob_draw": 0.169314858264189,
-      "prob_home_win": 0.7360595071173087,
+      "prob_away_win": 0.0930491211342528,
+      "prob_draw": 0.17035200860048696,
+      "prob_home_win": 0.7365988702652603,
       "probability_source": "xgboost"
     },
     {
@@ -2375,9 +2355,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Utrecht",
-      "prob_away_win": 0.5498757015054581,
-      "prob_draw": 0.2371247228186181,
-      "prob_home_win": 0.2129995756759238,
+      "prob_away_win": 0.5290651234763554,
+      "prob_draw": 0.2494831554995503,
+      "prob_home_win": 0.22145172102409436,
       "probability_source": "xgboost"
     },
     {
@@ -2395,9 +2375,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Sparta Rotterdam",
-      "prob_away_win": 0.24348185909191364,
-      "prob_draw": 0.20884578960218214,
-      "prob_home_win": 0.5476723513059042,
+      "prob_away_win": 0.23632462396364007,
+      "prob_draw": 0.20944167034084338,
+      "prob_home_win": 0.5542337056955166,
       "probability_source": "xgboost"
     },
     {
@@ -2415,9 +2395,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Excelsior",
-      "prob_away_win": 0.36456809258142947,
-      "prob_draw": 0.2577598676252331,
-      "prob_home_win": 0.3776720397933374,
+      "prob_away_win": 0.35287485161357257,
+      "prob_draw": 0.2620138676899277,
+      "prob_home_win": 0.38511128069649975,
       "probability_source": "xgboost"
     },
     {
@@ -2435,9 +2415,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.4604626576676658,
-      "prob_draw": 0.21724167745151218,
-      "prob_home_win": 0.322295664880822,
+      "prob_away_win": 0.45375775151316966,
+      "prob_draw": 0.2154236575523126,
+      "prob_home_win": 0.33081859093451776,
       "probability_source": "xgboost"
     },
     {
@@ -2455,9 +2435,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.11543162640532198,
-      "prob_draw": 0.1874664523097601,
-      "prob_home_win": 0.6971019212849179,
+      "prob_away_win": 0.11571179663735719,
+      "prob_draw": 0.18029148780795598,
+      "prob_home_win": 0.7039967155546868,
       "probability_source": "xgboost"
     },
     {
@@ -2475,9 +2455,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Heerenveen",
-      "prob_away_win": 0.27935841455602023,
-      "prob_draw": 0.15198109242834915,
-      "prob_home_win": 0.5686604930156306,
+      "prob_away_win": 0.2632549265715139,
+      "prob_draw": 0.14500062032528038,
+      "prob_home_win": 0.5917444531032057,
       "probability_source": "xgboost"
     },
     {
@@ -2495,9 +2475,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "NEC",
-      "prob_away_win": 0.4383048269991314,
-      "prob_draw": 0.25281710175990263,
-      "prob_home_win": 0.30887807124096595,
+      "prob_away_win": 0.42984345813764097,
+      "prob_draw": 0.2595302722523697,
+      "prob_home_win": 0.3106262696099894,
       "probability_source": "xgboost"
     },
     {
@@ -2515,9 +2495,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "SC Cambuur",
-      "prob_away_win": 0.32517204113731124,
-      "prob_draw": 0.23381067956837528,
-      "prob_home_win": 0.4410172792943135,
+      "prob_away_win": 0.3312043786277255,
+      "prob_draw": 0.22126578355798895,
+      "prob_home_win": 0.44752983781428557,
       "probability_source": "xgboost"
     },
     {
@@ -2535,9 +2515,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Feyenoord",
-      "prob_away_win": 0.6848447235775968,
-      "prob_draw": 0.15154176737539557,
-      "prob_home_win": 0.16361350904700758,
+      "prob_away_win": 0.6860159085210622,
+      "prob_draw": 0.15090974256312742,
+      "prob_home_win": 0.1630743489158104,
       "probability_source": "xgboost"
     },
     {
@@ -2555,9 +2535,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Groningen",
-      "prob_away_win": 0.24920225735347193,
-      "prob_draw": 0.18432511476459185,
-      "prob_home_win": 0.5664726278819362,
+      "prob_away_win": 0.2362198630888193,
+      "prob_draw": 0.1880920172452841,
+      "prob_home_win": 0.5756881196658966,
       "probability_source": "xgboost"
     },
     {
@@ -2575,9 +2555,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Heerenveen",
-      "prob_away_win": 0.474638911375912,
-      "prob_draw": 0.18850623335530256,
-      "prob_home_win": 0.3368548552687854,
+      "prob_away_win": 0.4744537813802186,
+      "prob_draw": 0.18763397145187363,
+      "prob_home_win": 0.33791224716790774,
       "probability_source": "xgboost"
     },
     {
@@ -2595,9 +2575,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.8562233307040471,
-      "prob_draw": 0.06732703019318086,
-      "prob_home_win": 0.07644963910277201,
+      "prob_away_win": 0.860308200654834,
+      "prob_draw": 0.06964342031157819,
+      "prob_home_win": 0.0700483790335878,
       "probability_source": "xgboost"
     },
     {
@@ -2615,9 +2595,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.8023026991926518,
-      "prob_draw": 0.11410684462567777,
-      "prob_home_win": 0.08359045618167035,
+      "prob_away_win": 0.7961510614361312,
+      "prob_draw": 0.1165186936387888,
+      "prob_home_win": 0.08733024492508,
       "probability_source": "xgboost"
     },
     {
@@ -2635,9 +2615,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Go Ahead Eagles",
-      "prob_away_win": 0.40898602848267135,
-      "prob_draw": 0.2280489994482096,
-      "prob_home_win": 0.36296497206911904,
+      "prob_away_win": 0.39866185517004143,
+      "prob_draw": 0.23159053459701212,
+      "prob_home_win": 0.36974761023294644,
       "probability_source": "xgboost"
     },
     {
@@ -2655,9 +2635,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "AZ",
-      "prob_away_win": 0.7034758429863285,
-      "prob_draw": 0.1388131311980715,
-      "prob_home_win": 0.15771102581559998,
+      "prob_away_win": 0.7040785552891661,
+      "prob_draw": 0.13269908211668827,
+      "prob_home_win": 0.16322236259414566,
       "probability_source": "xgboost"
     },
     {
@@ -2675,9 +2655,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "SC Cambuur",
-      "prob_away_win": 0.3607886011100772,
-      "prob_draw": 0.22378231106551832,
-      "prob_home_win": 0.41542908782440446,
+      "prob_away_win": 0.36259098987964555,
+      "prob_draw": 0.2225459797584588,
+      "prob_home_win": 0.41486303036189565,
       "probability_source": "xgboost"
     },
     {
@@ -2695,9 +2675,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Feyenoord",
-      "prob_away_win": 0.7169644178541376,
-      "prob_draw": 0.14731788499850182,
-      "prob_home_win": 0.13571769714736057,
+      "prob_away_win": 0.708823391274214,
+      "prob_draw": 0.15504124777583678,
+      "prob_home_win": 0.13613536094994919,
       "probability_source": "xgboost"
     },
     {
@@ -2715,9 +2695,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.5738291022134161,
-      "prob_draw": 0.21275256281507754,
-      "prob_home_win": 0.2134183349715063,
+      "prob_away_win": 0.5653587214676443,
+      "prob_draw": 0.21764781149254017,
+      "prob_home_win": 0.2169934670398155,
       "probability_source": "xgboost"
     },
     {
@@ -2735,9 +2715,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "AZ",
-      "prob_away_win": 0.12956552253710632,
-      "prob_draw": 0.16078428229513606,
-      "prob_home_win": 0.7096501951677576,
+      "prob_away_win": 0.1210236759778532,
+      "prob_draw": 0.1578704138771402,
+      "prob_home_win": 0.7211059101450066,
       "probability_source": "xgboost"
     },
     {
@@ -2755,9 +2735,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.15177936501184744,
-      "prob_draw": 0.13629370574411392,
-      "prob_home_win": 0.7119269292440387,
+      "prob_away_win": 0.1559967577040305,
+      "prob_draw": 0.1366726933565783,
+      "prob_home_win": 0.7073305489393912,
       "probability_source": "xgboost"
     },
     {
@@ -2775,9 +2755,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Excelsior",
-      "prob_away_win": 0.15426326349032016,
-      "prob_draw": 0.21688380080159328,
-      "prob_home_win": 0.6288529357080865,
+      "prob_away_win": 0.14969774763738122,
+      "prob_draw": 0.21447808363914275,
+      "prob_home_win": 0.635824168723476,
       "probability_source": "xgboost"
     },
     {
@@ -2795,9 +2775,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Utrecht",
-      "prob_away_win": 0.3811325974399474,
-      "prob_draw": 0.2737098325004701,
-      "prob_home_win": 0.34515757005958253,
+      "prob_away_win": 0.3587704793499361,
+      "prob_draw": 0.2868801845398987,
+      "prob_home_win": 0.35434933611016517,
       "probability_source": "xgboost"
     },
     {
@@ -2815,9 +2795,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Heerenveen",
-      "prob_away_win": 0.14679091140899245,
-      "prob_draw": 0.11250509106781992,
-      "prob_home_win": 0.7407039975231876,
+      "prob_away_win": 0.14784642896131672,
+      "prob_draw": 0.10881709454241403,
+      "prob_home_win": 0.7433364764962692,
       "probability_source": "xgboost"
     },
     {
@@ -2835,9 +2815,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.20559415692854344,
-      "prob_draw": 0.19413564981076215,
-      "prob_home_win": 0.6002701932606944,
+      "prob_away_win": 0.19399531421853758,
+      "prob_draw": 0.19291540127956988,
+      "prob_home_win": 0.6130892845018926,
       "probability_source": "xgboost"
     },
     {
@@ -2855,9 +2835,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "PEC Zwolle",
-      "prob_away_win": 0.2844103829262242,
-      "prob_draw": 0.2194785829209071,
-      "prob_home_win": 0.49611103415286867,
+      "prob_away_win": 0.28210969982982126,
+      "prob_draw": 0.21494480218870357,
+      "prob_home_win": 0.5029454979814751,
       "probability_source": "xgboost"
     },
     {
@@ -2875,9 +2855,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Feyenoord",
-      "prob_away_win": 0.07663476551713652,
-      "prob_draw": 0.17217767237811712,
-      "prob_home_win": 0.7511875621047464,
+      "prob_away_win": 0.07421943711214447,
+      "prob_draw": 0.1683545414229488,
+      "prob_home_win": 0.7574260214649067,
       "probability_source": "xgboost"
     },
     {
@@ -2895,9 +2875,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Groningen",
-      "prob_away_win": 0.5474375275650905,
-      "prob_draw": 0.1662445374800207,
-      "prob_home_win": 0.28631793495488883,
+      "prob_away_win": 0.5544644049174954,
+      "prob_draw": 0.1830688416930167,
+      "prob_home_win": 0.26246675338948794,
       "probability_source": "xgboost"
     },
     {
@@ -2915,9 +2895,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Heerenveen",
-      "prob_away_win": 0.29088711559974106,
-      "prob_draw": 0.19609859489214207,
-      "prob_home_win": 0.5130142895081169,
+      "prob_away_win": 0.2770875090946469,
+      "prob_draw": 0.20594303028778177,
+      "prob_home_win": 0.5169694606175713,
       "probability_source": "xgboost"
     },
     {
@@ -2935,9 +2915,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.12460444554545964,
-      "prob_draw": 0.235650718261743,
-      "prob_home_win": 0.6397448361927973,
+      "prob_away_win": 0.1274304702422686,
+      "prob_draw": 0.23394346290615406,
+      "prob_home_win": 0.6386260668515773,
       "probability_source": "xgboost"
     },
     {
@@ -2955,9 +2935,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.7109271185587184,
-      "prob_draw": 0.19132191962481354,
-      "prob_home_win": 0.09775096181646807,
+      "prob_away_win": 0.7032569826078094,
+      "prob_draw": 0.20047687800371694,
+      "prob_home_win": 0.09626613938847364,
       "probability_source": "xgboost"
     },
     {
@@ -2975,9 +2955,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "AZ",
-      "prob_away_win": 0.7078507817575448,
-      "prob_draw": 0.12383229707204864,
-      "prob_home_win": 0.16831692117040659,
+      "prob_away_win": 0.7083318125393951,
+      "prob_draw": 0.12890366499229747,
+      "prob_home_win": 0.16276452246830742,
       "probability_source": "xgboost"
     },
     {
@@ -2995,9 +2975,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Groningen",
-      "prob_away_win": 0.2395576076957676,
-      "prob_draw": 0.1852481325656486,
-      "prob_home_win": 0.5751942597385838,
+      "prob_away_win": 0.22897727664538448,
+      "prob_draw": 0.1878837023935018,
+      "prob_home_win": 0.5831390209611137,
       "probability_source": "xgboost"
     },
     {
@@ -3015,9 +2995,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Feyenoord",
-      "prob_away_win": 0.039100606703650884,
-      "prob_draw": 0.08238472609007357,
-      "prob_home_win": 0.8785146672062756,
+      "prob_away_win": 0.042816567364835606,
+      "prob_draw": 0.08162280331182262,
+      "prob_home_win": 0.8755606293233418,
       "probability_source": "xgboost"
     },
     {
@@ -3035,9 +3015,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "NEC",
-      "prob_away_win": 0.15586420498746129,
-      "prob_draw": 0.24261626699008015,
-      "prob_home_win": 0.6015195280224586,
+      "prob_away_win": 0.15844960334540698,
+      "prob_draw": 0.23307493935091284,
+      "prob_home_win": 0.6084754573036801,
       "probability_source": "xgboost"
     },
     {
@@ -3055,9 +3035,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.6628201324127301,
-      "prob_draw": 0.20874656561623603,
-      "prob_home_win": 0.1284333019710339,
+      "prob_away_win": 0.6663628283079928,
+      "prob_draw": 0.2118494104219152,
+      "prob_home_win": 0.12178776127009198,
       "probability_source": "xgboost"
     },
     {
@@ -3075,9 +3055,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Excelsior",
-      "prob_away_win": 0.37092311907687575,
-      "prob_draw": 0.21981181302913516,
-      "prob_home_win": 0.4092650678939891,
+      "prob_away_win": 0.3644684721448459,
+      "prob_draw": 0.2193155164903766,
+      "prob_home_win": 0.4162160113647775,
       "probability_source": "xgboost"
     },
     {
@@ -3095,9 +3075,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.5486472187017942,
-      "prob_draw": 0.18820535664939647,
-      "prob_home_win": 0.26314742464880925,
+      "prob_away_win": 0.5400946081944384,
+      "prob_draw": 0.18836705388543182,
+      "prob_home_win": 0.27153833792012977,
       "probability_source": "xgboost"
     },
     {
@@ -3115,9 +3095,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "NEC",
-      "prob_away_win": 0.6296936151668685,
-      "prob_draw": 0.18556686386605847,
-      "prob_home_win": 0.18473952096707302,
+      "prob_away_win": 0.6237633048585037,
+      "prob_draw": 0.18989172397803955,
+      "prob_home_win": 0.18634497116345675,
       "probability_source": "xgboost"
     },
     {
@@ -3135,9 +3115,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "PEC Zwolle",
-      "prob_away_win": 0.33057982897165045,
-      "prob_draw": 0.3084842664181057,
-      "prob_home_win": 0.3609359046102439,
+      "prob_away_win": 0.32892081872357737,
+      "prob_draw": 0.3078099849155519,
+      "prob_home_win": 0.36326919636087074,
       "probability_source": "xgboost"
     },
     {
@@ -3155,9 +3135,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.11943421916986591,
-      "prob_draw": 0.11336520791363434,
-      "prob_home_win": 0.7672005729164998,
+      "prob_away_win": 0.1358873932279626,
+      "prob_draw": 0.13632242844358483,
+      "prob_home_win": 0.7277901783284526,
       "probability_source": "xgboost"
     },
     {
@@ -3175,9 +3155,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Telstar",
-      "prob_away_win": 0.4305180416445502,
-      "prob_draw": 0.27841081812789137,
-      "prob_home_win": 0.2910711402275584,
+      "prob_away_win": 0.4200524273192592,
+      "prob_draw": 0.27993071251259566,
+      "prob_home_win": 0.3000168601681452,
       "probability_source": "xgboost"
     },
     {
@@ -3193,11 +3173,11 @@
       "odds_home": null,
       "odds_draw": null,
       "odds_away": null,
-      "predicted_outcome": "away_win",
-      "predicted_winner": "Go Ahead Eagles",
-      "prob_away_win": 0.40134001721697515,
-      "prob_draw": 0.22012097754857213,
-      "prob_home_win": 0.3785390052344528,
+      "predicted_outcome": "home_win",
+      "predicted_winner": "Fortuna Sittard",
+      "prob_away_win": 0.39044761129803934,
+      "prob_draw": 0.21901741332798938,
+      "prob_home_win": 0.3905349753739713,
       "probability_source": "xgboost"
     },
     {
@@ -3215,9 +3195,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Feyenoord",
-      "prob_away_win": 0.49021305139152405,
-      "prob_draw": 0.28094874854567686,
-      "prob_home_win": 0.22883820006279915,
+      "prob_away_win": 0.48894542533254426,
+      "prob_draw": 0.2877997564295736,
+      "prob_home_win": 0.22325481823788215,
       "probability_source": "xgboost"
     },
     {
@@ -3235,9 +3215,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Heerenveen",
-      "prob_away_win": 0.6486410889744395,
-      "prob_draw": 0.16932936257616307,
-      "prob_home_win": 0.18202954844939742,
+      "prob_away_win": 0.650936921407797,
+      "prob_draw": 0.16739088744245717,
+      "prob_home_win": 0.1816721911497458,
       "probability_source": "xgboost"
     },
     {
@@ -3255,9 +3235,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.04130859102191643,
-      "prob_draw": 0.07206025816981024,
-      "prob_home_win": 0.8866311508082734,
+      "prob_away_win": 0.042225065515327655,
+      "prob_draw": 0.06924558452935128,
+      "prob_home_win": 0.8885293499553211,
       "probability_source": "xgboost"
     },
     {
@@ -3275,9 +3255,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Groningen",
-      "prob_away_win": 0.3163488283603092,
-      "prob_draw": 0.19811803942758582,
-      "prob_home_win": 0.485533132212105,
+      "prob_away_win": 0.28990611133714395,
+      "prob_draw": 0.19110057325826996,
+      "prob_home_win": 0.518993315404586,
       "probability_source": "xgboost"
     },
     {
@@ -3295,9 +3275,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "FC Utrecht",
-      "prob_away_win": 0.1814898411882729,
-      "prob_draw": 0.26550901791603143,
-      "prob_home_win": 0.5530011408956956,
+      "prob_away_win": 0.18150848316674767,
+      "prob_draw": 0.2912943136157564,
+      "prob_home_win": 0.5271972032174959,
       "probability_source": "xgboost"
     },
     {
@@ -3315,9 +3295,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Excelsior",
-      "prob_away_win": 0.3598071622963453,
-      "prob_draw": 0.19265782519280084,
-      "prob_home_win": 0.44753501251085387,
+      "prob_away_win": 0.3502256538668825,
+      "prob_draw": 0.1952178083463131,
+      "prob_home_win": 0.4545565377868044,
       "probability_source": "xgboost"
     },
     {
@@ -3335,9 +3315,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Heerenveen",
-      "prob_away_win": 0.5677038606487046,
-      "prob_draw": 0.1983849954831756,
-      "prob_home_win": 0.23391114386811984,
+      "prob_away_win": 0.5582226325981842,
+      "prob_draw": 0.20219975250887545,
+      "prob_home_win": 0.23957761489294038,
       "probability_source": "xgboost"
     },
     {
@@ -3355,9 +3335,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Feyenoord",
-      "prob_away_win": 0.4492133744451875,
-      "prob_draw": 0.25203635713168154,
-      "prob_home_win": 0.29875026842313096,
+      "prob_away_win": 0.4541860292865181,
+      "prob_draw": 0.24100258059512175,
+      "prob_home_win": 0.30481139011836017,
       "probability_source": "xgboost"
     },
     {
@@ -3375,9 +3355,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.09351256721087448,
-      "prob_draw": 0.2030242515029316,
-      "prob_home_win": 0.7034631812861939,
+      "prob_away_win": 0.09311157722013562,
+      "prob_draw": 0.19408063811811405,
+      "prob_home_win": 0.7128077846617503,
       "probability_source": "xgboost"
     },
     {
@@ -3395,9 +3375,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "AZ",
-      "prob_away_win": 0.1187754960543519,
-      "prob_draw": 0.18692062156848763,
-      "prob_home_win": 0.6943038823771605,
+      "prob_away_win": 0.11611350777551832,
+      "prob_draw": 0.1796059117003743,
+      "prob_home_win": 0.7042805805241074,
       "probability_source": "xgboost"
     },
     {
@@ -3415,9 +3395,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.07040434592853916,
-      "prob_draw": 0.10261897812333755,
-      "prob_home_win": 0.8269766759481233,
+      "prob_away_win": 0.07192949162457031,
+      "prob_draw": 0.10048885890434188,
+      "prob_home_win": 0.8275816494710878,
       "probability_source": "xgboost"
     },
     {
@@ -3435,9 +3415,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Fortuna Sittard",
-      "prob_away_win": 0.1271418652367483,
-      "prob_draw": 0.30784683990906153,
-      "prob_home_win": 0.5650112948541902,
+      "prob_away_win": 0.11420962858866311,
+      "prob_draw": 0.29557623635311536,
+      "prob_home_win": 0.5902141350582215,
       "probability_source": "xgboost"
     },
     {
@@ -3455,9 +3435,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Ajax",
-      "prob_away_win": 0.6785394541642011,
-      "prob_draw": 0.14708117344300883,
-      "prob_home_win": 0.17437937239279006,
+      "prob_away_win": 0.6901532756479953,
+      "prob_draw": 0.13904770401560707,
+      "prob_home_win": 0.17079902033639763,
       "probability_source": "xgboost"
     },
     {
@@ -3475,9 +3455,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "NEC",
-      "prob_away_win": 0.20982716010846483,
-      "prob_draw": 0.26286499728734186,
-      "prob_home_win": 0.5273078426041933,
+      "prob_away_win": 0.2015993105752297,
+      "prob_draw": 0.27011872618066396,
+      "prob_home_win": 0.5282819632441064,
       "probability_source": "xgboost"
     },
     {
@@ -3495,9 +3475,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Go Ahead Eagles",
-      "prob_away_win": 0.45901918811906534,
-      "prob_draw": 0.24949855303431037,
-      "prob_home_win": 0.29148225884662426,
+      "prob_away_win": 0.4575291274507869,
+      "prob_draw": 0.24822060187773176,
+      "prob_home_win": 0.2942502706714814,
       "probability_source": "xgboost"
     },
     {
@@ -3515,9 +3495,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "Excelsior",
-      "prob_away_win": 0.4058419602603437,
-      "prob_draw": 0.22832839970538701,
-      "prob_home_win": 0.3658296400342693,
+      "prob_away_win": 0.40036305171734876,
+      "prob_draw": 0.2332135293928664,
+      "prob_home_win": 0.36642341888978486,
       "probability_source": "xgboost"
     },
     {
@@ -3535,9 +3515,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "PSV",
-      "prob_away_win": 0.5498159930258272,
-      "prob_draw": 0.2565322738681143,
-      "prob_home_win": 0.1936517331060586,
+      "prob_away_win": 0.5597408586746763,
+      "prob_draw": 0.2501731299842826,
+      "prob_home_win": 0.1900860113410411,
       "probability_source": "xgboost"
     },
     {
@@ -3555,9 +3535,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Sparta Rotterdam",
-      "prob_away_win": 0.35181299620565903,
-      "prob_draw": 0.2015797844508232,
-      "prob_home_win": 0.44660721934351777,
+      "prob_away_win": 0.3401630262591919,
+      "prob_draw": 0.20849460842088016,
+      "prob_home_win": 0.4513423653199279,
       "probability_source": "xgboost"
     },
     {
@@ -3575,9 +3555,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "FC Twente",
-      "prob_away_win": 0.8174621016451012,
-      "prob_draw": 0.09195729777764419,
-      "prob_home_win": 0.0905806005772546,
+      "prob_away_win": 0.8215170490848721,
+      "prob_draw": 0.08788498714072726,
+      "prob_home_win": 0.09059796377440062,
       "probability_source": "xgboost"
     },
     {
@@ -3595,9 +3575,9 @@
       "odds_away": null,
       "predicted_outcome": "home_win",
       "predicted_winner": "Feyenoord",
-      "prob_away_win": 0.1629455606124046,
-      "prob_draw": 0.15052244054599886,
-      "prob_home_win": 0.6865319988415965,
+      "prob_away_win": 0.16890273193844035,
+      "prob_draw": 0.15535061389206728,
+      "prob_home_win": 0.6757466541694924,
       "probability_source": "xgboost"
     },
     {
@@ -3615,9 +3595,9 @@
       "odds_away": null,
       "predicted_outcome": "away_win",
       "predicted_winner": "AZ",
-      "prob_away_win": 0.6572432953466211,
-      "prob_draw": 0.1715048570783012,
-      "prob_home_win": 0.17125184757507775,
+      "prob_away_win": 0.6602592671602323,
+      "prob_draw": 0.166049468837398,
+      "prob_home_win": 0.1736912640023697,
       "probability_source": "xgboost"
     }
   ],
@@ -7023,6 +7003,33 @@
       "actual_score": "0-1",
       "winner_correct": true,
       "forecast_status": "archived"
+    },
+    {
+      "match_key": "2026-12-04|telstar|fc groningen",
+      "match_number": 131.0,
+      "round": 15.0,
+      "date": null,
+      "kickoff_utc": "2026-12-04 19:00:00+00:00",
+      "venue": "Sportpark Schoonenberg",
+      "home_team": "Telstar",
+      "away_team": "FC Groningen",
+      "odds_source": "weekly_market_consensus",
+      "odds_home": 2.99,
+      "odds_draw": 3.69,
+      "odds_away": 2.13,
+      "predicted_outcome": "away_win",
+      "predicted_winner": "FC Groningen",
+      "prob_away_win": 0.406045021899293,
+      "prob_draw": 0.3046988253764614,
+      "prob_home_win": 0.2892561527242455,
+      "probability_source": "market_calibrated",
+      "snapshot_at_utc": "2026-12-04T16:03:17.351443+00:00",
+      "home_goals": 1,
+      "away_goals": 1,
+      "actual_outcome": "draw",
+      "actual_score": "1-1",
+      "winner_correct": false,
+      "forecast_status": "archived"
     }
   ],
   "current_table": [
@@ -7124,6 +7131,18 @@
     },
     {
       "rank": 9,
+      "team": "FC Groningen",
+      "played": 15,
+      "wins": 4,
+      "draws": 5,
+      "losses": 6,
+      "gf": 32,
+      "ga": 33,
+      "points": 17,
+      "gd": -1
+    },
+    {
+      "rank": 10,
       "team": "Go Ahead Eagles",
       "played": 14,
       "wins": 4,
@@ -7135,7 +7154,7 @@
       "gd": -8
     },
     {
-      "rank": 10,
+      "rank": 11,
       "team": "Excelsior",
       "played": 14,
       "wins": 5,
@@ -7145,18 +7164,6 @@
       "ga": 31,
       "points": 17,
       "gd": -11
-    },
-    {
-      "rank": 11,
-      "team": "FC Groningen",
-      "played": 14,
-      "wins": 4,
-      "draws": 4,
-      "losses": 6,
-      "gf": 31,
-      "ga": 32,
-      "points": 16,
-      "gd": -1
     },
     {
       "rank": 12,
@@ -7209,13 +7216,13 @@
     {
       "rank": 16,
       "team": "Telstar",
-      "played": 14,
+      "played": 15,
       "wins": 2,
-      "draws": 4,
+      "draws": 5,
       "losses": 8,
-      "gf": 19,
-      "ga": 29,
-      "points": 10,
+      "gf": 20,
+      "ga": 30,
+      "points": 11,
       "gd": -10
     },
     {
@@ -7247,236 +7254,236 @@
     {
       "projected_rank": 1,
       "team": "PSV",
-      "expected_points": 78.291,
-      "expected_gd": 50.2545,
-      "expected_rank": 1.3286000000000002,
-      "champion_prob": 0.761,
-      "top2_prob": 0.932,
-      "top3_prob": 0.9812000000000001,
-      "top5_prob": 0.9998,
+      "expected_points": 78.3409,
+      "expected_gd": 50.3556,
+      "expected_rank": 1.323,
+      "champion_prob": 0.7607,
+      "top2_prob": 0.9377,
+      "top3_prob": 0.9833999999999999,
+      "top5_prob": 0.9996999999999999,
       "bottom3_prob": 0.0,
       "relegation_prob": 0.0
     },
     {
       "projected_rank": 2,
       "team": "FC Twente",
-      "expected_points": 72.2293,
-      "expected_gd": 34.6828,
-      "expected_rank": 2.5111,
-      "champion_prob": 0.1548,
-      "top2_prob": 0.5853999999999999,
-      "top3_prob": 0.8237999999999999,
-      "top5_prob": 0.9854999999999998,
+      "expected_points": 72.0284,
+      "expected_gd": 34.5108,
+      "expected_rank": 2.56,
+      "champion_prob": 0.1539,
+      "top2_prob": 0.5676,
+      "top3_prob": 0.8067,
+      "top5_prob": 0.9829,
       "bottom3_prob": 0.0,
       "relegation_prob": 0.0
     },
     {
       "projected_rank": 3,
       "team": "Ajax",
-      "expected_points": 68.6729,
-      "expected_gd": 31.104,
-      "expected_rank": 3.331,
-      "champion_prob": 0.0552,
-      "top2_prob": 0.2746,
-      "top3_prob": 0.5892999999999999,
-      "top5_prob": 0.9388999999999998,
+      "expected_points": 68.6148,
+      "expected_gd": 31.0558,
+      "expected_rank": 3.3504000000000005,
+      "champion_prob": 0.0555,
+      "top2_prob": 0.27040000000000003,
+      "top3_prob": 0.5837000000000001,
+      "top5_prob": 0.9386000000000001,
       "bottom3_prob": 0.0,
       "relegation_prob": 0.0
     },
     {
       "projected_rank": 4,
       "team": "Feyenoord",
-      "expected_points": 66.0038,
-      "expected_gd": 30.6221,
-      "expected_rank": 3.9200999999999997,
-      "champion_prob": 0.0195,
-      "top2_prob": 0.1412,
-      "top3_prob": 0.37529999999999997,
-      "top5_prob": 0.8832,
+      "expected_points": 66.0645,
+      "expected_gd": 30.5618,
+      "expected_rank": 3.9062,
+      "champion_prob": 0.0222,
+      "top2_prob": 0.1491,
+      "top3_prob": 0.3805,
+      "top5_prob": 0.8741,
       "bottom3_prob": 0.0,
       "relegation_prob": 0.0
     },
     {
       "projected_rank": 5,
       "team": "Heerenveen",
-      "expected_points": 61.965,
-      "expected_gd": 18.0208,
-      "expected_rank": 4.9641,
-      "champion_prob": 0.005,
-      "top2_prob": 0.0353,
-      "top3_prob": 0.1254,
-      "top5_prob": 0.6135,
+      "expected_points": 61.9805,
+      "expected_gd": 18.0662,
+      "expected_rank": 4.9779,
+      "champion_prob": 0.0037,
+      "top2_prob": 0.0392,
+      "top3_prob": 0.1259,
+      "top5_prob": 0.6003000000000001,
       "bottom3_prob": 0.0,
       "relegation_prob": 0.0
     },
     {
       "projected_rank": 6,
       "team": "AZ",
-      "expected_points": 61.448,
-      "expected_gd": 18.069,
-      "expected_rank": 5.0738,
-      "champion_prob": 0.0045,
-      "top2_prob": 0.0315,
-      "top3_prob": 0.1048,
-      "top5_prob": 0.5680000000000001,
+      "expected_points": 61.851,
+      "expected_gd": 18.3189,
+      "expected_rank": 5.0051000000000005,
+      "champion_prob": 0.004,
+      "top2_prob": 0.036000000000000004,
+      "top3_prob": 0.1198,
+      "top5_prob": 0.5926,
       "bottom3_prob": 0.0,
       "relegation_prob": 0.0
     },
     {
       "projected_rank": 7,
       "team": "NEC",
-      "expected_points": 45.2957,
-      "expected_gd": -1.6838,
-      "expected_rank": 8.9625,
+      "expected_points": 45.5403,
+      "expected_gd": -1.4746,
+      "expected_rank": 8.8612,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
-      "top3_prob": 0.0001,
-      "top5_prob": 0.0041,
-      "bottom3_prob": 0.0048,
-      "relegation_prob": 0.0012
+      "top3_prob": 0.0,
+      "top5_prob": 0.0040999999999999995,
+      "bottom3_prob": 0.0039,
+      "relegation_prob": 0.0009
     },
     {
       "projected_rank": 8,
       "team": "Fortuna Sittard",
-      "expected_points": 44.5051,
-      "expected_gd": -6.4147,
-      "expected_rank": 9.389500000000002,
+      "expected_points": 44.5347,
+      "expected_gd": -6.4163,
+      "expected_rank": 9.3405,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
-      "top5_prob": 0.0024,
-      "bottom3_prob": 0.005200000000000001,
-      "relegation_prob": 0.0008
+      "top5_prob": 0.0034000000000000002,
+      "bottom3_prob": 0.0041,
+      "relegation_prob": 0.0003
     },
     {
       "projected_rank": 9,
       "team": "FC Groningen",
-      "expected_points": 43.8389,
-      "expected_gd": -0.8802,
-      "expected_rank": 9.513399999999999,
+      "expected_points": 43.3508,
+      "expected_gd": -0.9273,
+      "expected_rank": 9.6473,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
       "top5_prob": 0.0026,
-      "bottom3_prob": 0.0109,
-      "relegation_prob": 0.0028
+      "bottom3_prob": 0.008400000000000001,
+      "relegation_prob": 0.0013
     },
     {
       "projected_rank": 10,
       "team": "FC Utrecht",
-      "expected_points": 42.121,
-      "expected_gd": -13.489,
-      "expected_rank": 10.4492,
+      "expected_points": 41.7242,
+      "expected_gd": -13.8639,
+      "expected_rank": 10.5583,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
-      "top5_prob": 0.0012000000000000001,
-      "bottom3_prob": 0.020999999999999998,
-      "relegation_prob": 0.0048000000000000004
+      "top5_prob": 0.0009,
+      "bottom3_prob": 0.021699999999999997,
+      "relegation_prob": 0.0054
     },
     {
       "projected_rank": 11,
       "team": "Go Ahead Eagles",
-      "expected_points": 40.3516,
-      "expected_gd": -12.5952,
-      "expected_rank": 11.168899999999999,
+      "expected_points": 40.1838,
+      "expected_gd": -12.7047,
+      "expected_rank": 11.200099999999999,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
-      "top5_prob": 0.0003,
-      "bottom3_prob": 0.0393,
-      "relegation_prob": 0.0083
+      "top5_prob": 0.00039999999999999996,
+      "bottom3_prob": 0.0392,
+      "relegation_prob": 0.0109
     },
     {
       "projected_rank": 12,
       "team": "SC Cambuur",
-      "expected_points": 39.5969,
-      "expected_gd": -7.8358,
-      "expected_rank": 11.364400000000002,
+      "expected_points": 39.4224,
+      "expected_gd": -7.9347,
+      "expected_rank": 11.377699999999999,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
-      "top3_prob": 0.0001,
-      "top5_prob": 0.0005,
-      "bottom3_prob": 0.043199999999999995,
-      "relegation_prob": 0.0127
+      "top3_prob": 0.0,
+      "top5_prob": 0.0003,
+      "bottom3_prob": 0.0453,
+      "relegation_prob": 0.011000000000000001
     },
     {
       "projected_rank": 13,
       "team": "Excelsior",
-      "expected_points": 38.0946,
-      "expected_gd": -17.9137,
-      "expected_rank": 12.2907,
+      "expected_points": 38.243,
+      "expected_gd": -17.8426,
+      "expected_rank": 12.166699999999999,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
-      "top5_prob": 0.0,
-      "bottom3_prob": 0.0929,
-      "relegation_prob": 0.0269
+      "top5_prob": 0.0001,
+      "bottom3_prob": 0.0846,
+      "relegation_prob": 0.024700000000000003
     },
     {
       "projected_rank": 14,
       "team": "PEC Zwolle",
-      "expected_points": 35.7916,
-      "expected_gd": -17.1256,
-      "expected_rank": 13.2019,
+      "expected_points": 35.8653,
+      "expected_gd": -17.0503,
+      "expected_rank": 13.1415,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
       "top5_prob": 0.0,
-      "bottom3_prob": 0.1535,
-      "relegation_prob": 0.0514
+      "bottom3_prob": 0.14959999999999998,
+      "relegation_prob": 0.045099999999999994
     },
     {
       "projected_rank": 15,
       "team": "Sparta Rotterdam",
-      "expected_points": 33.2652,
-      "expected_gd": -19.5807,
-      "expected_rank": 14.2439,
+      "expected_points": 33.36,
+      "expected_gd": -19.4834,
+      "expected_rank": 14.166,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
       "top5_prob": 0.0,
-      "bottom3_prob": 0.3106,
-      "relegation_prob": 0.1266
+      "bottom3_prob": 0.29730000000000006,
+      "relegation_prob": 0.11420000000000001
     },
     {
       "projected_rank": 16,
       "team": "Telstar",
-      "expected_points": 29.3932,
-      "expected_gd": -18.893,
-      "expected_rank": 15.5192,
+      "expected_points": 28.9854,
+      "expected_gd": -18.7321,
+      "expected_rank": 15.6377,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
       "top5_prob": 0.0,
-      "bottom3_prob": 0.6122,
-      "relegation_prob": 0.3269
+      "bottom3_prob": 0.6365,
+      "relegation_prob": 0.3527
     },
     {
       "projected_rank": 17,
       "team": "ADO Den Haag",
-      "expected_points": 28.0596,
-      "expected_gd": -21.5829,
-      "expected_rank": 15.930700000000002,
+      "expected_points": 27.8801,
+      "expected_gd": -21.7935,
+      "expected_rank": 15.9496,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
       "top5_prob": 0.0,
-      "bottom3_prob": 0.7135,
-      "relegation_prob": 0.46740000000000004
+      "bottom3_prob": 0.7177999999999999,
+      "relegation_prob": 0.4638
     },
     {
       "projected_rank": 18,
       "team": "Willem II",
-      "expected_points": 17.8967,
-      "expected_gd": -44.7586,
-      "expected_rank": 17.837,
+      "expected_points": 18.0099,
+      "expected_gd": -44.6457,
+      "expected_rank": 17.8308,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
       "top5_prob": 0.0,
-      "bottom3_prob": 0.9929,
-      "relegation_prob": 0.9702000000000001
+      "bottom3_prob": 0.9916,
+      "relegation_prob": 0.9697
     }
   ],
   "champions": [
@@ -7484,13 +7491,13 @@
       "champion_rank": 1,
       "projected_rank": 1,
       "team": "PSV",
-      "expected_points": 78.291,
-      "expected_gd": 50.2545,
-      "expected_rank": 1.3286000000000002,
-      "champion_prob": 0.761,
-      "top2_prob": 0.932,
-      "top3_prob": 0.9812000000000001,
-      "top5_prob": 0.9998,
+      "expected_points": 78.3409,
+      "expected_gd": 50.3556,
+      "expected_rank": 1.323,
+      "champion_prob": 0.7607,
+      "top2_prob": 0.9377,
+      "top3_prob": 0.9833999999999999,
+      "top5_prob": 0.9996999999999999,
       "bottom3_prob": 0.0,
       "relegation_prob": 0.0
     },
@@ -7498,13 +7505,13 @@
       "champion_rank": 2,
       "projected_rank": 2,
       "team": "FC Twente",
-      "expected_points": 72.2293,
-      "expected_gd": 34.6828,
-      "expected_rank": 2.5111,
-      "champion_prob": 0.1548,
-      "top2_prob": 0.5853999999999999,
-      "top3_prob": 0.8237999999999999,
-      "top5_prob": 0.9854999999999998,
+      "expected_points": 72.0284,
+      "expected_gd": 34.5108,
+      "expected_rank": 2.56,
+      "champion_prob": 0.1539,
+      "top2_prob": 0.5676,
+      "top3_prob": 0.8067,
+      "top5_prob": 0.9829,
       "bottom3_prob": 0.0,
       "relegation_prob": 0.0
     },
@@ -7512,13 +7519,13 @@
       "champion_rank": 3,
       "projected_rank": 3,
       "team": "Ajax",
-      "expected_points": 68.6729,
-      "expected_gd": 31.104,
-      "expected_rank": 3.331,
-      "champion_prob": 0.0552,
-      "top2_prob": 0.2746,
-      "top3_prob": 0.5892999999999999,
-      "top5_prob": 0.9388999999999998,
+      "expected_points": 68.6148,
+      "expected_gd": 31.0558,
+      "expected_rank": 3.3504000000000005,
+      "champion_prob": 0.0555,
+      "top2_prob": 0.27040000000000003,
+      "top3_prob": 0.5837000000000001,
+      "top5_prob": 0.9386000000000001,
       "bottom3_prob": 0.0,
       "relegation_prob": 0.0
     },
@@ -7526,41 +7533,41 @@
       "champion_rank": 4,
       "projected_rank": 4,
       "team": "Feyenoord",
-      "expected_points": 66.0038,
-      "expected_gd": 30.6221,
-      "expected_rank": 3.9200999999999997,
-      "champion_prob": 0.0195,
-      "top2_prob": 0.1412,
-      "top3_prob": 0.37529999999999997,
-      "top5_prob": 0.8832,
+      "expected_points": 66.0645,
+      "expected_gd": 30.5618,
+      "expected_rank": 3.9062,
+      "champion_prob": 0.0222,
+      "top2_prob": 0.1491,
+      "top3_prob": 0.3805,
+      "top5_prob": 0.8741,
       "bottom3_prob": 0.0,
       "relegation_prob": 0.0
     },
     {
       "champion_rank": 5,
-      "projected_rank": 5,
-      "team": "Heerenveen",
-      "expected_points": 61.965,
-      "expected_gd": 18.0208,
-      "expected_rank": 4.9641,
-      "champion_prob": 0.005,
-      "top2_prob": 0.0353,
-      "top3_prob": 0.1254,
-      "top5_prob": 0.6135,
+      "projected_rank": 6,
+      "team": "AZ",
+      "expected_points": 61.851,
+      "expected_gd": 18.3189,
+      "expected_rank": 5.0051000000000005,
+      "champion_prob": 0.004,
+      "top2_prob": 0.036000000000000004,
+      "top3_prob": 0.1198,
+      "top5_prob": 0.5926,
       "bottom3_prob": 0.0,
       "relegation_prob": 0.0
     },
     {
       "champion_rank": 6,
-      "projected_rank": 6,
-      "team": "AZ",
-      "expected_points": 61.448,
-      "expected_gd": 18.069,
-      "expected_rank": 5.0738,
-      "champion_prob": 0.0045,
-      "top2_prob": 0.0315,
-      "top3_prob": 0.1048,
-      "top5_prob": 0.5680000000000001,
+      "projected_rank": 5,
+      "team": "Heerenveen",
+      "expected_points": 61.9805,
+      "expected_gd": 18.0662,
+      "expected_rank": 4.9779,
+      "champion_prob": 0.0037,
+      "top2_prob": 0.0392,
+      "top3_prob": 0.1259,
+      "top5_prob": 0.6003000000000001,
       "bottom3_prob": 0.0,
       "relegation_prob": 0.0
     },
@@ -7568,169 +7575,169 @@
       "champion_rank": 7,
       "projected_rank": 7,
       "team": "NEC",
-      "expected_points": 45.2957,
-      "expected_gd": -1.6838,
-      "expected_rank": 8.9625,
+      "expected_points": 45.5403,
+      "expected_gd": -1.4746,
+      "expected_rank": 8.8612,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
-      "top3_prob": 0.0001,
-      "top5_prob": 0.0041,
-      "bottom3_prob": 0.0048,
-      "relegation_prob": 0.0012
+      "top3_prob": 0.0,
+      "top5_prob": 0.0040999999999999995,
+      "bottom3_prob": 0.0039,
+      "relegation_prob": 0.0009
     },
     {
       "champion_rank": 8,
       "projected_rank": 8,
       "team": "Fortuna Sittard",
-      "expected_points": 44.5051,
-      "expected_gd": -6.4147,
-      "expected_rank": 9.389500000000002,
+      "expected_points": 44.5347,
+      "expected_gd": -6.4163,
+      "expected_rank": 9.3405,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
-      "top5_prob": 0.0024,
-      "bottom3_prob": 0.005200000000000001,
-      "relegation_prob": 0.0008
+      "top5_prob": 0.0034000000000000002,
+      "bottom3_prob": 0.0041,
+      "relegation_prob": 0.0003
     },
     {
       "champion_rank": 9,
       "projected_rank": 9,
       "team": "FC Groningen",
-      "expected_points": 43.8389,
-      "expected_gd": -0.8802,
-      "expected_rank": 9.513399999999999,
+      "expected_points": 43.3508,
+      "expected_gd": -0.9273,
+      "expected_rank": 9.6473,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
       "top5_prob": 0.0026,
-      "bottom3_prob": 0.0109,
-      "relegation_prob": 0.0028
+      "bottom3_prob": 0.008400000000000001,
+      "relegation_prob": 0.0013
     },
     {
       "champion_rank": 10,
       "projected_rank": 10,
       "team": "FC Utrecht",
-      "expected_points": 42.121,
-      "expected_gd": -13.489,
-      "expected_rank": 10.4492,
+      "expected_points": 41.7242,
+      "expected_gd": -13.8639,
+      "expected_rank": 10.5583,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
-      "top5_prob": 0.0012000000000000001,
-      "bottom3_prob": 0.020999999999999998,
-      "relegation_prob": 0.0048000000000000004
+      "top5_prob": 0.0009,
+      "bottom3_prob": 0.021699999999999997,
+      "relegation_prob": 0.0054
     },
     {
       "champion_rank": 11,
       "projected_rank": 11,
       "team": "Go Ahead Eagles",
-      "expected_points": 40.3516,
-      "expected_gd": -12.5952,
-      "expected_rank": 11.168899999999999,
+      "expected_points": 40.1838,
+      "expected_gd": -12.7047,
+      "expected_rank": 11.200099999999999,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
-      "top5_prob": 0.0003,
-      "bottom3_prob": 0.0393,
-      "relegation_prob": 0.0083
+      "top5_prob": 0.00039999999999999996,
+      "bottom3_prob": 0.0392,
+      "relegation_prob": 0.0109
     },
     {
       "champion_rank": 12,
       "projected_rank": 12,
       "team": "SC Cambuur",
-      "expected_points": 39.5969,
-      "expected_gd": -7.8358,
-      "expected_rank": 11.364400000000002,
+      "expected_points": 39.4224,
+      "expected_gd": -7.9347,
+      "expected_rank": 11.377699999999999,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
-      "top3_prob": 0.0001,
-      "top5_prob": 0.0005,
-      "bottom3_prob": 0.043199999999999995,
-      "relegation_prob": 0.0127
+      "top3_prob": 0.0,
+      "top5_prob": 0.0003,
+      "bottom3_prob": 0.0453,
+      "relegation_prob": 0.011000000000000001
     },
     {
       "champion_rank": 13,
       "projected_rank": 13,
       "team": "Excelsior",
-      "expected_points": 38.0946,
-      "expected_gd": -17.9137,
-      "expected_rank": 12.2907,
+      "expected_points": 38.243,
+      "expected_gd": -17.8426,
+      "expected_rank": 12.166699999999999,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
-      "top5_prob": 0.0,
-      "bottom3_prob": 0.0929,
-      "relegation_prob": 0.0269
+      "top5_prob": 0.0001,
+      "bottom3_prob": 0.0846,
+      "relegation_prob": 0.024700000000000003
     },
     {
       "champion_rank": 14,
       "projected_rank": 14,
       "team": "PEC Zwolle",
-      "expected_points": 35.7916,
-      "expected_gd": -17.1256,
-      "expected_rank": 13.2019,
+      "expected_points": 35.8653,
+      "expected_gd": -17.0503,
+      "expected_rank": 13.1415,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
       "top5_prob": 0.0,
-      "bottom3_prob": 0.1535,
-      "relegation_prob": 0.0514
+      "bottom3_prob": 0.14959999999999998,
+      "relegation_prob": 0.045099999999999994
     },
     {
       "champion_rank": 15,
       "projected_rank": 15,
       "team": "Sparta Rotterdam",
-      "expected_points": 33.2652,
-      "expected_gd": -19.5807,
-      "expected_rank": 14.2439,
+      "expected_points": 33.36,
+      "expected_gd": -19.4834,
+      "expected_rank": 14.166,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
       "top5_prob": 0.0,
-      "bottom3_prob": 0.3106,
-      "relegation_prob": 0.1266
+      "bottom3_prob": 0.29730000000000006,
+      "relegation_prob": 0.11420000000000001
     },
     {
       "champion_rank": 16,
       "projected_rank": 16,
       "team": "Telstar",
-      "expected_points": 29.3932,
-      "expected_gd": -18.893,
-      "expected_rank": 15.5192,
+      "expected_points": 28.9854,
+      "expected_gd": -18.7321,
+      "expected_rank": 15.6377,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
       "top5_prob": 0.0,
-      "bottom3_prob": 0.6122,
-      "relegation_prob": 0.3269
+      "bottom3_prob": 0.6365,
+      "relegation_prob": 0.3527
     },
     {
       "champion_rank": 17,
       "projected_rank": 17,
       "team": "ADO Den Haag",
-      "expected_points": 28.0596,
-      "expected_gd": -21.5829,
-      "expected_rank": 15.930700000000002,
+      "expected_points": 27.8801,
+      "expected_gd": -21.7935,
+      "expected_rank": 15.9496,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
       "top5_prob": 0.0,
-      "bottom3_prob": 0.7135,
-      "relegation_prob": 0.46740000000000004
+      "bottom3_prob": 0.7177999999999999,
+      "relegation_prob": 0.4638
     },
     {
       "champion_rank": 18,
       "projected_rank": 18,
       "team": "Willem II",
-      "expected_points": 17.8967,
-      "expected_gd": -44.7586,
-      "expected_rank": 17.837,
+      "expected_points": 18.0099,
+      "expected_gd": -44.6457,
+      "expected_rank": 17.8308,
       "champion_prob": 0.0,
       "top2_prob": 0.0,
       "top3_prob": 0.0,
       "top5_prob": 0.0,
-      "bottom3_prob": 0.9929,
-      "relegation_prob": 0.9702000000000001
+      "bottom3_prob": 0.9916,
+      "relegation_prob": 0.9697
     }
   ],
   "injuries": [
@@ -8951,9 +8958,9 @@
       "actual_draw_rate": 0.26143790849673204
     },
     "current_season": {
-      "rows": 82,
-      "accuracy": 0.4878048780487805,
-      "log_loss": 1.042528112623843
+      "rows": 83,
+      "accuracy": 0.4819277108433735,
+      "log_loss": 1.0442859841345733
     }
   },
   "downloads": {
