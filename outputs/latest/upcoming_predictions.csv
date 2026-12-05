@@ -10,17 +10,17 @@ match_key,match_number,round,date,kickoff_utc,venue,home_team,away_team,odds_sou
 2026-12-12|fc utrecht|fortuna sittard,140,16,2026-12-12,2026-12-12 15:30:00+00:00,Stadion Galgenwaard,FC Utrecht,Fortuna Sittard,,,,,home_win,FC Utrecht,0.2327161584200991,0.32204026200225583,0.4452435795776451,xgboost
 2026-12-12|heerenveen|go ahead eagles,142,16,2026-12-12,2026-12-12 17:45:00+00:00,Abe Lenstra Stadion,Heerenveen,Go Ahead Eagles,,,,,home_win,Heerenveen,0.20625818082323327,0.20402159015211005,0.5897202290246567,xgboost
 2026-12-12|pec zwolle|excelsior,141,16,2026-12-12,2026-12-12 20:00:00+00:00,MAC³PARK Stadion,PEC Zwolle,Excelsior,,,,,home_win,PEC Zwolle,0.3641815926085676,0.2649231512171195,0.3708952561743129,xgboost
-2026-12-13|psv|telstar,139,16,2026-12-13,2026-12-13 11:15:00+00:00,Philips Stadion,PSV,Telstar,,,,,home_win,PSV,0.03935764940508295,0.07021564392266212,0.8904267066722549,xgboost
+2026-12-13|psv|telstar,139,16,2026-12-13,2026-12-13 11:15:00+00:00,Philips Stadion,PSV,Telstar,,,,,home_win,PSV,0.044599691531009386,0.0787045169455707,0.8766957915234199,xgboost
 2026-12-13|willem ii|ado den haag,138,16,2026-12-13,2026-12-13 13:30:00+00:00,Koning Willem II Stadion,Willem II,ADO Den Haag,,,,,away_win,ADO Den Haag,0.41762485688782797,0.2431202698963513,0.3392548732158207,xgboost
-2026-12-13|fc groningen|feyenoord,144,16,2026-12-13,2026-12-13 13:30:00+00:00,Euroborg,FC Groningen,Feyenoord,,,,,away_win,Feyenoord,0.5101893124207505,0.2551738016184694,0.23463688596078006,xgboost
+2026-12-13|fc groningen|feyenoord,144,16,2026-12-13,2026-12-13 13:30:00+00:00,Euroborg,FC Groningen,Feyenoord,pinnacle_live,4.08,4.27,1.7142857142857144,away_win,Feyenoord,0.5149113829129637,0.2687392965353709,0.21634932055166542,market_calibrated
 2026-12-13|az|nec,136,16,2026-12-13,2026-12-13 15:45:00+00:00,AFAS Stadion,AZ,NEC,,,,,home_win,AZ,0.19949873745410465,0.23969528583529445,0.560805976710601,xgboost
 2026-12-13|ajax|sc cambuur,137,16,2026-12-13,2026-12-13 19:00:00+00:00,Johan Cruyff Arena,Ajax,SC Cambuur,,,,,home_win,Ajax,0.1461298620654042,0.2590340126650083,0.5948361252695875,xgboost
-2026-12-18|telstar|willem ii,151,17,2026-12-18,2026-12-18 19:00:00+00:00,Sportpark Schoonenberg,Telstar,Willem II,,,,,home_win,Telstar,0.16710772942745136,0.29803482502243467,0.5348574455501139,xgboost
+2026-12-18|telstar|willem ii,151,17,2026-12-18,2026-12-18 19:00:00+00:00,Sportpark Schoonenberg,Telstar,Willem II,,,,,home_win,Telstar,0.15224236155871954,0.27300069023877677,0.5747569482025037,xgboost
 2026-12-19|excelsior|az,153,17,2026-12-19,2026-12-19 15:30:00+00:00,Stadion Woudestein,Excelsior,AZ,,,,,away_win,AZ,0.5338414668491336,0.20788676422484725,0.25827176892601916,xgboost
 2026-12-19|fortuna sittard|sparta rotterdam,145,17,2026-12-19,2026-12-19 17:45:00+00:00,Fortuna Sittard Stadion,Fortuna Sittard,Sparta Rotterdam,,,,,draw,Gelijk,0.33206917078025194,0.34904483820178756,0.3188859910179605,xgboost
 2026-12-19|fc utrecht|heerenveen,149,17,2026-12-19,2026-12-19 20:00:00+00:00,Stadion Galgenwaard,FC Utrecht,Heerenveen,,,,,away_win,Heerenveen,0.44076087355798915,0.2650907827506684,0.29414834369134246,xgboost
 2026-12-20|nec|ado den haag,152,17,2026-12-20,2026-12-20 11:15:00+00:00,Goffertstadion,NEC,ADO Den Haag,,,,,home_win,NEC,0.09733345744127465,0.23879572579843264,0.6638708167602927,xgboost
-2026-12-20|sc cambuur|fc groningen,147,17,2026-12-20,2026-12-20 13:30:00+00:00,Kooi Stadion,SC Cambuur,FC Groningen,,,,,away_win,FC Groningen,0.5644952912681895,0.1953974546950353,0.24010725403677516,xgboost
+2026-12-20|sc cambuur|fc groningen,147,17,2026-12-20,2026-12-20 13:30:00+00:00,Kooi Stadion,SC Cambuur,FC Groningen,,,,,away_win,FC Groningen,0.5814381544141876,0.18490908457764982,0.23365276100816265,xgboost
 2026-12-20|feyenoord|fc twente,148,17,2026-12-20,2026-12-20 13:30:00+00:00,De Kuip,Feyenoord,FC Twente,,,,,away_win,FC Twente,0.354370230982797,0.31272079625114707,0.3329089727660559,xgboost
 2026-12-20|go ahead eagles|ajax,146,17,2026-12-20,2026-12-20 15:45:00+00:00,De Adelaarshorst,Go Ahead Eagles,Ajax,,,,,away_win,Ajax,0.5797081165028963,0.2225445897550457,0.197747293742058,xgboost
 2026-12-20|psv|pec zwolle,150,17,2026-12-20,2026-12-20 19:00:00+00:00,Philips Stadion,PSV,PEC Zwolle,,,,,home_win,PSV,0.03566169910720666,0.08098689086417239,0.8833514100286209,xgboost
@@ -30,47 +30,47 @@ match_key,match_number,round,date,kickoff_utc,venue,home_team,away_team,odds_sou
 2027-01-09|willem ii|ajax,156,18,2027-01-09,2027-01-09 19:00:00+00:00,Koning Willem II Stadion,Willem II,Ajax,,,,,away_win,Ajax,0.7488739037415237,0.14700393144177912,0.10412216481669714,xgboost
 2027-01-09|az|heerenveen,157,18,2027-01-09,2027-01-09 20:00:00+00:00,AFAS Stadion,AZ,Heerenveen,,,,,away_win,Heerenveen,0.435397524037151,0.21085045033806404,0.35375202562478497,xgboost
 2027-01-10|nec|sc cambuur,161,18,2027-01-10,2027-01-10 11:15:00+00:00,Goffertstadion,NEC,SC Cambuur,,,,,home_win,NEC,0.2035160662685868,0.2612957205422085,0.5351882131892047,xgboost
-2027-01-10|ado den haag|telstar,154,18,2027-01-10,2027-01-10 13:30:00+00:00,ADO Den Haag Stadium,ADO Den Haag,Telstar,,,,,away_win,Telstar,0.4045422414112376,0.2334179928326856,0.36203976575607677,xgboost
+2027-01-10|ado den haag|telstar,154,18,2027-01-10,2027-01-10 13:30:00+00:00,ADO Den Haag Stadium,ADO Den Haag,Telstar,,,,,away_win,Telstar,0.4157400722799627,0.2377006879173251,0.34655923980271225,xgboost
 2027-01-10|feyenoord|psv,159,18,2027-01-10,2027-01-10 13:30:00+00:00,De Kuip,Feyenoord,PSV,,,,,away_win,PSV,0.43258758665601804,0.28792097528706595,0.27949143805691606,xgboost
-2027-01-10|fc groningen|go ahead eagles,158,18,2027-01-10,2027-01-10 15:45:00+00:00,Euroborg,FC Groningen,Go Ahead Eagles,,,,,home_win,FC Groningen,0.2620530333158624,0.2559206626762083,0.48202630400792934,xgboost
+2027-01-10|fc groningen|go ahead eagles,158,18,2027-01-10,2027-01-10 15:45:00+00:00,Euroborg,FC Groningen,Go Ahead Eagles,,,,,home_win,FC Groningen,0.2636053737153796,0.24503430832290984,0.4913603179617105,xgboost
 2027-01-15|heerenveen|sparta rotterdam,169,19,2027-01-15,2027-01-15 19:00:00+00:00,Abe Lenstra Stadion,Heerenveen,Sparta Rotterdam,,,,,home_win,Heerenveen,0.14784801875423767,0.2291592579640771,0.6229927232816852,xgboost
-2027-01-16|telstar|nec,170,19,2027-01-16,2027-01-16 15:30:00+00:00,Sportpark Schoonenberg,Telstar,NEC,,,,,away_win,NEC,0.6189744360150637,0.19404039988626562,0.1869851640986706,xgboost
+2027-01-16|telstar|nec,170,19,2027-01-16,2027-01-16 15:30:00+00:00,Sportpark Schoonenberg,Telstar,NEC,,,,,away_win,NEC,0.6365294974892428,0.17845346174547275,0.1850170407652844,xgboost
 2027-01-16|excelsior|feyenoord,165,19,2027-01-16,2027-01-16 17:45:00+00:00,Stadion Woudestein,Excelsior,Feyenoord,,,,,away_win,Feyenoord,0.6460818060109534,0.19667772363792874,0.15724047035111782,xgboost
 2027-01-16|ado den haag|pec zwolle,167,19,2027-01-16,2027-01-16 19:00:00+00:00,ADO Den Haag Stadium,ADO Den Haag,PEC Zwolle,,,,,home_win,ADO Den Haag,0.352098814318906,0.2114861972662807,0.43641498841481335,xgboost
 2027-01-16|fortuna sittard|psv,163,19,2027-01-16,2027-01-16 20:00:00+00:00,Fortuna Sittard Stadion,Fortuna Sittard,PSV,,,,,away_win,PSV,0.7372848067490274,0.14412475654259654,0.11859043670837606,xgboost
 2027-01-17|fc utrecht|fc twente,164,19,2027-01-17,2027-01-17 11:15:00+00:00,Stadion Galgenwaard,FC Utrecht,FC Twente,,,,,away_win,FC Twente,0.5535695135443954,0.26709078763751765,0.17933969881808687,xgboost
-2027-01-17|ajax|fc groningen,166,19,2027-01-17,2027-01-17 13:30:00+00:00,Johan Cruyff Arena,Ajax,FC Groningen,,,,,home_win,Ajax,0.1813334476195359,0.22553981004992277,0.5931267423305413,xgboost
+2027-01-17|ajax|fc groningen,166,19,2027-01-17,2027-01-17 13:30:00+00:00,Johan Cruyff Arena,Ajax,FC Groningen,,,,,home_win,Ajax,0.19615781443511807,0.2125605246514575,0.5912816609134245,xgboost
 2027-01-17|go ahead eagles|az,168,19,2027-01-17,2027-01-17 13:30:00+00:00,De Adelaarshorst,Go Ahead Eagles,AZ,,,,,away_win,AZ,0.46588521540929867,0.2681326533626115,0.2659821312280899,xgboost
 2027-01-17|sc cambuur|willem ii,171,19,2027-01-17,2027-01-17 15:45:00+00:00,Kooi Stadion,SC Cambuur,Willem II,,,,,home_win,SC Cambuur,0.19358311021086597,0.18641508233492063,0.6200018074542134,xgboost
 2027-01-22|excelsior|fortuna sittard,175,20,2027-01-22,2027-01-22 19:00:00+00:00,Stadion Woudestein,Excelsior,Fortuna Sittard,,,,,home_win,Excelsior,0.3494385323542626,0.21391030361358634,0.4366511640321511,xgboost
-2027-01-23|ajax|telstar,177,20,2027-01-23,2027-01-23 15:30:00+00:00,Johan Cruyff Arena,Ajax,Telstar,,,,,home_win,Ajax,0.10048488405905182,0.1819257463927981,0.7175893695481501,xgboost
+2027-01-23|ajax|telstar,177,20,2027-01-23,2027-01-23 15:30:00+00:00,Johan Cruyff Arena,Ajax,Telstar,,,,,home_win,Ajax,0.11343843304221352,0.16476650254784692,0.7217950644099396,xgboost
 2027-01-23|feyenoord|pec zwolle,172,20,2027-01-23,2027-01-23 17:45:00+00:00,De Kuip,Feyenoord,PEC Zwolle,,,,,home_win,Feyenoord,0.07505446227775239,0.26096362481976265,0.663981912902485,xgboost
 2027-01-23|fc twente|heerenveen,180,20,2027-01-23,2027-01-23 19:00:00+00:00,De Grolsch Veste,FC Twente,Heerenveen,,,,,home_win,FC Twente,0.20053360245831328,0.3050712869037748,0.49439511063791197,xgboost
 2027-01-23|psv|ado den haag,176,20,2027-01-23,2027-01-23 20:00:00+00:00,Philips Stadion,PSV,ADO Den Haag,,,,,home_win,PSV,0.056158191578456695,0.07118516459297905,0.8726566438285642,xgboost
 2027-01-24|go ahead eagles|sc cambuur,173,20,2027-01-24,2027-01-24 11:15:00+00:00,De Adelaarshorst,Go Ahead Eagles,SC Cambuur,,,,,home_win,Go Ahead Eagles,0.2640185987010101,0.2157224773420933,0.5202589239568967,xgboost
-2027-01-24|sparta rotterdam|fc groningen,174,20,2027-01-24,2027-01-24 13:30:00+00:00,Sparta Stadion Het Kasteel,Sparta Rotterdam,FC Groningen,,,,,away_win,FC Groningen,0.5276931481611138,0.25050354961641735,0.22180330222246883,xgboost
+2027-01-24|sparta rotterdam|fc groningen,174,20,2027-01-24,2027-01-24 13:30:00+00:00,Sparta Stadion Het Kasteel,Sparta Rotterdam,FC Groningen,,,,,away_win,FC Groningen,0.54481860815889,0.2409651314344462,0.21421626040666375,xgboost
 2027-01-24|nec|willem ii,178,20,2027-01-24,2027-01-24 13:30:00+00:00,Goffertstadion,NEC,Willem II,,,,,home_win,NEC,0.05812022251184742,0.2035803697662917,0.7382994077218609,xgboost
 2027-01-24|az|fc utrecht,179,20,2027-01-24,2027-01-24 15:45:00+00:00,AFAS Stadion,AZ,FC Utrecht,,,,,home_win,AZ,0.19390813299157938,0.2280597651879873,0.5780321018204333,xgboost
 2027-01-29|fc utrecht|excelsior,189,21,2027-01-29,2027-01-29 19:00:00+00:00,Stadion Galgenwaard,FC Utrecht,Excelsior,,,,,home_win,FC Utrecht,0.21681811670114642,0.2974951217483417,0.4856867615505119,xgboost
-2027-01-30|sparta rotterdam|telstar,183,21,2027-01-30,2027-01-30 15:30:00+00:00,Sparta Stadion Het Kasteel,Sparta Rotterdam,Telstar,,,,,home_win,Sparta Rotterdam,0.30825976584335885,0.31174256621682733,0.3799976679398138,xgboost
+2027-01-30|sparta rotterdam|telstar,183,21,2027-01-30,2027-01-30 15:30:00+00:00,Sparta Stadion Het Kasteel,Sparta Rotterdam,Telstar,,,,,home_win,Sparta Rotterdam,0.3173590466303872,0.3139219773689512,0.36871897600066156,xgboost
 2027-01-30|ado den haag|go ahead eagles,182,21,2027-01-30,2027-01-30 17:45:00+00:00,ADO Den Haag Stadium,ADO Den Haag,Go Ahead Eagles,,,,,home_win,ADO Den Haag,0.38158367291044404,0.23590470064783078,0.3825116264417252,xgboost
 2027-01-30|willem ii|psv,187,21,2027-01-30,2027-01-30 19:00:00+00:00,Koning Willem II Stadion,Willem II,PSV,,,,,away_win,PSV,0.786525823021459,0.11185684653780634,0.10161733044073468,xgboost
 2027-01-30|pec zwolle|fortuna sittard,186,21,2027-01-30,2027-01-30 20:00:00+00:00,MAC³PARK Stadion,PEC Zwolle,Fortuna Sittard,,,,,home_win,PEC Zwolle,0.3517175973957136,0.19741505754944083,0.4508673450548456,xgboost
 2027-01-31|heerenveen|ajax,188,21,2027-01-31,2027-01-31 11:15:00+00:00,Abe Lenstra Stadion,Heerenveen,Ajax,,,,,away_win,Ajax,0.5310020849286633,0.2192007714827682,0.24979714358856853,xgboost
 2027-01-31|fc twente|sc cambuur,184,21,2027-01-31,2027-01-31 13:30:00+00:00,De Grolsch Veste,FC Twente,SC Cambuur,,,,,home_win,FC Twente,0.08933198068731919,0.24156174341596412,0.6691062758967167,xgboost
 2027-01-31|az|feyenoord,185,21,2027-01-31,2027-01-31 13:30:00+00:00,AFAS Stadion,AZ,Feyenoord,,,,,away_win,Feyenoord,0.5170078057709839,0.2322811220664139,0.25071107216260213,xgboost
-2027-01-31|fc groningen|nec,181,21,2027-01-31,2027-01-31 15:45:00+00:00,Euroborg,FC Groningen,NEC,,,,,away_win,NEC,0.48807159277818457,0.2118571271315826,0.3000712800902328,xgboost
+2027-01-31|fc groningen|nec,181,21,2027-01-31,2027-01-31 15:45:00+00:00,Euroborg,FC Groningen,NEC,,,,,away_win,NEC,0.4366599760658021,0.22456110560061096,0.338778918333587,xgboost
 2027-02-06|fc twente|sparta rotterdam,143,16,2027-02-06,2027-02-06 00:00:00+00:00,De Grolsch Veste,FC Twente,Sparta Rotterdam,,,,,home_win,FC Twente,0.06550204440388736,0.11850582985969724,0.8159921257364154,xgboost
 2027-02-13|sc cambuur|fc utrecht,190,22,2027-02-13,2027-02-13 00:00:00+00:00,Kooi Stadion,SC Cambuur,FC Utrecht,,,,,away_win,FC Utrecht,0.4742191290585126,0.2384922163642696,0.2872886545772178,xgboost
-2027-02-13|telstar|heerenveen,191,22,2027-02-13,2027-02-13 00:00:00+00:00,Sportpark Schoonenberg,Telstar,Heerenveen,,,,,away_win,Heerenveen,0.6048196787097891,0.19714229429690383,0.19803802699330697,xgboost
+2027-02-13|telstar|heerenveen,191,22,2027-02-13,2027-02-13 00:00:00+00:00,Sportpark Schoonenberg,Telstar,Heerenveen,,,,,away_win,Heerenveen,0.6028110694314128,0.18646643228287701,0.2107224982857101,xgboost
 2027-02-13|psv|fc twente,192,22,2027-02-13,2027-02-13 00:00:00+00:00,Philips Stadion,PSV,FC Twente,,,,,home_win,PSV,0.24915379829855958,0.25356002010638073,0.49728618159505966,xgboost
 2027-02-13|feyenoord|nec,193,22,2027-02-13,2027-02-13 00:00:00+00:00,De Kuip,Feyenoord,NEC,,,,,home_win,Feyenoord,0.18231603390448742,0.20371550733922356,0.613968458756289,xgboost
 2027-02-13|willem ii|sparta rotterdam,194,22,2027-02-13,2027-02-13 00:00:00+00:00,Koning Willem II Stadion,Willem II,Sparta Rotterdam,,,,,away_win,Sparta Rotterdam,0.43988981522990617,0.25229518622616387,0.30781499854392996,xgboost
 2027-02-13|fortuna sittard|ado den haag,195,22,2027-02-13,2027-02-13 00:00:00+00:00,Fortuna Sittard Stadion,Fortuna Sittard,ADO Den Haag,,,,,home_win,Fortuna Sittard,0.28212542278398983,0.2277453553982761,0.49012922181773405,xgboost
-2027-02-13|fc groningen|az,196,22,2027-02-13,2027-02-13 00:00:00+00:00,Euroborg,FC Groningen,AZ,,,,,away_win,AZ,0.5015304842102398,0.19297784792555447,0.3054916678642057,xgboost
+2027-02-13|fc groningen|az,196,22,2027-02-13,2027-02-13 00:00:00+00:00,Euroborg,FC Groningen,AZ,,,,,away_win,AZ,0.5114091982763602,0.18789531242009788,0.30069548930354184,xgboost
 2027-02-13|go ahead eagles|pec zwolle,197,22,2027-02-13,2027-02-13 00:00:00+00:00,De Adelaarshorst,Go Ahead Eagles,PEC Zwolle,,,,,home_win,Go Ahead Eagles,0.23932093829747572,0.2184437991604089,0.5422352625421154,xgboost
 2027-02-13|excelsior|ajax,198,22,2027-02-13,2027-02-13 00:00:00+00:00,Stadion Woudestein,Excelsior,Ajax,,,,,away_win,Ajax,0.709602383395074,0.14182037539677947,0.1485772412081466,xgboost
-2027-02-20|feyenoord|telstar,199,23,2027-02-20,2027-02-20 00:00:00+00:00,De Kuip,Feyenoord,Telstar,,,,,home_win,Feyenoord,0.06952520734948668,0.16213524738542032,0.768339545265093,xgboost
+2027-02-20|feyenoord|telstar,199,23,2027-02-20,2027-02-20 00:00:00+00:00,De Kuip,Feyenoord,Telstar,,,,,home_win,Feyenoord,0.08176284511765233,0.159178411877761,0.7590587430045866,xgboost
 2027-02-20|fc utrecht|ado den haag,200,23,2027-02-20,2027-02-20 00:00:00+00:00,Stadion Galgenwaard,FC Utrecht,ADO Den Haag,,,,,home_win,FC Utrecht,0.13424521889454602,0.20439462621914747,0.6613601548863065,xgboost
 2027-02-20|ajax|go ahead eagles,201,23,2027-02-20,2027-02-20 00:00:00+00:00,Johan Cruyff Arena,Ajax,Go Ahead Eagles,,,,,home_win,Ajax,0.13702580674884193,0.23460043001005718,0.628373763241101,xgboost
 2027-02-20|psv|sc cambuur,202,23,2027-02-20,2027-02-20 00:00:00+00:00,Philips Stadion,PSV,SC Cambuur,,,,,home_win,PSV,0.06242287507132312,0.11742295504828604,0.8201541698803908,xgboost
@@ -78,18 +78,18 @@ match_key,match_number,round,date,kickoff_utc,venue,home_team,away_team,odds_sou
 2027-02-20|nec|sparta rotterdam,204,23,2027-02-20,2027-02-20 00:00:00+00:00,Goffertstadion,NEC,Sparta Rotterdam,,,,,home_win,NEC,0.12340836917651156,0.2841271113898725,0.5924645194336159,xgboost
 2027-02-20|fc twente|excelsior,205,23,2027-02-20,2027-02-20 00:00:00+00:00,De Grolsch Veste,FC Twente,Excelsior,,,,,home_win,FC Twente,0.05146258419501776,0.12475574628533495,0.8237816695196473,xgboost
 2027-02-20|az|fortuna sittard,206,23,2027-02-20,2027-02-20 00:00:00+00:00,AFAS Stadion,AZ,Fortuna Sittard,,,,,home_win,AZ,0.13519497277003087,0.20578522077011926,0.6590198064598499,xgboost
-2027-02-20|pec zwolle|fc groningen,207,23,2027-02-20,2027-02-20 00:00:00+00:00,MAC³PARK Stadion,PEC Zwolle,FC Groningen,,,,,away_win,FC Groningen,0.5183901053346326,0.26383893219870713,0.2177709624666603,xgboost
+2027-02-20|pec zwolle|fc groningen,207,23,2027-02-20,2027-02-20 00:00:00+00:00,MAC³PARK Stadion,PEC Zwolle,FC Groningen,,,,,away_win,FC Groningen,0.5321946216069898,0.24703718763268978,0.22076819076032037,xgboost
 2027-02-27|ajax|feyenoord,208,24,2027-02-27,2027-02-27 00:00:00+00:00,Johan Cruyff Arena,Ajax,Feyenoord,,,,,home_win,Ajax,0.33064497810315485,0.30790286431224884,0.3614521575845963,xgboost
-2027-02-27|telstar|go ahead eagles,209,24,2027-02-27,2027-02-27 00:00:00+00:00,Sportpark Schoonenberg,Telstar,Go Ahead Eagles,,,,,away_win,Go Ahead Eagles,0.42095996584943285,0.27251223132919544,0.3065278028213717,xgboost
+2027-02-27|telstar|go ahead eagles,209,24,2027-02-27,2027-02-27 00:00:00+00:00,Sportpark Schoonenberg,Telstar,Go Ahead Eagles,,,,,away_win,Go Ahead Eagles,0.40632459356336803,0.26359086766257445,0.33008453877405747,xgboost
 2027-02-27|sparta rotterdam|psv,210,24,2027-02-27,2027-02-27 00:00:00+00:00,Sparta Stadion Het Kasteel,Sparta Rotterdam,PSV,,,,,away_win,PSV,0.7320193167014655,0.17263038290093413,0.09535030039760034,xgboost
 2027-02-27|sc cambuur|pec zwolle,211,24,2027-02-27,2027-02-27 00:00:00+00:00,Kooi Stadion,SC Cambuur,PEC Zwolle,,,,,home_win,SC Cambuur,0.32015338201756194,0.26544534060129005,0.41440127738114807,xgboost
 2027-02-27|excelsior|heerenveen,212,24,2027-02-27,2027-02-27 00:00:00+00:00,Stadion Woudestein,Excelsior,Heerenveen,,,,,away_win,Heerenveen,0.628215761434849,0.16821979876852863,0.20356443979662228,xgboost
 2027-02-27|ado den haag|fc twente,213,24,2027-02-27,2027-02-27 00:00:00+00:00,ADO Den Haag Stadium,ADO Den Haag,FC Twente,,,,,away_win,FC Twente,0.8117909388080903,0.09158449362184932,0.09662456757006038,xgboost
-2027-02-27|willem ii|fc groningen,214,24,2027-02-27,2027-02-27 00:00:00+00:00,Koning Willem II Stadion,Willem II,FC Groningen,,,,,away_win,FC Groningen,0.5674674205481789,0.240943408129778,0.1915891713220431,xgboost
+2027-02-27|willem ii|fc groningen,214,24,2027-02-27,2027-02-27 00:00:00+00:00,Koning Willem II Stadion,Willem II,FC Groningen,,,,,away_win,FC Groningen,0.5822417429210843,0.22968847752401175,0.1880697795549039,xgboost
 2027-02-27|nec|az,215,24,2027-02-27,2027-02-27 00:00:00+00:00,Goffertstadion,NEC,AZ,,,,,away_win,AZ,0.41321192971964915,0.21082947401566787,0.375958596264683,xgboost
 2027-02-27|fortuna sittard|fc utrecht,216,24,2027-02-27,2027-02-27 00:00:00+00:00,Fortuna Sittard Stadion,Fortuna Sittard,FC Utrecht,,,,,away_win,FC Utrecht,0.5004221793678996,0.2994996018466005,0.20007821878549992,xgboost
 2027-03-06|psv|fc utrecht,217,25,2027-03-06,2027-03-06 00:00:00+00:00,Philips Stadion,PSV,FC Utrecht,,,,,home_win,PSV,0.06949139598463476,0.09716954598273275,0.8333390580326325,xgboost
-2027-03-06|fc groningen|telstar,218,25,2027-03-06,2027-03-06 00:00:00+00:00,Euroborg,FC Groningen,Telstar,,,,,home_win,FC Groningen,0.22590631202493874,0.21958723947236897,0.5545064485026923,xgboost
+2027-03-06|fc groningen|telstar,218,25,2027-03-06,2027-03-06 00:00:00+00:00,Euroborg,FC Groningen,Telstar,,,,,home_win,FC Groningen,0.23252489309051824,0.21398873325629028,0.5534863736531915,xgboost
 2027-03-06|ado den haag|ajax,219,25,2027-03-06,2027-03-06 00:00:00+00:00,ADO Den Haag Stadium,ADO Den Haag,Ajax,,,,,away_win,Ajax,0.7504670032605814,0.12011484225410422,0.1294181544853144,xgboost
 2027-03-06|pec zwolle|willem ii,220,25,2027-03-06,2027-03-06 00:00:00+00:00,MAC³PARK Stadion,PEC Zwolle,Willem II,,,,,home_win,PEC Zwolle,0.1491090201962034,0.16426119629750507,0.6866297835062916,xgboost
 2027-03-06|go ahead eagles|excelsior,221,25,2027-03-06,2027-03-06 00:00:00+00:00,De Adelaarshorst,Go Ahead Eagles,Excelsior,,,,,home_win,Go Ahead Eagles,0.25192021977193696,0.20818008117232734,0.5398996990557356,xgboost
@@ -99,9 +99,9 @@ match_key,match_number,round,date,kickoff_utc,venue,home_team,away_team,odds_sou
 2027-03-06|fortuna sittard|nec,225,25,2027-03-06,2027-03-06 00:00:00+00:00,Fortuna Sittard Stadion,Fortuna Sittard,NEC,,,,,away_win,NEC,0.6559424525515061,0.14965558360272624,0.19440196384576766,xgboost
 2027-03-13|go ahead eagles|feyenoord,226,26,2027-03-13,2027-03-13 00:00:00+00:00,De Adelaarshorst,Go Ahead Eagles,Feyenoord,,,,,away_win,Feyenoord,0.5307030253682183,0.2737342221125304,0.1955627525192512,xgboost
 2027-03-13|ajax|pec zwolle,227,26,2027-03-13,2027-03-13 00:00:00+00:00,Johan Cruyff Arena,Ajax,PEC Zwolle,,,,,home_win,Ajax,0.06876825170273418,0.15768036042677164,0.7735513878704942,xgboost
-2027-03-13|fc utrecht|fc groningen,228,26,2027-03-13,2027-03-13 00:00:00+00:00,Stadion Galgenwaard,FC Utrecht,FC Groningen,,,,,home_win,FC Utrecht,0.29355571722651524,0.23702672012784584,0.46941756264563894,xgboost
+2027-03-13|fc utrecht|fc groningen,228,26,2027-03-13,2027-03-13 00:00:00+00:00,Stadion Galgenwaard,FC Utrecht,FC Groningen,,,,,home_win,FC Utrecht,0.29867350584145524,0.22438662341615512,0.47693987074238964,xgboost
 2027-03-13|sc cambuur|ado den haag,229,26,2027-03-13,2027-03-13 00:00:00+00:00,Kooi Stadion,SC Cambuur,ADO Den Haag,,,,,home_win,SC Cambuur,0.273724292856632,0.19627651710110036,0.5299991900422676,xgboost
-2027-03-13|telstar|psv,230,26,2027-03-13,2027-03-13 00:00:00+00:00,Sportpark Schoonenberg,Telstar,PSV,,,,,away_win,PSV,0.8188237095794813,0.10865803879945791,0.0725182516210608,xgboost
+2027-03-13|telstar|psv,230,26,2027-03-13,2027-03-13 00:00:00+00:00,Sportpark Schoonenberg,Telstar,PSV,,,,,away_win,PSV,0.8025719205254424,0.11356596089865226,0.08386211857590536,xgboost
 2027-03-13|excelsior|nec,231,26,2027-03-13,2027-03-13 00:00:00+00:00,Stadion Woudestein,Excelsior,NEC,,,,,away_win,NEC,0.577579569813898,0.19876317484842132,0.2236572553376807,xgboost
 2027-03-13|heerenveen|fortuna sittard,232,26,2027-03-13,2027-03-13 00:00:00+00:00,Abe Lenstra Stadion,Heerenveen,Fortuna Sittard,,,,,home_win,Heerenveen,0.1989955408108906,0.24178267538078427,0.5592217838083251,xgboost
 2027-03-13|willem ii|fc twente,233,26,2027-03-13,2027-03-13 00:00:00+00:00,Koning Willem II Stadion,Willem II,FC Twente,,,,,away_win,FC Twente,0.8433356485376092,0.06799930872460881,0.088665042737782,xgboost
@@ -110,8 +110,8 @@ match_key,match_number,round,date,kickoff_utc,venue,home_team,away_team,odds_sou
 2027-03-20|nec|ajax,236,27,2027-03-20,2027-03-20 00:00:00+00:00,Goffertstadion,NEC,Ajax,,,,,away_win,Ajax,0.561961821218915,0.1617669718577961,0.27627120692328894,xgboost
 2027-03-20|az|excelsior,237,27,2027-03-20,2027-03-20 00:00:00+00:00,AFAS Stadion,AZ,Excelsior,,,,,home_win,AZ,0.1121300973970533,0.16827178123758094,0.7195981213653657,xgboost
 2027-03-20|ado den haag|willem ii,238,27,2027-03-20,2027-03-20 00:00:00+00:00,ADO Den Haag Stadium,ADO Den Haag,Willem II,,,,,home_win,ADO Den Haag,0.25226905572720365,0.21065231265614578,0.5370786316166506,xgboost
-2027-03-20|fc groningen|psv,239,27,2027-03-20,2027-03-20 00:00:00+00:00,Euroborg,FC Groningen,PSV,,,,,away_win,PSV,0.6674759343380057,0.18757602667802273,0.14494803898397157,xgboost
-2027-03-20|telstar|fortuna sittard,240,27,2027-03-20,2027-03-20 00:00:00+00:00,Sportpark Schoonenberg,Telstar,Fortuna Sittard,,,,,home_win,Telstar,0.3557635850046702,0.18243697252873645,0.4617994424665933,xgboost
+2027-03-20|fc groningen|psv,239,27,2027-03-20,2027-03-20 00:00:00+00:00,Euroborg,FC Groningen,PSV,,,,,away_win,PSV,0.6827729579567844,0.1745227566740019,0.14270428536921376,xgboost
+2027-03-20|telstar|fortuna sittard,240,27,2027-03-20,2027-03-20 00:00:00+00:00,Sportpark Schoonenberg,Telstar,Fortuna Sittard,,,,,home_win,Telstar,0.35352241184364913,0.19642551854323462,0.4500520696131162,xgboost
 2027-03-20|fc twente|go ahead eagles,241,27,2027-03-20,2027-03-20 00:00:00+00:00,De Grolsch Veste,FC Twente,Go Ahead Eagles,,,,,home_win,FC Twente,0.056117669931512966,0.11865704663512594,0.8252252834333611,xgboost
 2027-03-20|pec zwolle|heerenveen,242,27,2027-03-20,2027-03-20 00:00:00+00:00,MAC³PARK Stadion,PEC Zwolle,Heerenveen,,,,,away_win,Heerenveen,0.6065264084587566,0.20841961362567285,0.18505397791557054,xgboost
 2027-03-20|feyenoord|sc cambuur,243,27,2027-03-20,2027-03-20 00:00:00+00:00,De Kuip,Feyenoord,SC Cambuur,,,,,home_win,Feyenoord,0.0930491211342528,0.17035200860048696,0.7365988702652603,xgboost
@@ -120,13 +120,13 @@ match_key,match_number,round,date,kickoff_utc,venue,home_team,away_team,odds_sou
 2027-04-03|excelsior|pec zwolle,246,28,2027-04-03,2027-04-03 00:00:00+00:00,Stadion Woudestein,Excelsior,PEC Zwolle,,,,,home_win,Excelsior,0.35287485161357257,0.2620138676899277,0.38511128069649975,xgboost
 2027-04-03|ajax|fc twente,247,28,2027-04-03,2027-04-03 00:00:00+00:00,Johan Cruyff Arena,Ajax,FC Twente,,,,,away_win,FC Twente,0.45375775151316966,0.2154236575523126,0.33081859093451776,xgboost
 2027-04-03|psv|az,248,28,2027-04-03,2027-04-03 00:00:00+00:00,Philips Stadion,PSV,AZ,,,,,home_win,PSV,0.11571179663735719,0.18029148780795598,0.7039967155546868,xgboost
-2027-04-03|heerenveen|fc groningen,249,28,2027-04-03,2027-04-03 00:00:00+00:00,Abe Lenstra Stadion,Heerenveen,FC Groningen,,,,,home_win,Heerenveen,0.2632549265715139,0.14500062032528038,0.5917444531032057,xgboost
+2027-04-03|heerenveen|fc groningen,249,28,2027-04-03,2027-04-03 00:00:00+00:00,Abe Lenstra Stadion,Heerenveen,FC Groningen,,,,,home_win,Heerenveen,0.277030072460984,0.14279725785239727,0.5801726696866187,xgboost
 2027-04-03|go ahead eagles|nec,250,28,2027-04-03,2027-04-03 00:00:00+00:00,De Adelaarshorst,Go Ahead Eagles,NEC,,,,,away_win,NEC,0.42984345813764097,0.2595302722523697,0.3106262696099894,xgboost
-2027-04-03|sc cambuur|telstar,251,28,2027-04-03,2027-04-03 00:00:00+00:00,Kooi Stadion,SC Cambuur,Telstar,,,,,home_win,SC Cambuur,0.3312043786277255,0.22126578355798895,0.44752983781428557,xgboost
+2027-04-03|sc cambuur|telstar,251,28,2027-04-03,2027-04-03 00:00:00+00:00,Kooi Stadion,SC Cambuur,Telstar,,,,,home_win,SC Cambuur,0.3466907685713979,0.21947811254798366,0.4338311188806184,xgboost
 2027-04-03|fortuna sittard|feyenoord,252,28,2027-04-03,2027-04-03 00:00:00+00:00,Fortuna Sittard Stadion,Fortuna Sittard,Feyenoord,,,,,away_win,Feyenoord,0.6860159085210622,0.15090974256312742,0.1630743489158104,xgboost
-2027-04-10|fc groningen|excelsior,253,29,2027-04-10,2027-04-10 00:00:00+00:00,Euroborg,FC Groningen,Excelsior,,,,,home_win,FC Groningen,0.2362198630888193,0.1880920172452841,0.5756881196658966,xgboost
+2027-04-10|fc groningen|excelsior,253,29,2027-04-10,2027-04-10 00:00:00+00:00,Euroborg,FC Groningen,Excelsior,,,,,home_win,FC Groningen,0.2391517790665346,0.17932754453713642,0.581520676396329,xgboost
 2027-04-10|nec|heerenveen,254,29,2027-04-10,2027-04-10 00:00:00+00:00,Goffertstadion,NEC,Heerenveen,,,,,away_win,Heerenveen,0.4744537813802186,0.18763397145187363,0.33791224716790774,xgboost
-2027-04-10|telstar|fc twente,255,29,2027-04-10,2027-04-10 00:00:00+00:00,Sportpark Schoonenberg,Telstar,FC Twente,,,,,away_win,FC Twente,0.860308200654834,0.06964342031157819,0.0700483790335878,xgboost
+2027-04-10|telstar|fc twente,255,29,2027-04-10,2027-04-10 00:00:00+00:00,Sportpark Schoonenberg,Telstar,FC Twente,,,,,away_win,FC Twente,0.8517641785818952,0.06804026281516541,0.08019555860293939,xgboost
 2027-04-10|pec zwolle|psv,256,29,2027-04-10,2027-04-10 00:00:00+00:00,MAC³PARK Stadion,PEC Zwolle,PSV,,,,,away_win,PSV,0.7961510614361312,0.1165186936387888,0.08733024492508,xgboost
 2027-04-10|sparta rotterdam|go ahead eagles,257,29,2027-04-10,2027-04-10 00:00:00+00:00,Sparta Stadion Het Kasteel,Sparta Rotterdam,Go Ahead Eagles,,,,,away_win,Go Ahead Eagles,0.39866185517004143,0.23159053459701212,0.36974761023294644,xgboost
 2027-04-10|willem ii|az,258,29,2027-04-10,2027-04-10 00:00:00+00:00,Koning Willem II Stadion,Willem II,AZ,,,,,away_win,AZ,0.7040785552891661,0.13269908211668827,0.16322236259414566,xgboost
@@ -139,14 +139,14 @@ match_key,match_number,round,date,kickoff_utc,venue,home_team,away_team,odds_sou
 2027-04-24|go ahead eagles|fc utrecht,265,30,2027-04-24,2027-04-24 00:00:00+00:00,De Adelaarshorst,Go Ahead Eagles,FC Utrecht,,,,,away_win,FC Utrecht,0.3587704793499361,0.2868801845398987,0.35434933611016517,xgboost
 2027-04-24|heerenveen|ado den haag,266,30,2027-04-24,2027-04-24 00:00:00+00:00,Abe Lenstra Stadion,Heerenveen,ADO Den Haag,,,,,home_win,Heerenveen,0.14784642896131672,0.10881709454241403,0.7433364764962692,xgboost
 2027-04-24|psv|ajax,267,30,2027-04-24,2027-04-24 00:00:00+00:00,Philips Stadion,PSV,Ajax,,,,,home_win,PSV,0.19399531421853758,0.19291540127956988,0.6130892845018926,xgboost
-2027-04-24|pec zwolle|telstar,268,30,2027-04-24,2027-04-24 00:00:00+00:00,MAC³PARK Stadion,PEC Zwolle,Telstar,,,,,home_win,PEC Zwolle,0.28210969982982126,0.21494480218870357,0.5029454979814751,xgboost
+2027-04-24|pec zwolle|telstar,268,30,2027-04-24,2027-04-24 00:00:00+00:00,MAC³PARK Stadion,PEC Zwolle,Telstar,,,,,home_win,PEC Zwolle,0.2974067057516403,0.21789403671644986,0.4846992575319099,xgboost
 2027-04-24|feyenoord|sparta rotterdam,269,30,2027-04-24,2027-04-24 00:00:00+00:00,De Kuip,Feyenoord,Sparta Rotterdam,,,,,home_win,Feyenoord,0.07421943711214447,0.1683545414229488,0.7574260214649067,xgboost
-2027-04-24|fortuna sittard|fc groningen,270,30,2027-04-24,2027-04-24 00:00:00+00:00,Fortuna Sittard Stadion,Fortuna Sittard,FC Groningen,,,,,away_win,FC Groningen,0.5544644049174954,0.1830688416930167,0.26246675338948794,xgboost
+2027-04-24|fortuna sittard|fc groningen,270,30,2027-04-24,2027-04-24 00:00:00+00:00,Fortuna Sittard Stadion,Fortuna Sittard,FC Groningen,,,,,away_win,FC Groningen,0.5686182702451923,0.17635310903942492,0.25502862071538274,xgboost
 2027-05-01|heerenveen|fc utrecht,271,31,2027-05-01,2027-05-01 00:00:00+00:00,Abe Lenstra Stadion,Heerenveen,FC Utrecht,,,,,home_win,Heerenveen,0.2770875090946469,0.20594303028778177,0.5169694606175713,xgboost
 2027-05-01|ajax|fortuna sittard,272,31,2027-05-01,2027-05-01 00:00:00+00:00,Johan Cruyff Arena,Ajax,Fortuna Sittard,,,,,home_win,Ajax,0.1274304702422686,0.23394346290615406,0.6386260668515773,xgboost
 2027-05-01|sparta rotterdam|fc twente,273,31,2027-05-01,2027-05-01 00:00:00+00:00,Sparta Stadion Het Kasteel,Sparta Rotterdam,FC Twente,,,,,away_win,FC Twente,0.7032569826078094,0.20047687800371694,0.09626613938847364,xgboost
-2027-05-01|telstar|az,274,31,2027-05-01,2027-05-01 00:00:00+00:00,Sportpark Schoonenberg,Telstar,AZ,,,,,away_win,AZ,0.7083318125393951,0.12890366499229747,0.16276452246830742,xgboost
-2027-05-01|fc groningen|ado den haag,275,31,2027-05-01,2027-05-01 00:00:00+00:00,Euroborg,FC Groningen,ADO Den Haag,,,,,home_win,FC Groningen,0.22897727664538448,0.1878837023935018,0.5831390209611137,xgboost
+2027-05-01|telstar|az,274,31,2027-05-01,2027-05-01 00:00:00+00:00,Sportpark Schoonenberg,Telstar,AZ,,,,,away_win,AZ,0.6983008796547718,0.12702382714256769,0.17467529320266048,xgboost
+2027-05-01|fc groningen|ado den haag,275,31,2027-05-01,2027-05-01 00:00:00+00:00,Euroborg,FC Groningen,ADO Den Haag,,,,,home_win,FC Groningen,0.2295612743057666,0.17888599810676006,0.5915527275874733,xgboost
 2027-05-01|feyenoord|willem ii,276,31,2027-05-01,2027-05-01 00:00:00+00:00,De Kuip,Feyenoord,Willem II,,,,,home_win,Feyenoord,0.042816567364835606,0.08162280331182262,0.8755606293233418,xgboost
 2027-05-01|nec|pec zwolle,277,31,2027-05-01,2027-05-01 00:00:00+00:00,Goffertstadion,NEC,PEC Zwolle,,,,,home_win,NEC,0.15844960334540698,0.23307493935091284,0.6084754573036801,xgboost
 2027-05-01|go ahead eagles|psv,278,31,2027-05-01,2027-05-01 00:00:00+00:00,De Adelaarshorst,Go Ahead Eagles,PSV,,,,,away_win,PSV,0.6663628283079928,0.2118494104219152,0.12178776127009198,xgboost
@@ -154,14 +154,14 @@ match_key,match_number,round,date,kickoff_utc,venue,home_team,away_team,odds_sou
 2027-05-08|az|ajax,280,32,2027-05-08,2027-05-08 00:00:00+00:00,AFAS Stadion,AZ,Ajax,,,,,away_win,Ajax,0.5400946081944384,0.18836705388543182,0.27153833792012977,xgboost
 2027-05-08|ado den haag|nec,281,32,2027-05-08,2027-05-08 00:00:00+00:00,ADO Den Haag Stadium,ADO Den Haag,NEC,,,,,away_win,NEC,0.6237633048585037,0.18989172397803955,0.18634497116345675,xgboost
 2027-05-08|pec zwolle|sparta rotterdam,282,32,2027-05-08,2027-05-08 00:00:00+00:00,MAC³PARK Stadion,PEC Zwolle,Sparta Rotterdam,,,,,home_win,PEC Zwolle,0.32892081872357737,0.3078099849155519,0.36326919636087074,xgboost
-2027-05-08|fc twente|fc groningen,283,32,2027-05-08,2027-05-08 00:00:00+00:00,De Grolsch Veste,FC Twente,FC Groningen,,,,,home_win,FC Twente,0.1358873932279626,0.13632242844358483,0.7277901783284526,xgboost
-2027-05-08|willem ii|telstar,284,32,2027-05-08,2027-05-08 00:00:00+00:00,Koning Willem II Stadion,Willem II,Telstar,,,,,away_win,Telstar,0.4200524273192592,0.27993071251259566,0.3000168601681452,xgboost
+2027-05-08|fc twente|fc groningen,283,32,2027-05-08,2027-05-08 00:00:00+00:00,De Grolsch Veste,FC Twente,FC Groningen,,,,,home_win,FC Twente,0.12328796919800852,0.1363625874715664,0.7403494433304251,xgboost
+2027-05-08|willem ii|telstar,284,32,2027-05-08,2027-05-08 00:00:00+00:00,Koning Willem II Stadion,Willem II,Telstar,,,,,away_win,Telstar,0.4302819350747798,0.27407454436161643,0.29564352056360377,xgboost
 2027-05-08|fortuna sittard|go ahead eagles,285,32,2027-05-08,2027-05-08 00:00:00+00:00,Fortuna Sittard Stadion,Fortuna Sittard,Go Ahead Eagles,,,,,home_win,Fortuna Sittard,0.39044761129803934,0.21901741332798938,0.3905349753739713,xgboost
 2027-05-08|fc utrecht|feyenoord,286,32,2027-05-08,2027-05-08 00:00:00+00:00,Stadion Galgenwaard,FC Utrecht,Feyenoord,,,,,away_win,Feyenoord,0.48894542533254426,0.2877997564295736,0.22325481823788215,xgboost
 2027-05-08|sc cambuur|heerenveen,287,32,2027-05-08,2027-05-08 00:00:00+00:00,Kooi Stadion,SC Cambuur,Heerenveen,,,,,away_win,Heerenveen,0.650936921407797,0.16739088744245717,0.1816721911497458,xgboost
 2027-05-08|psv|excelsior,288,32,2027-05-08,2027-05-08 00:00:00+00:00,Philips Stadion,PSV,Excelsior,,,,,home_win,PSV,0.042225065515327655,0.06924558452935128,0.8885293499553211,xgboost
-2027-05-16|fc groningen|sc cambuur,289,33,2027-05-16,2027-05-16 12:30:00+00:00,Euroborg,FC Groningen,SC Cambuur,,,,,home_win,FC Groningen,0.28990611133714395,0.19110057325826996,0.518993315404586,xgboost
-2027-05-16|fc utrecht|telstar,290,33,2027-05-16,2027-05-16 12:30:00+00:00,Stadion Galgenwaard,FC Utrecht,Telstar,,,,,home_win,FC Utrecht,0.18150848316674767,0.2912943136157564,0.5271972032174959,xgboost
+2027-05-16|fc groningen|sc cambuur,289,33,2027-05-16,2027-05-16 12:30:00+00:00,Euroborg,FC Groningen,SC Cambuur,,,,,home_win,FC Groningen,0.29383053943072496,0.1835419718813442,0.5226274886879309,xgboost
+2027-05-16|fc utrecht|telstar,290,33,2027-05-16,2027-05-16 12:30:00+00:00,Stadion Galgenwaard,FC Utrecht,Telstar,,,,,home_win,FC Utrecht,0.19049674680137937,0.2830626840011979,0.5264405691974228,xgboost
 2027-05-16|excelsior|ado den haag,291,33,2027-05-16,2027-05-16 12:30:00+00:00,Stadion Woudestein,Excelsior,ADO Den Haag,,,,,home_win,Excelsior,0.3502256538668825,0.1952178083463131,0.4545565377868044,xgboost
 2027-05-16|go ahead eagles|heerenveen,292,33,2027-05-16,2027-05-16 12:30:00+00:00,De Adelaarshorst,Go Ahead Eagles,Heerenveen,,,,,away_win,Heerenveen,0.5582226325981842,0.20219975250887545,0.23957761489294038,xgboost
 2027-05-16|fc twente|feyenoord,293,33,2027-05-16,2027-05-16 12:30:00+00:00,De Grolsch Veste,FC Twente,Feyenoord,,,,,away_win,Feyenoord,0.4541860292865181,0.24100258059512175,0.30481139011836017,xgboost
@@ -172,9 +172,9 @@ match_key,match_number,round,date,kickoff_utc,venue,home_team,away_team,odds_sou
 2027-05-23|sc cambuur|ajax,298,34,2027-05-23,2027-05-23 12:30:00+00:00,Kooi Stadion,SC Cambuur,Ajax,,,,,away_win,Ajax,0.6901532756479953,0.13904770401560707,0.17079902033639763,xgboost
 2027-05-23|nec|fc utrecht,299,34,2027-05-23,2027-05-23 12:30:00+00:00,Goffertstadion,NEC,FC Utrecht,,,,,home_win,NEC,0.2015993105752297,0.27011872618066396,0.5282819632441064,xgboost
 2027-05-23|willem ii|go ahead eagles,300,34,2027-05-23,2027-05-23 12:30:00+00:00,Koning Willem II Stadion,Willem II,Go Ahead Eagles,,,,,away_win,Go Ahead Eagles,0.4575291274507869,0.24822060187773176,0.2942502706714814,xgboost
-2027-05-23|telstar|excelsior,301,34,2027-05-23,2027-05-23 12:30:00+00:00,Sportpark Schoonenberg,Telstar,Excelsior,,,,,away_win,Excelsior,0.40036305171734876,0.2332135293928664,0.36642341888978486,xgboost
+2027-05-23|telstar|excelsior,301,34,2027-05-23,2027-05-23 12:30:00+00:00,Sportpark Schoonenberg,Telstar,Excelsior,,,,,away_win,Excelsior,0.39857126034188156,0.23420725104276358,0.36722148861535486,xgboost
 2027-05-23|heerenveen|psv,302,34,2027-05-23,2027-05-23 12:30:00+00:00,Abe Lenstra Stadion,Heerenveen,PSV,,,,,away_win,PSV,0.5597408586746763,0.2501731299842826,0.1900860113410411,xgboost
 2027-05-23|sparta rotterdam|fortuna sittard,303,34,2027-05-23,2027-05-23 12:30:00+00:00,Sparta Stadion Het Kasteel,Sparta Rotterdam,Fortuna Sittard,,,,,home_win,Sparta Rotterdam,0.3401630262591919,0.20849460842088016,0.4513423653199279,xgboost
 2027-05-23|pec zwolle|fc twente,304,34,2027-05-23,2027-05-23 12:30:00+00:00,MAC³PARK Stadion,PEC Zwolle,FC Twente,,,,,away_win,FC Twente,0.8215170490848721,0.08788498714072726,0.09059796377440062,xgboost
-2027-05-23|feyenoord|fc groningen,305,34,2027-05-23,2027-05-23 12:30:00+00:00,De Kuip,Feyenoord,FC Groningen,,,,,home_win,Feyenoord,0.16890273193844035,0.15535061389206728,0.6757466541694924,xgboost
+2027-05-23|feyenoord|fc groningen,305,34,2027-05-23,2027-05-23 12:30:00+00:00,De Kuip,Feyenoord,FC Groningen,,,,,home_win,Feyenoord,0.17530909100195047,0.14925109167147294,0.6754398173265767,xgboost
 2027-05-23|ado den haag|az,306,34,2027-05-23,2027-05-23 12:30:00+00:00,ADO Den Haag Stadium,ADO Den Haag,AZ,,,,,away_win,AZ,0.6602592671602323,0.166049468837398,0.1736912640023697,xgboost
