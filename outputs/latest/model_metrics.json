@@ -336,7 +336,7 @@
     "historical_matches": 9878,
     "model_rows": 4352,
     "latest_result": "2026-12-13",
-    "historical_odds_rows": 7112,
+    "historical_odds_rows": 7120,
     "future_fixtures": 164,
     "transfermarkt_context_rows": 4324,
     "current_absences": 73,
@@ -347,7 +347,7 @@
   "current_season_reconstructed": {
     "rows": 142,
     "accuracy": 0.5140845070422535,
-    "log_loss": 1.0067659464281347
+    "log_loss": 1.0082694381367152
   },
   "current_season": {
     "rows": 98,
