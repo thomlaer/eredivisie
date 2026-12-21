@@ -333,25 +333,25 @@
     }
   ],
   "data": {
-    "historical_matches": 9883,
-    "model_rows": 4357,
+    "historical_matches": 9887,
+    "model_rows": 4361,
     "latest_result": "2026-12-20",
     "historical_odds_rows": 7120,
-    "future_fixtures": 159,
+    "future_fixtures": 155,
     "transfermarkt_context_rows": 4327,
-    "current_absences": 88,
-    "current_injuries_matched": 88,
+    "current_absences": 87,
+    "current_injuries_matched": 87,
     "current_injuries_unmatched": 0,
-    "likely_starters_unavailable": 30
+    "likely_starters_unavailable": 29
   },
   "current_season_reconstructed": {
-    "rows": 147,
-    "accuracy": 0.5170068027210885,
-    "log_loss": 1.004009424563553
+    "rows": 151,
+    "accuracy": 0.5099337748344371,
+    "log_loss": 1.0031869196681271
   },
   "current_season": {
-    "rows": 103,
-    "accuracy": 0.5048543689320388,
-    "log_loss": 1.0300539970148144
+    "rows": 107,
+    "accuracy": 0.5046728971962616,
+    "log_loss": 1.027152391235166
   }
 }
