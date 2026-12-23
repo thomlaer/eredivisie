@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T15:04:24.101023+00:00",
+  "updated_at_utc": "2026-12-23T14:58:07.213478+00:00",
   "football_data_downloaded": 1,
   "football_data_reused": 33,
   "fixture_feed_available": true,
@@ -9,13 +9,13 @@
   "failures": [
     "football_data_weekly_fixtures: no N1 rows"
   ],
-  "injury_status": "unavailable:ValueError:Transfermarkt injury table was not found",
+  "injury_status": "unavailable:HTTPError:405 Client Error: Not Allowed for url: https://www.transfermarkt.nl/eredivisie/verletztespieler/wettbewerb/NL1/plus/1",
   "injury_rows": 88,
-  "suspension_status": "unavailable:ValueError:Transfermarkt suspension table was not found",
+  "suspension_status": "unavailable:HTTPError:405 Client Error: Not Allowed for url: https://www.transfermarkt.nl/eredivisie/sperrenausfaelle/wettbewerb/NL1/plus/1",
   "suspension_rows": 2,
-  "current_squad_status": "unavailable:ValueError:Transfermarkt Eredivisie club table was not found",
+  "current_squad_status": "unavailable:HTTPError:405 Client Error: Not Allowed for url: https://www.transfermarkt.nl/eredivisie/startseite/wettbewerb/NL1",
   "current_squad_rows": 510,
-  "injury_updated_at_utc": "2026-12-22T15:04:37.790622+00:00",
+  "injury_updated_at_utc": "2026-12-23T14:58:07.322575+00:00",
   "espn_result_check": "ok",
   "espn_completed_rows": 151,
   "espn_results_compared": 151,
