@@ -96,7 +96,7 @@ player_id,player,team,club_id,position,position_group,market_value_m,age,snapsho
 596178,Rick Meissen,Excelsior,798,Centrale verdediger,def,1.0,24.0,2026-12-25,Transfermarkt live,86.1875,0.03949100482667837,0.048620936175117,0.0,108.0,16.0,1379.0,1.0,0.0,0.0,0.0,0.0,1
 301696,Stijn van Gassel,Excelsior,798,Keeper,gk,0.9,30.0,2026-12-25,Transfermarkt live,90.0,0.0,0.07692307692307693,0.0,108.0,16.0,1440.0,0.0,1.0,0.0,0.0,0.0,1
 897481,Eric da Silva Moreira,Excelsior,798,Rechtervleugelverdediger,def,0.7,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-908857,Ágúst Orri Thorsteinsson,Excelsior,798,Linksbuiten,att,0.6,21.0,2026-12-25,Transfermarkt live,,0.0,0.4,0.0,,0.0,0.0,0.0,4.0,0.0,0.0,0.0,1
+908857,Ágúst Orri Þorsteinsson,Excelsior,798,Linksbuiten,att,0.6,21.0,2026-12-25,Transfermarkt live,,0.0,0.4,0.0,,0.0,0.0,0.0,4.0,0.0,0.0,0.0,1
 806281,David Garden,Excelsior,798,Centrumspits,att,0.5,22.0,2026-12-25,Transfermarkt live,,0.3,0.0,0.0,,0.0,0.0,3.0,0.0,0.0,0.0,0.0,1
 804034,Valentin Sulzbacher,Excelsior,798,Centraal middenveld,mid,0.75,21.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
 942960,Daniel van Vianen,Excelsior,798,Centraal middenveld,mid,0.7,23.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
@@ -259,7 +259,7 @@ player_id,player,team,club_id,position,position_group,market_value_m,age,snapsho
 422760,Mathis Suray,Go Ahead Eagles,1435,Linksbuiten,att,4.0,25.0,2026-12-25,Transfermarkt live,84.11764705882354,0.2791084037103696,0.23466703585767684,0.0,108.0,17.0,1430.0,4.0,5.0,0.0,0.0,0.0,1
 541601,Søren Tengstedt,Go Ahead Eagles,1435,Rechtsbuiten,att,4.0,26.0,2026-12-25,Transfermarkt live,82.3529411764706,0.5385093167701863,0.11739130434782609,0.0,108.0,17.0,1400.0,9.0,3.0,0.0,0.0,0.0,1
 426280,Melle Meulensteen,Go Ahead Eagles,1435,Centraal middenveld,mid,2.5,27.0,2026-12-25,Transfermarkt live,90.0,0.1,0.2,0.1,108.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,1
-464454,Stefán Ingi Sigurdarson,Go Ahead Eagles,1435,Centrumspits,att,2.0,25.0,2026-12-25,Transfermarkt live,57.0,0.7157894736842105,0.1,0.0,108.0,0.0,0.0,4.0,1.0,0.0,0.0,0.0,1
+464454,Stefán Ingi Sigurðarson,Go Ahead Eagles,1435,Centrumspits,att,2.0,25.0,2026-12-25,Transfermarkt live,57.0,0.7157894736842105,0.1,0.0,108.0,0.0,0.0,4.0,1.0,0.0,0.0,0.0,1
 566930,Julius Dirksen,Go Ahead Eagles,1435,Centrale verdediger,def,1.5,23.0,2026-12-25,Transfermarkt live,84.14285714285714,0.08993741682055345,0.0,0.13987962293519257,108.0,14.0,1178.0,1.0,0.0,0.0,0.0,0.0,1
 529223,Dean James,Go Ahead Eagles,1435,Linkervleugelverdediger,def,1.5,26.0,2026-12-25,Transfermarkt live,43.3,0.0,0.2,0.207852193995381,115.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1
 332530,Alfons Sampsted,Go Ahead Eagles,1435,Rechtervleugelverdediger,def,1.3,28.0,2026-12-25,Transfermarkt live,77.23529411764706,0.0,0.13986091058380082,0.0,108.0,17.0,1313.0,0.0,1.0,0.0,0.0,0.0,1
@@ -324,7 +324,7 @@ player_id,player,team,club_id,position,position_group,market_value_m,age,snapsho
 82410,Bryan Linssen,NEC,467,Centrumspits,att,0.25,36.0,2026-12-25,Transfermarkt live,77.2,0.38596518653420764,0.0,0.052759518207895935,108.0,15.0,1158.0,4.0,0.0,0.0,0.0,0.0,1
 884820,Almugera Kabar,NEC,467,Centrale verdediger,def,2.0,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
 361065,Mitchel Bakker,NEC,467,Centrale verdediger,def,1.5,26.0,2026-12-25,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
-455127,Willum Thór Willumsson,NEC,467,Aanvallend middenveld,mid,1.5,28.0,2026-12-25,Transfermarkt live,37.6,0.1,0.33936170212765965,0.2393617021276596,136.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
+455127,Willum Þór Willumsson,NEC,467,Aanvallend middenveld,mid,1.5,28.0,2026-12-25,Transfermarkt live,37.6,0.1,0.33936170212765965,0.2393617021276596,136.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
 315283,Kaj Sierhuis,NEC,467,Centrumspits,att,1.5,28.0,2026-12-25,Transfermarkt live,71.0,0.7070422535211267,0.1267605633802817,0.0,108.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
 340460,Philippe Sandler,NEC,467,Centrale verdediger,def,1.3,29.0,2026-12-25,Transfermarkt live,82.3,0.0,0.10935601458080188,0.4374240583232078,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
 418543,Perr Schuurs,NEC,467,Centrale verdediger,def,1.3,27.0,2026-12-25,Transfermarkt live,,0.2,0.2,0.0,,0.0,0.0,2.0,2.0,0.0,0.0,0.0,0
@@ -376,7 +376,7 @@ player_id,player,team,club_id,position,position_group,market_value_m,age,snapsho
 420210,Lutsharel Geertruida,PSV,383,Centrale verdediger,def,20.0,26.0,2026-12-25,Transfermarkt live,,0.1,0.2,0.0,,0.0,0.0,1.0,2.0,0.0,0.0,0.0,1
 323910,Mauro Júnior,PSV,383,Linkervleugelverdediger,def,18.0,27.0,2026-12-25,Transfermarkt live,82.0,0.2,0.41951219512195115,0.1097560975609756,123.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,1
 372267,Guus Til,PSV,383,Aanvallend middenveld,mid,15.0,29.0,2026-12-25,Transfermarkt live,74.94117647058823,0.42923546216046093,0.22224374182927417,0.09804870963056211,74.0,17.0,1274.0,8.0,3.0,0.0,0.0,0.0,1
-925862,Esmir Bajraktarevic,PSV,383,Rechtsbuiten,att,13.0,21.0,2026-12-25,Transfermarkt live,49.6,0.4629032258064516,1.1443548387096776,0.0,70.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,1
+925862,Esmir Bajraktarević,PSV,383,Rechtsbuiten,att,13.0,21.0,2026-12-25,Transfermarkt live,49.6,0.4629032258064516,1.1443548387096776,0.0,70.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,1
 550829,Matěj Kovář,PSV,383,Keeper,gk,10.0,26.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,76.0,17.0,1530.0,0.0,0.0,0.0,0.0,0.0,1
 339337,Armando Obispo,PSV,383,Centrale verdediger,def,7.5,27.0,2026-12-25,Transfermarkt live,87.46666666666667,0.0,0.081374321880651,0.0,69.0,15.0,1312.0,0.0,2.0,0.0,0.0,0.0,1
 578804,Sven Mijnans,PSV,383,Aanvallend middenveld,mid,18.0,26.0,2026-12-25,Transfermarkt live,90.0,1.6,0.5,0.0,108.0,0.0,0.0,10.0,4.0,0.0,0.0,0.0,0
@@ -394,10 +394,10 @@ player_id,player,team,club_id,position,position_group,market_value_m,age,snapsho
 1239626,Shuryjano Cornecion,PSV,383,Aanvallend middenveld,mid,2.0,18.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
 386914,Sam Lammers,PSV,383,Centrumspits,att,2.0,29.0,2026-12-25,Transfermarkt live,85.2,0.3169014084507042,0.6338028169014086,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
 215094,Nick Olij,PSV,383,Keeper,gk,1.5,31.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,132.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-161011,Filip Kostic,PSV,383,Linkervleugelverdediger,def,1.5,34.0,2026-12-25,Transfermarkt live,,0.2,0.1,0.0,,0.0,0.0,2.0,1.0,0.0,0.0,0.0,0
+161011,Filip Kostić,PSV,383,Linkervleugelverdediger,def,1.5,34.0,2026-12-25,Transfermarkt live,,0.2,0.1,0.0,,0.0,0.0,2.0,1.0,0.0,0.0,0.0,0
 167329,Alassane Pléa,PSV,383,Centrumspits,att,1.5,33.0,2026-12-25,Transfermarkt live,70.2,0.2564102564102564,0.22820512820512817,0.0,381.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
 1135623,Fabian Merién,PSV,383,Centrale verdediger,def,1.0,18.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-42460,Ivan Perisic,PSV,383,Rechtsbuiten,att,1.0,37.0,2026-12-25,Transfermarkt live,75.0,0.54,0.7,0.24,67.0,0.0,0.0,3.0,1.0,0.0,0.0,0.0,0
+42460,Ivan Perišić,PSV,383,Rechtsbuiten,att,1.0,37.0,2026-12-25,Transfermarkt live,75.0,0.54,0.7,0.24,67.0,0.0,0.0,3.0,1.0,0.0,0.0,0.0,0
 720805,Tijn Smolenaars,PSV,383,Keeper,gk,0.25,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
 961050,Ismaël Baouf,SC Cambuur,133,Centrale verdediger,def,5.0,20.0,2026-12-25,Transfermarkt live,86.625,0.07874015748031496,0.0,0.0,,16.0,1386.0,2.0,0.0,0.0,0.0,0.0,1
 1008564,Billy van Duijl,SC Cambuur,133,Centrale verdediger,def,3.0,21.0,2026-12-25,Transfermarkt live,62.5,0.144,0.0,0.0,132.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
@@ -462,7 +462,7 @@ player_id,player,team,club_id,position,position_group,market_value_m,age,snapsho
 612824,Sem Valk,Telstar,1434,Centrale verdediger,def,0.7,24.0,2026-12-25,Transfermarkt live,90.0,0.041666666666666664,0.041666666666666664,0.0,,14.0,1260.0,1.0,1.0,0.0,0.0,0.0,1
 891854,Gerald Alders,Telstar,1434,Rechtervleugelverdediger,def,0.7,21.0,2026-12-25,Transfermarkt live,48.7,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
 918445,Emirhan Demircan,Telstar,1434,Rechtsbuiten,att,0.4,21.0,2026-12-25,Transfermarkt live,23.857142857142858,0.5389221556886228,0.0,0.0,259.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-381349,Nökkvi Thórisson,Telstar,1434,Centrumspits,att,0.4,27.0,2026-12-25,Transfermarkt live,59.4,0.303030303030303,0.303030303030303,0.0,151.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+381349,Nökkvi Þórisson,Telstar,1434,Centrumspits,att,0.4,27.0,2026-12-25,Transfermarkt live,59.4,0.303030303030303,0.303030303030303,0.0,151.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
 125769,Marvin Peersman,Telstar,1434,Linkervleugelverdediger,def,0.2,35.0,2026-12-25,Transfermarkt live,85.58823529411765,0.07926059924296548,0.041044038733411344,0.0,108.0,17.0,1455.0,1.0,0.0,0.0,0.0,0.0,1
 936605,Harrie Kuster,Telstar,1434,Aanvallend middenveld,mid,0.5,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
 263555,Jeff Hardeveld,Telstar,1434,Linkervleugelverdediger,def,0.35,31.0,2026-12-25,Transfermarkt live,90.0,0.2,0.2,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0

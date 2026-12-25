@@ -4,7 +4,7 @@ player_id,player,team,club_id,position,injury,since,since_date,expected_return,e
 374326,Oliver Edvardsen,Ajax,610,Linksbuiten,Onbekende blessure,16 dec. 2026,2026-12-16,,,2.0,0.0,injury,Transfermarkt
 895334,Yarek Gasiorowski,PSV,383,Centrale verdediger,Onbekende blessure,16 dec. 2026,2026-12-16,,,12.0,0.0,injury,Transfermarkt
 526566,Darko Nejašmić,NEC,467,Defensief middenveld,Operatie,14 dec. 2026,2026-12-14,,,5.0,0.0,injury,Transfermarkt
-381349,Nökkvi Thórisson,Telstar,1434,Centrumspits,Knieblessure,13 dec. 2026,2026-12-13,,,0.4,0.0,injury,Transfermarkt
+381349,Nökkvi Þórisson,Telstar,1434,Centrumspits,Knieblessure,13 dec. 2026,2026-12-13,,,0.4,0.0,injury,Transfermarkt
 595937,Jorn Berkhout,SC Cambuur,133,Centrale verdediger,Onbekende blessure,12 dec. 2026,2026-12-12,,,0.3,0.0,injury,Transfermarkt
 340325,Reiss Nelson,Feyenoord,234,Linksbuiten,Koorts,12 dec. 2026,2026-12-12,,,6.0,0.0,injury,Transfermarkt
 577455,Ringo Meerveld,Heerenveen,306,Aanvallend middenveld,Knieblessure,12 dec. 2026,2026-12-12,,,5.5,0.0,injury,Transfermarkt
@@ -12,7 +12,7 @@ player_id,player,team,club_id,position,injury,since,since_date,expected_return,e
 806384,Nick Fichtinger,PEC Zwolle,1269,Defensief middenveld,Operatie aan de knie,11 dec. 2026,2026-12-11,,,0.3,0.0,injury,Transfermarkt
 806281,David Garden,Excelsior,798,Centrumspits,Ziek,11 dec. 2026,2026-12-11,,,0.5,0.0,injury,Transfermarkt
 937571,Per Kloosterboer,FC Utrecht,200,Centrale verdediger,Lichte blessure,11 dec. 2026,2026-12-11,,,0.4,0.0,injury,Transfermarkt
-42460,Ivan Perisic,PSV,383,Rechtsbuiten,Onbekende blessure,11 dec. 2026,2026-12-11,1 jan. 2027,2027-01-01,1.0,0.0,injury,Transfermarkt
+42460,Ivan Perišić,PSV,383,Rechtsbuiten,Onbekende blessure,11 dec. 2026,2026-12-11,1 jan. 2027,2027-01-01,1.0,0.0,injury,Transfermarkt
 76326,Tjaronn Chery,NEC,467,Aanvallend middenveld,Onbekende blessure,10 dec. 2026,2026-12-10,,,0.3,0.0,injury,Transfermarkt
 578544,Noah Naujoks,Excelsior,798,Aanvallend middenveld,Enkelblessure,9 dec. 2026,2026-12-09,1 mrt. 2027,2027-03-01,1.5,0.0,injury,Transfermarkt
 228645,Wout Weghorst,FC Twente,317,Centrumspits,Onbekende blessure,7 dec. 2026,2026-12-07,,,1.7,0.0,injury,Transfermarkt
