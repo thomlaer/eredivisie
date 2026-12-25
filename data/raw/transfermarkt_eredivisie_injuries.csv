@@ -1,42 +1,36 @@
 player_id,player,team,club_id,position,injury,since,since_date,expected_return,expected_return_date,market_value_m,availability,absence_type,source
-479649,Gonçalo Borges,Feyenoord,234,Rechtsbuiten,Enkelblessure,16 dec. 2026,2026-12-16,,,3.0,0.0,injury,Transfermarkt
-601495,Luciano Valente,Feyenoord,234,Aanvallend middenveld,Ziek,15 dec. 2026,2026-12-15,,,24.0,0.0,injury,Transfermarkt
+182582,Joris van Overeem,FC Utrecht,200,Defensief middenveld,Hamstringblessure,19 dec. 2026,2026-12-19,,,0.85,0.0,injury,Transfermarkt
+387197,Etienne Vaessen,FC Groningen,202,Keeper,Onbekende blessure,18 dec. 2026,2026-12-18,,,2.0,0.0,injury,Transfermarkt
+374326,Oliver Edvardsen,Ajax,610,Linksbuiten,Onbekende blessure,16 dec. 2026,2026-12-16,,,2.0,0.0,injury,Transfermarkt
+895334,Yarek Gasiorowski,PSV,383,Centrale verdediger,Onbekende blessure,16 dec. 2026,2026-12-16,,,12.0,0.0,injury,Transfermarkt
+526566,Darko Nejašmić,NEC,467,Defensief middenveld,Operatie,14 dec. 2026,2026-12-14,,,5.0,0.0,injury,Transfermarkt
 381349,Nökkvi Thórisson,Telstar,1434,Centrumspits,Knieblessure,13 dec. 2026,2026-12-13,,,0.4,0.0,injury,Transfermarkt
-765743,Dies Janse,Ajax,610,Centrale verdediger,Lichte blessure,12 dec. 2026,2026-12-12,,,8.0,0.0,injury,Transfermarkt
-364246,Nicky Souren,SC Cambuur,133,Defensief middenveld,Ziek,12 dec. 2026,2026-12-12,,,0.6,0.0,injury,Transfermarkt
-577455,Ringo Meerveld,Heerenveen,306,Aanvallend middenveld,Knieblessure,12 dec. 2026,2026-12-12,,,5.5,0.0,injury,Transfermarkt
-728516,Lovro Štubljar,FC Groningen,202,Keeper,Onbekende blessure,12 dec. 2026,2026-12-12,,,0.15,0.0,injury,Transfermarkt
-911990,Ilyes Hamache,SC Cambuur,133,Linksbuiten,Onbekende blessure,12 dec. 2026,2026-12-12,,,2.5,0.0,injury,Transfermarkt
 595937,Jorn Berkhout,SC Cambuur,133,Centrale verdediger,Onbekende blessure,12 dec. 2026,2026-12-12,,,0.3,0.0,injury,Transfermarkt
-340325,Reiss Nelson,Feyenoord,234,Linksbuiten,Koorts,12 dec. 2026,2026-12-12,19 dec. 2026,2026-12-19,6.0,0.0,injury,Transfermarkt
-806281,David Garden,Excelsior,798,Centrumspits,Ziek,11 dec. 2026,2026-12-11,,,0.5,0.0,injury,Transfermarkt
+340325,Reiss Nelson,Feyenoord,234,Linksbuiten,Koorts,12 dec. 2026,2026-12-12,,,6.0,0.0,injury,Transfermarkt
+577455,Ringo Meerveld,Heerenveen,306,Aanvallend middenveld,Knieblessure,12 dec. 2026,2026-12-12,,,5.5,0.0,injury,Transfermarkt
 605395,Casper Widell,Excelsior,798,Centrale verdediger,Ziek,11 dec. 2026,2026-12-11,,,1.3,0.0,injury,Transfermarkt
-578544,Noah Naujoks,Excelsior,798,Aanvallend middenveld,Onbekende blessure,11 dec. 2026,2026-12-11,,,1.5,0.0,injury,Transfermarkt
-464454,Stefán Ingi Sigurdarson,Go Ahead Eagles,1435,Centrumspits,Onbekende blessure,11 dec. 2026,2026-12-11,,,2.0,0.0,injury,Transfermarkt
 806384,Nick Fichtinger,PEC Zwolle,1269,Defensief middenveld,Operatie aan de knie,11 dec. 2026,2026-12-11,,,0.3,0.0,injury,Transfermarkt
+806281,David Garden,Excelsior,798,Centrumspits,Ziek,11 dec. 2026,2026-12-11,,,0.5,0.0,injury,Transfermarkt
 937571,Per Kloosterboer,FC Utrecht,200,Centrale verdediger,Lichte blessure,11 dec. 2026,2026-12-11,,,0.4,0.0,injury,Transfermarkt
 42460,Ivan Perisic,PSV,383,Rechtsbuiten,Onbekende blessure,11 dec. 2026,2026-12-11,1 jan. 2027,2027-01-01,1.0,0.0,injury,Transfermarkt
 76326,Tjaronn Chery,NEC,467,Aanvallend middenveld,Onbekende blessure,10 dec. 2026,2026-12-10,,,0.3,0.0,injury,Transfermarkt
-129554,Steven Berghuis,Ajax,610,Rechtsbuiten,Onbekende blessure,7 dec. 2026,2026-12-07,,,1.5,0.0,injury,Transfermarkt
+578544,Noah Naujoks,Excelsior,798,Aanvallend middenveld,Enkelblessure,9 dec. 2026,2026-12-09,1 mrt. 2027,2027-03-01,1.5,0.0,injury,Transfermarkt
 228645,Wout Weghorst,FC Twente,317,Centrumspits,Onbekende blessure,7 dec. 2026,2026-12-07,,,1.7,0.0,injury,Transfermarkt
 656132,Aske Adelgaard,FC Twente,317,Linkervleugelverdediger,Onbekende blessure,7 dec. 2026,2026-12-07,,,4.0,0.0,injury,Transfermarkt
-426280,Melle Meulensteen,Go Ahead Eagles,1435,Centraal middenveld,Knieblessure,6 dec. 2026,2026-12-06,,,2.5,0.0,injury,Transfermarkt
 678641,Justin Hubner,Fortuna Sittard,385,Centrale verdediger,Spierblessure,6 dec. 2026,2026-12-06,,,2.0,0.0,injury,Transfermarkt
+426280,Melle Meulensteen,Go Ahead Eagles,1435,Centraal middenveld,Knieblessure,6 dec. 2026,2026-12-06,,,2.5,0.0,injury,Transfermarkt
 547499,Bart van Rooij,FC Twente,317,Rechtervleugelverdediger,Liesblessure,6 dec. 2026,2026-12-06,,,10.0,0.0,injury,Transfermarkt
 1078350,Ayoub Oufkir,AZ,1090,Rechtsbuiten,Gebroken teen,5 dec. 2026,2026-12-05,,,6.0,0.0,injury,Transfermarkt
 578804,Sven Mijnans,PSV,383,Aanvallend middenveld,Kuitblessure,5 dec. 2026,2026-12-05,1 jan. 2027,2027-01-01,18.0,0.0,injury,Transfermarkt
+671737,David van der Werff,FC Groningen,202,Rechtsbuiten,Onbekende blessure,4 dec. 2026,2026-12-04,,,6.0,0.0,injury,Transfermarkt
 633057,Donát Bárány,ADO Den Haag,1268,Centrumspits,Gebroken arm,4 dec. 2026,2026-12-04,1 jan. 2027,2027-01-01,0.75,0.0,injury,Transfermarkt
-918445,Emirhan Demircan,Telstar,1434,Rechtsbuiten,Onbekende blessure,3 dec. 2026,2026-12-03,,,0.4,0.0,injury,Transfermarkt
 648541,Gabi Caschili,Telstar,1434,Rechtervleugelverdediger,Onbekende blessure,3 dec. 2026,2026-12-03,,,0.3,0.0,injury,Transfermarkt
-668267,Marcos Leonardo,Ajax,610,Centrumspits,Onbekende blessure,2 dec. 2026,2026-12-02,,,15.0,0.0,injury,Transfermarkt
 12282,Daley Blind,Ajax,610,Centrale verdediger,Beenblessure,2 dec. 2026,2026-12-02,,,0.8,0.0,injury,Transfermarkt
 1189172,Ruud Nijstad,FC Twente,317,Centrale verdediger,Knieblessure,2 dec. 2026,2026-12-02,1 mrt. 2027,2027-03-01,20.0,0.0,injury,Transfermarkt
 665541,Finn Stam,Willem II,403,Centrale verdediger,Beenblessure,1 dec. 2026,2026-12-01,,,0.7,0.0,injury,Transfermarkt
 409490,Maxime Delanghe,Willem II,403,Keeper,Onbekende blessure,1 dec. 2026,2026-12-01,,,1.0,0.0,injury,Transfermarkt
-203357,Ryan Thomas,PEC Zwolle,1269,Defensief middenveld,Knieblessure,29 nov. 2026,2026-11-29,,,0.65,0.0,injury,Transfermarkt
 900072,Philip Brittijn,Fortuna Sittard,385,Defensief middenveld,Voetblessure,29 nov. 2026,2026-11-29,,,2.0,0.0,injury,Transfermarkt
 339328,Owen Wijndal,Ajax,610,Linkervleugelverdediger,Knieblessure,29 nov. 2026,2026-11-29,1 jul. 2027,2027-07-01,2.5,0.0,injury,Transfermarkt
-74857,Marc Ter Stegen,Ajax,610,Keeper,Onbekende blessure,28 nov. 2026,2026-11-28,,,4.0,0.0,injury,Transfermarkt
 1052795,Uriël van Aalst,Willem II,403,Aanvallend middenveld,Schouderblessure,27 nov. 2026,2026-11-27,,,1.0,0.0,injury,Transfermarkt
 461644,Tyrone Owusu,Telstar,1434,Centraal middenveld,Onbekende blessure,27 nov. 2026,2026-11-27,,,1.0,0.0,injury,Transfermarkt
 1105532,Jorthy Mokio,Ajax,610,Defensief middenveld,Kuitbeenbreuk,23 nov. 2026,2026-11-23,22 mrt. 2027,2027-03-22,15.0,0.0,injury,Transfermarkt
@@ -44,15 +38,12 @@ player_id,player,team,club_id,position,injury,since,since_date,expected_return,e
 412941,Thomas van den Belt,FC Twente,317,Centraal middenveld,Onbekende blessure,21 nov. 2026,2026-11-21,,,2.5,0.0,injury,Transfermarkt
 323910,Mauro Júnior,PSV,383,Linkervleugelverdediger,Liesblessure,21 nov. 2026,2026-11-21,1 jan. 2027,2027-01-01,18.0,0.0,injury,Transfermarkt
 340460,Philippe Sandler,NEC,467,Centrale verdediger,Onbekende blessure,20 nov. 2026,2026-11-20,,,1.3,0.0,injury,Transfermarkt
-529223,Dean James,Go Ahead Eagles,1435,Linkervleugelverdediger,Lichte blessure,20 nov. 2026,2026-11-20,,,1.5,0.0,injury,Transfermarkt
 891833,Skye Vink,SC Cambuur,133,Centrumspits,Onbekende blessure,20 nov. 2026,2026-11-20,,,0.35,0.0,injury,Transfermarkt
-943592,Jelani Seedorf,Telstar,1434,Centrumspits,Onbekende blessure,18 nov. 2026,2026-11-18,,,0.25,0.0,injury,Transfermarkt
 627069,Teo Quintero,Sparta Rotterdam,468,Centrale verdediger,Bovenbeenblessure,14 nov. 2026,2026-11-14,1 jan. 2027,2027-01-01,1.0,0.0,injury,Transfermarkt
 859035,Kees Smit,AZ,1090,Aanvallend middenveld,Liesblessure,9 nov. 2026,2026-11-09,,,22.0,0.0,injury,Transfermarkt
 231650,Michael Brouwer,Sparta Rotterdam,468,Keeper,Enkelblessure,8 nov. 2026,2026-11-08,,,0.25,0.0,injury,Transfermarkt
 418543,Perr Schuurs,NEC,467,Centrale verdediger,Hamstringblessure,6 nov. 2026,2026-11-06,,,1.3,0.0,injury,Transfermarkt
 801031,Lewis Schouten,AZ,1090,Centrale verdediger,Hamstringblessure,6 nov. 2026,2026-11-06,,,8.0,0.0,injury,Transfermarkt
-959106,Weslley Patati,AZ,1090,Rechtsbuiten,Onbekende blessure,4 nov. 2026,2026-11-04,,,4.5,0.0,injury,Transfermarkt
 1016034,Tijme Wessels,Feyenoord,234,Centrale verdediger,Operatie aan de knie,2 nov. 2026,2026-11-02,,,0.6,0.0,injury,Transfermarkt
 659521,Edouard Michut,Fortuna Sittard,385,Centraal middenveld,Hamstringblessure,30 okt. 2026,2026-10-30,,,2.5,0.0,injury,Transfermarkt
 1053908,Travis Hernes,FC Groningen,202,Centraal middenveld,Enkelblessure,29 okt. 2026,2026-10-29,,,0.35,0.0,injury,Transfermarkt
@@ -65,8 +56,8 @@ player_id,player,team,club_id,position,injury,since,since_date,expected_return,e
 53696,Lars Unnerstall,FC Twente,317,Keeper,Onbekende blessure,9 okt. 2026,2026-10-09,,,0.5,0.0,injury,Transfermarkt
 618086,Max Bruns,FC Twente,317,Centrale verdediger,Onbekende blessure,9 okt. 2026,2026-10-09,,,2.5,0.0,injury,Transfermarkt
 104597,Bram Nuytinck,NEC,467,Centrale verdediger,Enkel operatie,7 okt. 2026,2026-10-07,,,0.15,0.0,injury,Transfermarkt
-185817,Jizz Hornkamp,AZ,1090,Centrumspits,Onbekende blessure,5 okt. 2026,2026-10-05,,,2.0,0.0,injury,Transfermarkt
 158104,Nick Marsman,Go Ahead Eagles,1435,Keeper,Knieblessure,5 okt. 2026,2026-10-05,,,0.1,0.0,injury,Transfermarkt
+185817,Jizz Hornkamp,AZ,1090,Centrumspits,Onbekende blessure,5 okt. 2026,2026-10-05,,,2.0,0.0,injury,Transfermarkt
 283196,Kasper Dolberg,Ajax,610,Centrumspits,Kruisband gescheurd,22 sep. 2026,2026-09-22,1 jul. 2027,2027-07-01,5.0,0.0,injury,Transfermarkt
 629039,Luka Reischl,ADO Den Haag,1268,Centrumspits,Liesblessure,17 sep. 2026,2026-09-17,,,0.6,0.0,injury,Transfermarkt
 1146453,Givaro Rahajaän,PEC Zwolle,1269,Centraal middenveld,Onbekende blessure,14 sep. 2026,2026-09-14,,,0.1,0.0,injury,Transfermarkt
@@ -83,7 +74,6 @@ player_id,player,team,club_id,position,injury,since,since_date,expected_return,e
 257987,Bart Nieuwkoop,Feyenoord,234,Rechtervleugelverdediger,Onbekende blessure,15 mrt. 2026,2026-03-15,,,1.0,0.0,injury,Transfermarkt
 723008,Miliano Jonathans,FC Utrecht,200,Rechtsbuiten,Kruisband ingescheurd,7 mrt. 2026,2026-03-07,,,0.6,0.0,injury,Transfermarkt
 793099,Stije Resink,AZ,1090,Defensief middenveld,Kruisbandblessure,1 mrt. 2026,2026-03-01,1 jan. 2027,2027-01-01,5.5,0.0,injury,Transfermarkt
-400548,Victor Jensen,FC Utrecht,200,Aanvallend middenveld,Knieblessure,18 jan. 2026,2026-01-18,,,2.0,0.0,injury,Transfermarkt
 928330,Amine Lachkar,Willem II,403,Defensief middenveld,Liesblessure,7 aug. 2025,2025-08-07,,,0.25,0.0,injury,Transfermarkt
 593862,Thomas Beelen,Feyenoord,234,Centrale verdediger,Gebroken been,19 jul. 2025,2025-07-19,,,2.5,0.0,injury,Transfermarkt
 624698,Pim Saathof,Go Ahead Eagles,1435,Centrale verdediger,Kruisband gescheurd,31 mei 2025,2025-05-31,1 jan. 2027,2027-01-01,0.075,0.0,injury,Transfermarkt

@@ -339,10 +339,10 @@
     "historical_odds_rows": 7129,
     "future_fixtures": 155,
     "transfermarkt_context_rows": 4327,
-    "current_absences": 87,
-    "current_injuries_matched": 87,
+    "current_absences": 78,
+    "current_injuries_matched": 78,
     "current_injuries_unmatched": 0,
-    "likely_starters_unavailable": 29
+    "likely_starters_unavailable": 31
   },
   "current_season_reconstructed": {
     "rows": 151,
