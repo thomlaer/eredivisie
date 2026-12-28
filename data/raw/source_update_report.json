@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T14:39:46.329239+00:00",
+  "updated_at_utc": "2026-12-28T17:55:15.581590+00:00",
   "football_data_downloaded": 1,
   "football_data_reused": 33,
   "fixture_feed_available": true,
@@ -15,7 +15,7 @@
   "suspension_rows": 0,
   "current_squad_status": "unavailable:ValueError:Transfermarkt Eredivisie club table was not found",
   "current_squad_rows": 510,
-  "injury_updated_at_utc": "2026-12-27T14:40:00.061487+00:00",
+  "injury_updated_at_utc": "2026-12-28T17:55:29.256742+00:00",
   "espn_result_check": "ok",
   "espn_completed_rows": 151,
   "espn_results_compared": 151,
