@@ -1,511 +1,512 @@
 player_id,player,team,club_id,position,position_group,market_value_m,age,snapshot_date,roster_source,minutes_per_app,goals_per90,assists_per90,cards_per90,days_since,season_appearances,season_minutes,season_goals,season_assists,season_yellow_cards,season_second_yellow,season_red_cards,selected_proxy
-930998,Yannick Eduardo,ADO Den Haag,1268,Centrumspits,att,2.5,20.0,2026-12-25,Transfermarkt live,,0.5,0.2,0.0,,0.0,0.0,5.0,2.0,0.0,0.0,0.0,1
-559319,Kilian Nikièma,ADO Den Haag,1268,Keeper,gk,2.0,23.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,,16.0,1440.0,0.0,0.0,0.0,0.0,0.0,1
-724025,Matěj Šín,ADO Den Haag,1268,Aanvallend middenveld,mid,2.0,22.0,2026-12-25,Transfermarkt live,42.5,0.2117647058823529,0.0,0.0,132.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-538642,Juho Kilo,ADO Den Haag,1268,Centraal middenveld,mid,1.5,24.0,2026-12-25,Transfermarkt live,86.625,0.07874015748031496,0.11811023622047244,0.0,,16.0,1386.0,2.0,3.0,0.0,0.0,0.0,1
-595240,Milan Hokke,ADO Den Haag,1268,Centrale verdediger,def,1.4,23.0,2026-12-25,Transfermarkt live,78.86666666666666,0.0,0.04320691310609698,0.0,,15.0,1183.0,0.0,1.0,0.0,0.0,0.0,1
-548937,Evan Rottier,ADO Den Haag,1268,Aanvallend middenveld,mid,1.3,24.0,2026-12-25,Transfermarkt live,83.375,0.12085944494180842,0.20143240823634737,0.0,,16.0,1334.0,3.0,5.0,0.0,0.0,0.0,1
-341272,Álex Pozo,ADO Den Haag,1268,Rechtsbuiten,att,1.2,27.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-719382,Matteo Waem,ADO Den Haag,1268,Centrale verdediger,def,0.8,26.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-997478,Othniël Raterink,ADO Den Haag,1268,Rechtervleugelverdediger,def,0.8,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-633057,Donát Bárány,ADO Den Haag,1268,Centrumspits,att,0.75,26.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
-460619,Pascal Mulder,ADO Den Haag,1268,Centrale verdediger,def,0.6,27.0,2026-12-25,Transfermarkt live,81.625,0.0,0.0,0.0,,16.0,1306.0,0.0,0.0,0.0,0.0,0.0,1
-412952,Nigel Thomas,ADO Den Haag,1268,Linksbuiten,att,0.7,25.0,2026-12-25,Transfermarkt live,,0.4,0.1,0.0,,0.0,0.0,4.0,1.0,0.0,0.0,0.0,0
-658530,Jonas Jensen-Abbew,ADO Den Haag,1268,Rechtervleugelverdediger,def,0.65,24.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-629039,Luka Reischl,ADO Den Haag,1268,Centrumspits,att,0.6,22.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-617754,Mylian Jiménez,ADO Den Haag,1268,Centraal middenveld,mid,0.45,23.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-703626,Cameron Peupion,ADO Den Haag,1268,Linksbuiten,att,0.45,24.0,2026-12-25,Transfermarkt live,,0.0,0.2,0.0,,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
-692020,Lasse Wilhelm,ADO Den Haag,1268,Centrale verdediger,def,0.4,23.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-487924,Jan Žambůrek,ADO Den Haag,1268,Centraal middenveld,mid,0.4,25.0,2026-12-25,Transfermarkt live,63.4,0.0,0.0,0.1419558359621451,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-848089,Illaijh de Ruijter,ADO Den Haag,1268,Linksbuiten,att,0.4,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-433091,Jalen Hawkins,ADO Den Haag,1268,Rechtsbuiten,att,0.4,25.0,2026-12-25,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
-953857,Jesse Bal,ADO Den Haag,1268,Centrumspits,att,0.4,20.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-587333,Sekou Sylla,ADO Den Haag,1268,Linkervleugelverdediger,def,0.35,27.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-348778,Niclas Thiede,ADO Den Haag,1268,Keeper,gk,0.25,27.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-928630,Finn de Bruin,ADO Den Haag,1268,Centraal middenveld,mid,0.2,22.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-177821,Daryl van Mieghem,ADO Den Haag,1268,Rechtsbuiten,att,0.15,37.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-1104230,Sanyika Bergtop,ADO Den Haag,1268,Rechtervleugelverdediger,def,0.05,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-981969,Sem Eekhout,ADO Den Haag,1268,Keeper,gk,,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-989995,Caleb Kramer,ADO Den Haag,1268,Keeper,gk,,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1088642,Dani van Loenen,ADO Den Haag,1268,Linksbuiten,att,,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-859035,Kees Smit,AZ,1090,Aanvallend middenveld,mid,22.0,20.0,2026-12-25,Transfermarkt live,73.4,0.2452316076294278,0.5678474114441417,0.3678474114441417,122.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1
-678546,Mexx Meerdink,AZ,1090,Centrumspits,att,18.0,23.0,2026-12-25,Transfermarkt live,78.52941176470588,0.5738255033557047,0.12080536912751678,0.12583892617449666,108.0,17.0,1335.0,8.0,3.0,0.0,0.0,0.0,1
-646707,Wouter Goes,AZ,1090,Centrale verdediger,def,15.0,22.0,2026-12-25,Transfermarkt live,80.1875,0.0,0.04122766834631241,0.0,108.0,16.0,1283.0,0.0,1.0,0.0,0.0,0.0,1
-361074,Peer Koopmeiners,AZ,1090,Defensief middenveld,mid,15.0,26.0,2026-12-25,Transfermarkt live,89.29411764705883,0.11952737759189372,0.07444168734491315,0.0,108.0,17.0,1518.0,1.0,2.0,0.0,0.0,0.0,1
-800995,Ro-Zangelo Daal,AZ,1090,Linksbuiten,att,13.0,22.0,2026-12-25,Transfermarkt live,83.3529411764706,0.23305999136814848,0.11652999568407424,0.05233383039703933,108.0,17.0,1417.0,6.0,3.0,0.0,0.0,0.0,1
-957241,Elijah Dijkstra,AZ,1090,Rechtervleugelverdediger,def,10.0,20.0,2026-12-25,Transfermarkt live,81.05882352941177,0.0,0.0,0.0,108.0,17.0,1378.0,0.0,0.0,0.0,0.0,0.0,1
-801031,Lewis Schouten,AZ,1090,Centrale verdediger,def,8.0,22.0,2026-12-25,Transfermarkt live,82.0,0.1,0.0,0.0,108.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
-1066953,Mateo Chávez,AZ,1090,Linkervleugelverdediger,def,8.0,22.0,2026-12-25,Transfermarkt live,73.76470588235294,0.28849116913093126,0.2904851388830144,0.1631429797158895,69.0,17.0,1254.0,3.0,5.0,0.0,0.0,0.0,1
-747017,Dave Kwakman,AZ,1090,Centraal middenveld,mid,8.0,22.0,2026-12-25,Transfermarkt live,77.0625,0.08438818565400844,0.1955239052535337,0.051109937475509785,108.0,16.0,1233.0,2.0,1.0,0.0,0.0,0.0,1
-1078350,Ayoub Oufkir,AZ,1090,Rechtsbuiten,att,6.0,20.0,2026-12-25,Transfermarkt live,24.8,0.3,0.1,0.3629032258064516,108.0,0.0,0.0,3.0,1.0,0.0,0.0,0.0,1
-426849,Jari De Busser,AZ,1090,Keeper,gk,5.0,27.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,122.0,17.0,1530.0,0.0,0.0,0.0,0.0,0.0,1
-747487,Valdemar Byskov,AZ,1090,Aanvallend middenveld,mid,6.0,21.0,2026-12-25,Transfermarkt live,,0.0,0.2,0.0,,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
-793099,Stije Resink,AZ,1090,Defensief middenveld,mid,5.5,23.0,2026-12-25,Transfermarkt live,83.0,0.4337349397590361,0.0,0.108433734939759,185.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-577394,Denso Kasius,AZ,1090,Rechtervleugelverdediger,def,4.5,24.0,2026-12-25,Transfermarkt live,45.8,0.0,0.3930131004366812,0.1965065502183406,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-959106,Weslley Patati,AZ,1090,Rechtsbuiten,att,4.5,23.0,2026-12-25,Transfermarkt live,39.3,0.1,0.3290076335877862,0.0,108.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
-315254,Mees de Wit,AZ,1090,Linkervleugelverdediger,def,4.0,28.0,2026-12-25,Transfermarkt live,80.8,0.3227722772277227,0.3227722772277227,0.2227722772277227,115.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
-409344,Calvin Stengs,AZ,1090,Rechtsbuiten,att,4.0,28.0,2026-12-25,Transfermarkt live,,0.2,0.3,0.0,,0.0,0.0,2.0,3.0,0.0,0.0,0.0,0
-704772,Rome-Jayden Owusu-Oduro,AZ,1090,Keeper,gk,3.0,22.0,2026-12-25,Transfermarkt live,93.0,0.0,0.0967741935483871,0.0967741935483871,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1129402,Bendegúz Kovács,AZ,1090,Centrumspits,att,2.5,19.0,2026-12-25,Transfermarkt live,,0.1,0.1,0.0,,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
-1058353,Andrea Natali,AZ,1090,Centrale verdediger,def,2.0,18.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-185817,Jizz Hornkamp,AZ,1090,Centrumspits,att,2.0,28.0,2026-12-25,Transfermarkt live,36.4,0.6945054945054945,0.2472527472527472,0.0,179.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
-733438,Seiya Maikuma,AZ,1090,Rechtervleugelverdediger,def,1.5,29.0,2026-12-25,Transfermarkt live,30.2,0.1,0.0,0.0,115.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-253765,Wesley Hoedt,AZ,1090,Centrale verdediger,def,1.0,32.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-936294,Rion Ichihara,AZ,1090,Centrale verdediger,def,1.0,21.0,2026-12-25,Transfermarkt live,47.0,0.0,0.0,0.0,132.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-104223,Jordy Clasie,AZ,1090,Defensief middenveld,mid,0.65,35.0,2026-12-25,Transfermarkt live,63.3,0.3421800947867298,0.1421800947867298,0.4265402843601895,108.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
-1024701,Hessel de Wit,AZ,1090,Aanvallend middenveld,mid,0.6,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1142631,Jerolldino Bergraaf,AZ,1090,Rechtsbuiten,att,0.45,20.0,2026-12-25,Transfermarkt live,35.9,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-990008,Wassim Bouziane,AZ,1090,Linksbuiten,att,0.4,20.0,2026-12-25,Transfermarkt live,17.75,0.0,1.0,0.0,228.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-79045,Jeroen Zoet,AZ,1090,Keeper,gk,0.2,35.0,2026-12-25,Transfermarkt live,82.8,0.0,0.10869565217391298,0.0,151.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-116471,Hobie Verhulst,AZ,1090,Keeper,gk,0.15,33.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,171.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-683571,Tolu Arokodare,Ajax,610,Centrumspits,att,25.0,26.0,2026-12-25,Transfermarkt live,,0.9,0.1,0.0,,0.0,0.0,9.0,1.0,0.0,0.0,0.0,1
-1194905,Abdellah Ouazane,Ajax,610,Linksbuiten,att,20.0,17.0,2026-12-25,Transfermarkt live,,0.2,0.1,0.0,,0.0,0.0,2.0,1.0,0.0,0.0,0.0,1
-559327,Youri Baas,Ajax,610,Centrale verdediger,def,18.0,23.0,2026-12-25,Transfermarkt live,83.66666666666667,0.04176334106728538,0.04176334106728538,0.04176334106728538,108.0,15.0,1255.0,1.0,1.0,0.0,0.0,0.0,1
-658536,Simon Adingra,Ajax,610,Linksbuiten,att,17.0,24.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-987366,Aaron Bouwman,Ajax,610,Centrale verdediger,def,15.0,19.0,2026-12-25,Transfermarkt live,65.2,0.1,0.0,0.2760736196319018,144.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
-1105532,Jorthy Mokio,Ajax,610,Defensief middenveld,mid,15.0,18.0,2026-12-25,Transfermarkt live,80.2,0.4,0.212219451371571,0.112219451371571,108.0,0.0,0.0,4.0,1.0,0.0,0.0,0.0,1
-930571,Oscar Gloukh,Ajax,610,Aanvallend middenveld,mid,13.0,22.0,2026-12-25,Transfermarkt live,47.2,0.29067796610169494,1.090677966101695,0.1906779661016949,115.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,1
-420064,Caio Henrique,Ajax,610,Linkervleugelverdediger,def,10.0,29.0,2026-12-25,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1
-187492,Julian Brandt,Ajax,610,Aanvallend middenveld,mid,10.0,30.0,2026-12-25,Transfermarkt live,,0.9,0.3,0.0,,0.0,0.0,9.0,3.0,0.0,0.0,0.0,1
-765743,Dies Janse,Ajax,610,Centrale verdediger,def,8.0,20.0,2026-12-25,Transfermarkt live,90.0,0.1,0.2,0.1,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-74857,Marc Ter Stegen,Ajax,610,Keeper,gk,4.0,34.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-668267,Marcos Leonardo,Ajax,610,Centrumspits,att,15.0,23.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-264372,Viktor Tsygankov,Ajax,610,Rechtsbuiten,att,10.0,29.0,2026-12-25,Transfermarkt live,,0.1,0.1,0.0,,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
-598491,Rayane Bounida,Ajax,610,Aanvallend middenveld,mid,8.0,20.0,2026-12-25,Transfermarkt live,36.4,0.44725274725274716,0.2472527472527472,0.4945054945054945,108.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
-228948,Thilo Kehrer,Ajax,610,Centrale verdediger,def,7.0,30.0,2026-12-25,Transfermarkt live,,0.1,0.1,0.0,,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
-287579,Sofyan Amrabat,Ajax,610,Defensief middenveld,mid,7.0,30.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-468309,Lucas Rosa,Ajax,610,Rechtervleugelverdediger,def,6.0,26.0,2026-12-25,Transfermarkt live,90.0,0.0,0.2,0.2,108.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
-701055,Anton Gaaei,Ajax,610,Rechtervleugelverdediger,def,5.0,24.0,2026-12-25,Transfermarkt live,83.0,0.108433734939759,0.108433734939759,0.108433734939759,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-410425,Yves Bissouma,Ajax,610,Centraal middenveld,mid,5.0,30.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-283196,Kasper Dolberg,Ajax,610,Centrumspits,att,5.0,29.0,2026-12-25,Transfermarkt live,38.5,0.2,0.7675324675324676,0.0,108.0,0.0,0.0,2.0,3.0,0.0,0.0,0.0,0
-1242209,Mohamed Abdalla,Ajax,610,Centraal middenveld,mid,3.0,17.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-339328,Owen Wijndal,Ajax,610,Linkervleugelverdediger,def,2.5,27.0,2026-12-25,Transfermarkt live,69.0,0.1304347826086956,0.1,0.1304347826086956,164.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
-182932,Davy Klaassen,Ajax,610,Centraal middenveld,mid,2.0,33.0,2026-12-25,Transfermarkt live,70.0,0.7571428571428571,0.2,0.0,108.0,0.0,0.0,5.0,2.0,0.0,0.0,0.0,0
-374326,Oliver Edvardsen,Ajax,610,Linksbuiten,att,2.0,27.0,2026-12-25,Transfermarkt live,15.4,0.6844155844155844,0.5844155844155844,0.5844155844155844,115.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-396077,Maarten Paes,Ajax,610,Keeper,gk,1.5,28.0,2026-12-25,Transfermarkt live,84.4,0.0,0.0,0.0,123.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-129554,Steven Berghuis,Ajax,610,Rechtsbuiten,att,1.5,35.0,2026-12-25,Transfermarkt live,67.4,0.500593471810089,0.3,0.400593471810089,108.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,0
-1009765,Jofre Torrents,Ajax,610,Linkervleugelverdediger,def,1.0,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-12282,Daley Blind,Ajax,610,Centrale verdediger,def,0.8,36.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-923667,Joeri Heerkens,Ajax,610,Keeper,gk,0.7,20.0,2026-12-25,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-806245,Irakli Yegoian,Excelsior,798,Aanvallend middenveld,mid,3.5,22.0,2026-12-25,Transfermarkt live,87.375,0.23907158532092457,0.2741514360313316,0.04324913101283056,108.0,16.0,1398.0,5.0,7.0,0.0,0.0,0.0,1
-775257,Aymen Sliti,Excelsior,798,Rechtsbuiten,att,2.0,20.0,2026-12-25,Transfermarkt live,27.9,0.5,0.3,0.0,143.0,0.0,0.0,5.0,3.0,0.0,0.0,0.0,1
-745625,Jan Plug,Excelsior,798,Centrale verdediger,def,1.5,21.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,,16.0,1440.0,0.0,0.0,0.0,0.0,0.0,1
-578544,Noah Naujoks,Excelsior,798,Aanvallend middenveld,mid,1.5,24.0,2026-12-25,Transfermarkt live,85.7,0.5150525087514585,0.1050175029171528,0.1050175029171528,108.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,1
-605395,Casper Widell,Excelsior,798,Centrale verdediger,def,1.3,23.0,2026-12-25,Transfermarkt live,85.0,0.12413793103448276,0.041379310344827586,0.0,108.0,15.0,1275.0,2.0,0.0,0.0,0.0,0.0,1
-595238,Lennard Hartjes,Excelsior,798,Centraal middenveld,mid,1.2,23.0,2026-12-25,Transfermarkt live,88.6875,0.08130234841975052,0.0,0.0,108.0,16.0,1419.0,1.0,0.0,0.0,0.0,0.0,1
-596178,Rick Meissen,Excelsior,798,Centrale verdediger,def,1.0,24.0,2026-12-25,Transfermarkt live,86.1875,0.03949100482667837,0.048620936175117,0.0,108.0,16.0,1379.0,1.0,0.0,0.0,0.0,0.0,1
-301696,Stijn van Gassel,Excelsior,798,Keeper,gk,0.9,30.0,2026-12-25,Transfermarkt live,90.0,0.0,0.07692307692307693,0.0,108.0,16.0,1440.0,0.0,1.0,0.0,0.0,0.0,1
-897481,Eric da Silva Moreira,Excelsior,798,Rechtervleugelverdediger,def,0.7,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-908857,Ágúst Orri Þorsteinsson,Excelsior,798,Linksbuiten,att,0.6,21.0,2026-12-25,Transfermarkt live,,0.0,0.4,0.0,,0.0,0.0,0.0,4.0,0.0,0.0,0.0,1
-806281,David Garden,Excelsior,798,Centrumspits,att,0.5,22.0,2026-12-25,Transfermarkt live,,0.3,0.0,0.0,,0.0,0.0,3.0,0.0,0.0,0.0,0.0,1
-804034,Valentin Sulzbacher,Excelsior,798,Centraal middenveld,mid,0.75,21.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-942960,Daniel van Vianen,Excelsior,798,Centraal middenveld,mid,0.7,23.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-457092,Simon Janssen,Excelsior,798,Linkervleugelverdediger,def,0.6,26.0,2026-12-25,Transfermarkt live,40.1,0.0,0.5244389027431421,0.0,129.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,0
-1131926,Osman Turay,Excelsior,798,Linkervleugelverdediger,def,0.6,18.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1154876,Kasey Bos,Excelsior,798,Linkervleugelverdediger,def,0.5,22.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-203961,Glenn Bijl,Excelsior,798,Rechtervleugelverdediger,def,0.4,31.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-941867,Mario Domínguez,Excelsior,798,Centrumspits,att,0.4,22.0,2026-12-25,Transfermarkt live,,0.2,0.0,0.0,,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
-461963,Celton Biai,Excelsior,798,Keeper,gk,0.35,26.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1235199,Yacqub Finey,Excelsior,798,Aanvallend middenveld,mid,0.35,23.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1021770,Ilano Silva Timas,Excelsior,798,Linksbuiten,att,0.3,24.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-213268,Alireza Jahanbakhsh,Excelsior,798,Rechtsbuiten,att,0.3,33.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-775044,Nesto Groen,Excelsior,798,Centrumspits,att,0.25,22.0,2026-12-25,Transfermarkt live,18.0,0.1,0.0,0.0,382.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-1152022,Marlon van de Wetering,Excelsior,798,Rechtervleugelverdediger,def,0.15,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1088035,Tijmen Holla,Excelsior,798,Keeper,gk,0.075,20.0,2026-12-25,Transfermarkt live,60.0,0.0,0.0,0.0,389.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1175060,Guilliano Cairo,Excelsior,798,Centrale verdediger,def,0.075,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-671738,Thom van Bergen,FC Groningen,202,Aanvallend middenveld,mid,9.0,22.0,2026-12-25,Transfermarkt live,88.82352941176471,0.6724068697815461,0.2241079299729067,0.03738593827166191,108.0,17.0,1510.0,13.0,5.0,0.0,0.0,0.0,1
-671737,David van der Werff,FC Groningen,202,Rechtsbuiten,att,6.0,22.0,2026-12-25,Transfermarkt live,74.9,0.3201602136181575,0.540320427236315,0.0,108.0,0.0,0.0,2.0,3.0,0.0,0.0,0.0,1
-663237,Jacob Ondrejka,FC Groningen,202,Linksbuiten,att,5.0,24.0,2026-12-25,Transfermarkt live,,0.4,0.2,0.0,,0.0,0.0,4.0,2.0,0.0,0.0,0.0,1
-719209,Thijmen Blokzijl,FC Groningen,202,Centrale verdediger,def,4.0,21.0,2026-12-25,Transfermarkt live,90.0,0.0,0.037579857196542624,0.037579857196542624,108.0,17.0,1530.0,0.0,0.0,0.0,0.0,0.0,1
-653725,Tika de Jonge,FC Groningen,202,Defensief middenveld,mid,4.0,23.0,2026-12-25,Transfermarkt live,87.70588235294117,0.0900013380935851,0.1652836467510506,0.05236018376485235,108.0,17.0,1491.0,1.0,3.0,0.0,0.0,0.0,1
-671735,Jorg Schreuders,FC Groningen,202,Rechtervleugelverdediger,def,3.5,22.0,2026-12-25,Transfermarkt live,86.29411764705883,0.07842485892952535,0.19487253154726364,0.040402045241312426,108.0,17.0,1467.0,1.0,3.0,0.0,0.0,0.0,1
-464444,Brynjólfur Willumsson,FC Groningen,202,Centrumspits,att,3.0,26.0,2026-12-25,Transfermarkt live,80.82352941176471,0.47493403693931396,0.0395778364116095,0.1290581622117701,123.0,17.0,1374.0,12.0,1.0,0.0,0.0,0.0,1
-387197,Etienne Vaessen,FC Groningen,202,Keeper,gk,2.0,31.0,2026-12-25,Transfermarkt live,89.86666666666666,0.0,0.0800711743772242,0.08428544671286754,108.0,15.0,1348.0,0.0,2.0,0.0,0.0,0.0,1
-705121,Márk Csinger,FC Groningen,202,Centrale verdediger,def,1.5,23.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-1126894,Malcolm Jeng,FC Groningen,202,Centrale verdediger,def,1.5,21.0,2026-12-25,Transfermarkt live,42.8,0.0,0.0,0.0,339.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-297693,Pelle Clement,FC Groningen,202,Centraal middenveld,mid,0.7,30.0,2026-12-25,Transfermarkt live,85.41176470588235,0.0,0.2220768066745736,0.13803116436955543,108.0,17.0,1452.0,0.0,4.0,0.0,0.0,0.0,1
-816974,Tygo Land,FC Groningen,202,Defensief middenveld,mid,3.0,20.0,2026-12-25,Transfermarkt live,82.5,0.5272727272727272,0.209090909090909,0.0,108.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,0
-275303,Hans Hateboer,FC Groningen,202,Rechtervleugelverdediger,def,1.4,32.0,2026-12-25,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
-237244,Marco Rente,FC Groningen,202,Centrale verdediger,def,1.3,29.0,2026-12-25,Transfermarkt live,79.9,0.3126408010012515,0.42528160200250315,0.1126408010012515,108.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,0
-671734,Wouter Prins,FC Groningen,202,Linkervleugelverdediger,def,0.7,22.0,2026-12-25,Transfermarkt live,26.2,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-913289,Tyrique Mercera,FC Groningen,202,Rechtervleugelverdediger,def,0.6,23.0,2026-12-25,Transfermarkt live,40.6,0.0,0.4433497536945813,0.6650246305418719,123.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1331451,Alvin Nordin,FC Groningen,202,Centraal middenveld,mid,0.6,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1143430,Ryan Metu,FC Groningen,202,Linksbuiten,att,0.6,18.0,2026-12-25,Transfermarkt live,13.0,0.0,0.0,0.0,115.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-930390,Nikolas Brandis,FC Groningen,202,Linkervleugelverdediger,def,0.5,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1172424,Elvis van der Laan,FC Groningen,202,Centrale verdediger,def,0.4,18.0,2026-12-25,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-232015,Oskar Zawada,FC Groningen,202,Centrumspits,att,0.4,30.0,2026-12-25,Transfermarkt live,18.3,0.9836065573770492,0.0,0.0,179.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1053908,Travis Hernes,FC Groningen,202,Centraal middenveld,mid,0.35,21.0,2026-12-25,Transfermarkt live,26.7,0.0,0.0,0.3370786516853932,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-847498,Nils Eggens,FC Groningen,202,Centrumspits,att,0.35,21.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-406889,Pelle Boevink,FC Groningen,202,Keeper,gk,0.25,28.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-728516,Lovro Štubljar,FC Groningen,202,Keeper,gk,0.15,22.0,2026-12-25,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1024694,Jismerai Dillema,FC Groningen,202,Centraal middenveld,mid,0.075,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-593163,Rijk Janse,FC Groningen,202,Keeper,gk,0.05,24.0,2026-12-25,Transfermarkt live,84.0,0.0,0.0,0.0,164.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1052786,Jesper Mosselaar,FC Groningen,202,Centrale verdediger,def,0.05,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1174487,Jahelille Hall,FC Groningen,202,Centraal middenveld,mid,,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1189172,Ruud Nijstad,FC Twente,317,Centrale verdediger,def,20.0,18.0,2026-12-25,Transfermarkt live,82.9,0.20856453558504218,0.0,0.0,108.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
-1002305,Sondre Ørjasæter,FC Twente,317,Linksbuiten,att,18.0,23.0,2026-12-25,Transfermarkt live,76.4,0.6534031413612564,1.1356020942408378,0.0,108.0,0.0,0.0,3.0,9.0,0.0,0.0,0.0,1
-547499,Bart van Rooij,FC Twente,317,Rechtervleugelverdediger,def,10.0,25.0,2026-12-25,Transfermarkt live,80.93333333333334,0.043294902426118054,0.1291631255712522,0.0,108.0,15.0,1214.0,0.0,1.0,0.0,0.0,0.0,1
-808578,Daouda Weidmann,FC Twente,317,Centraal middenveld,mid,10.0,23.0,2026-12-25,Transfermarkt live,21.4,0.5,0.7205607476635515,0.0,108.0,0.0,0.0,5.0,3.0,0.0,0.0,0.0,1
-866328,Younes Taha,FC Twente,317,Aanvallend middenveld,mid,8.0,24.0,2026-12-25,Transfermarkt live,81.4,0.41056511056511047,1.0528255528255528,0.22113022113022107,108.0,0.0,0.0,3.0,5.0,0.0,0.0,0.0,1
-416660,Ramiz Zerrouki,FC Twente,317,Defensief middenveld,mid,7.0,28.0,2026-12-25,Transfermarkt live,89.1875,0.16417412764106007,0.07735281478298238,0.048144905466586514,71.0,16.0,1427.0,3.0,2.0,0.0,0.0,0.0,1
-761326,Stav Lemkin,FC Twente,317,Centrale verdediger,def,5.0,23.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.2,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-1045990,Filip Thorvaldsen,FC Twente,317,Rechtsbuiten,att,5.0,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-333640,Joël Drommel,FC Twente,317,Keeper,gk,2.5,30.0,2026-12-25,Transfermarkt live,90.0,0.0,0.2,0.0,108.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1
-228645,Wout Weghorst,FC Twente,317,Centrumspits,att,1.7,34.0,2026-12-25,Transfermarkt live,85.4,0.48891752128567206,0.30008879912245573,0.11752825030905578,108.0,15.0,1281.0,9.0,3.0,0.0,0.0,0.0,1
-202788,Robin Pröpper,FC Twente,317,Centrale verdediger,def,1.2,33.0,2026-12-25,Transfermarkt live,79.4375,0.08291110087517273,0.0,0.0,108.0,16.0,1271.0,2.0,0.0,0.0,0.0,0.0,1
-591363,Daan Rots,FC Twente,317,Rechtsbuiten,att,4.5,25.0,2026-12-25,Transfermarkt live,82.9,0.6256936067551266,0.3085645355850422,0.1085645355850422,108.0,0.0,0.0,3.0,2.0,0.0,0.0,0.0,0
-656132,Aske Adelgaard,FC Twente,317,Linkervleugelverdediger,def,4.0,23.0,2026-12-25,Transfermarkt live,88.2,0.1020408163265306,0.2020408163265306,0.0,115.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
-694186,Kristian Hlynsson,FC Twente,317,Aanvallend middenveld,mid,3.0,22.0,2026-12-25,Transfermarkt live,86.9,0.6178365937859609,0.30713463751438425,0.0,108.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
-618086,Max Bruns,FC Twente,317,Centrale verdediger,def,2.5,24.0,2026-12-25,Transfermarkt live,52.2,0.1724137931034483,0.1,0.1724137931034483,145.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
-412941,Thomas van den Belt,FC Twente,317,Centraal middenveld,mid,2.5,25.0,2026-12-25,Transfermarkt live,78.6,0.3290076335877862,0.1,0.2290076335877862,115.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
-1024739,Jordy Bawuah,FC Twente,317,Defensief middenveld,mid,2.0,20.0,2026-12-25,Transfermarkt live,,0.1,0.1,0.0,,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
-205940,Marko Pjaca,FC Twente,317,Linksbuiten,att,1.5,31.0,2026-12-25,Transfermarkt live,20.7,0.8347826086956521,0.0,0.0,108.0,0.0,0.0,4.0,0.0,0.0,0.0,0.0,0
-742943,Michal Rosiak,FC Twente,317,Rechtervleugelverdediger,def,1.0,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-508639,Naci Ünüvar,FC Twente,317,Linksbuiten,att,0.7,23.0,2026-12-25,Transfermarkt live,65.7,0.0,0.136986301369863,0.136986301369863,129.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-53696,Lars Unnerstall,FC Twente,317,Keeper,gk,0.5,36.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,122.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-997646,Lucas Vennegoor of Hesselink,FC Twente,317,Centrumspits,att,0.5,20.0,2026-12-25,Transfermarkt live,10.7,0.1,0.0,0.0,171.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-964757,Krzysztof Kurowski,FC Twente,317,Linkervleugelverdediger,def,0.45,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-704075,Gijs Besselink,FC Twente,317,Centraal middenveld,mid,0.3,22.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-895089,Juliën Mesbahi,FC Twente,317,Centrale verdediger,def,0.1,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-25520,Remko Pasveer,FC Twente,317,Keeper,gk,0.05,43.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,129.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1014172,Yannick Gerritsen,FC Twente,317,Keeper,gk,0.05,20.0,2026-12-25,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-987360,Benjamin Nagel,FC Twente,317,Centraal middenveld,mid,,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1045344,Artem Stepanov,FC Utrecht,200,Centrumspits,att,10.0,19.0,2026-12-25,Transfermarkt live,71.1,1.3063291139240507,0.0,0.0,123.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,1
-565436,Alonzo Engwanda,FC Utrecht,200,Defensief middenveld,mid,6.0,23.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-782476,Yoann Cathline,FC Utrecht,200,Linksbuiten,att,6.0,24.0,2026-12-25,Transfermarkt live,73.70588235294117,0.295335805000316,0.21445238101781744,0.044522985678439576,108.0,17.0,1253.0,6.0,3.0,0.0,0.0,0.0,1
-646739,Ángel Alarcón,FC Utrecht,200,Rechtsbuiten,att,5.0,22.0,2026-12-25,Transfermarkt live,77.2,0.633160621761658,0.333160621761658,0.0,123.0,0.0,0.0,4.0,1.0,0.0,0.0,0.0,1
-570597,Matisse Didden,FC Utrecht,200,Centrale verdediger,def,3.0,25.0,2026-12-25,Transfermarkt live,84.1,0.3070154577883472,0.0,0.1070154577883472,129.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,1
-340459,Dani de Wit,FC Utrecht,200,Aanvallend middenveld,mid,3.0,28.0,2026-12-25,Transfermarkt live,87.8125,0.23545651745217908,0.15697101163478602,0.15775981068822714,108.0,16.0,1405.0,3.0,2.0,0.0,0.0,0.0,1
-314915,Siebe Horemans,FC Utrecht,200,Rechtervleugelverdediger,def,2.0,28.0,2026-12-25,Transfermarkt live,73.9375,0.0,0.0,0.0,108.0,16.0,1183.0,0.0,0.0,0.0,0.0,0.0,1
-400548,Victor Jensen,FC Utrecht,200,Aanvallend middenveld,mid,2.0,26.0,2026-12-25,Transfermarkt live,61.9,0.8723747980613894,0.0,0.1453957996768982,227.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-248658,Vasilios Barkas,FC Utrecht,200,Keeper,gk,1.5,32.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.043478260869565216,108.0,13.0,1170.0,0.0,0.0,0.0,0.0,0.0,1
-536477,Arthur Zagré,FC Utrecht,200,Linkervleugelverdediger,def,1.5,25.0,2026-12-25,Transfermarkt live,87.5,0.2057142857142857,0.4057142857142857,0.10285714285714281,108.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1
-422932,Niklas Vesterlund,FC Utrecht,200,Rechtervleugelverdediger,def,1.3,27.0,2026-12-25,Transfermarkt live,82.1,0.1096224116930572,0.3096224116930572,0.1096224116930572,108.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1
-903359,Marius Broholm,FC Utrecht,200,Rechtsbuiten,att,4.0,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-875581,Adrian Blake,FC Utrecht,200,Linksbuiten,att,2.0,21.0,2026-12-25,Transfermarkt live,24.7,0.928744939271255,0.3,0.0,108.0,0.0,0.0,2.0,3.0,0.0,0.0,0.0,0
-711517,Kevin Paredes,FC Utrecht,200,Linker middenveld,mid,1.5,23.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-361066,Davy van den Berg,FC Utrecht,200,Centraal middenveld,mid,1.3,26.0,2026-12-25,Transfermarkt live,,0.0,0.2,0.0,,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
-562665,Nikolas Panagiotou,FC Utrecht,200,Centrale verdediger,def,1.0,26.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-488755,Jakov Medić,FC Utrecht,200,Centrale verdediger,def,1.0,28.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-182582,Joris van Overeem,FC Utrecht,200,Defensief middenveld,mid,0.85,32.0,2026-12-25,Transfermarkt live,86.5,0.1040462427745664,0.716184971098266,0.1040462427745664,108.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,0
-738475,Oualid Agougil,FC Utrecht,200,Defensief middenveld,mid,0.8,21.0,2026-12-25,Transfermarkt live,16.833333333333332,0.0,0.0,0.8910891089108911,192.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-926491,Sem van Duijn,FC Utrecht,200,Centrumspits,att,0.8,22.0,2026-12-25,Transfermarkt live,80.9,0.4449938195302843,0.2224969097651421,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-590777,Guus Offerhaus,FC Utrecht,200,Centrale verdediger,def,0.6,25.0,2026-12-25,Transfermarkt live,90.0,0.1,0.0,0.3,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-723008,Miliano Jonathans,FC Utrecht,200,Rechtsbuiten,att,0.6,22.0,2026-12-25,Transfermarkt live,25.3,0.7114624505928854,0.0,0.3557312252964427,179.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-951398,Neville Ogidi Nwankwo,FC Utrecht,200,Centrale verdediger,def,0.5,24.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.1,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1136980,Emmanuel Chigozie Owen,FC Utrecht,200,Rechtsbuiten,att,0.5,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-557410,Noah Ohio,FC Utrecht,200,Centrumspits,att,0.5,23.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-937571,Per Kloosterboer,FC Utrecht,200,Centrale verdediger,def,0.4,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-933914,Mees Eppink,FC Utrecht,200,Keeper,gk,0.25,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-607133,Kevin Gadellaa,FC Utrecht,200,Keeper,gk,0.25,23.0,2026-12-25,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-79573,Sergio Padt,FC Utrecht,200,Keeper,gk,0.175,36.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-55619,Nordin Amrabat,FC Utrecht,200,Rechtsbuiten,att,0.1,39.0,2026-12-25,Transfermarkt live,,0.1,0.2,0.0,,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0
-917911,Anis Hadj Moussa,Feyenoord,234,Rechtsbuiten,att,32.0,24.0,2026-12-25,Transfermarkt live,89.06666666666666,0.4581893015185549,0.17129137692173182,0.09079048246734901,71.0,15.0,1336.0,8.0,2.0,0.0,0.0,0.0,1
-997903,Givairo Read,Feyenoord,234,Rechtervleugelverdediger,def,30.0,20.0,2026-12-25,Transfermarkt live,85.58823529411765,0.14104138699265942,0.37034075004998424,0.05141241324155262,108.0,17.0,1455.0,1.0,7.0,0.0,0.0,0.0,1
-601495,Luciano Valente,Feyenoord,234,Aanvallend middenveld,mid,24.0,23.0,2026-12-25,Transfermarkt live,76.23529411764706,0.2890422778257118,0.1682484900776531,0.08628127696289901,108.0,17.0,1296.0,6.0,2.0,0.0,0.0,0.0,1
-571149,Gjivai Zechiël,Feyenoord,234,Centraal middenveld,mid,22.0,22.0,2026-12-25,Transfermarkt live,81.5625,0.4118059122962686,0.37220380142903847,0.08406108438798858,108.0,16.0,1305.0,7.0,5.0,0.0,0.0,0.0,1
-667965,Oussama Targhalline,Feyenoord,234,Defensief middenveld,mid,18.0,24.0,2026-12-25,Transfermarkt live,77.3,0.0,0.2328589909443725,0.1164294954721862,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-617060,Mika Mármol,Feyenoord,234,Centrale verdediger,def,15.0,25.0,2026-12-25,Transfermarkt live,87.82352941176471,0.03760969494358546,0.07521938988717092,0.0,,17.0,1493.0,1.0,2.0,0.0,0.0,0.0,1
-867357,Nacho Ferri,Feyenoord,234,Centrumspits,att,13.0,22.0,2026-12-25,Transfermarkt live,,0.7,0.3,0.0,,0.0,0.0,7.0,3.0,0.0,0.0,0.0,1
-855731,Jordan Bos,Feyenoord,234,Linkervleugelverdediger,def,10.0,24.0,2026-12-25,Transfermarkt live,86.7,0.1038062283737024,0.2076124567474048,0.1038062283737024,68.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-987370,Thijs Kraaijeveld,Feyenoord,234,Centrale verdediger,def,8.0,19.0,2026-12-25,Transfermarkt live,61.3,0.0,0.0,0.29363784665579123,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-340325,Reiss Nelson,Feyenoord,234,Linksbuiten,att,6.0,27.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-553282,Tjark Ernst,Feyenoord,234,Keeper,gk,5.0,23.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,,13.0,1170.0,0.0,0.0,0.0,0.0,0.0,1
-593519,Sem Steijn,Feyenoord,234,Aanvallend middenveld,mid,8.0,25.0,2026-12-25,Transfermarkt live,35.4,0.6542372881355931,0.3542372881355932,0.0,108.0,0.0,0.0,4.0,1.0,0.0,0.0,0.0,0
-569845,Charles Vanhoutte,Feyenoord,234,Defensief middenveld,mid,7.0,28.0,2026-12-25,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
-598791,Tsuyoshi Watanabe,Feyenoord,234,Centrale verdediger,def,6.0,29.0,2026-12-25,Transfermarkt live,86.9,0.1035673187571921,0.2,0.1035673187571921,80.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
-568158,Javi López,Feyenoord,234,Linkervleugelverdediger,def,6.0,24.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-1353447,Jerayno Schaken,Feyenoord,234,Rechtsbuiten,att,6.0,17.0,2026-12-25,Transfermarkt live,,0.1,0.1,0.0,,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
-384461,Jakub Moder,Feyenoord,234,Centraal middenveld,mid,5.0,27.0,2026-12-25,Transfermarkt live,80.3,0.212079701120797,0.112079701120797,0.336239103362391,143.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-517811,Shaqueel van Persie,Feyenoord,234,Centrumspits,att,5.0,20.0,2026-12-25,Transfermarkt live,12.142857142857142,2.0,2.0,1.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-288253,Jeremiah St. Juste,Feyenoord,234,Centrale verdediger,def,4.0,30.0,2026-12-25,Transfermarkt live,28.6,0.0,0.0,0.3146853146853147,122.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-374212,Gijs Smal,Feyenoord,234,Linkervleugelverdediger,def,4.0,29.0,2026-12-25,Transfermarkt live,50.2,0.0,0.35856573705179284,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-479649,Gonçalo Borges,Feyenoord,234,Rechtsbuiten,att,3.0,25.0,2026-12-25,Transfermarkt live,55.2,0.3260869565217391,0.0,0.1630434782608695,143.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-593862,Thomas Beelen,Feyenoord,234,Centrale verdediger,def,2.5,25.0,2026-12-25,Transfermarkt live,73.6,0.0,0.0,0.0,487.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1087982,Tobias van den Elshout,Feyenoord,234,Aanvallend middenveld,mid,2.5,19.0,2026-12-25,Transfermarkt live,35.8,0.0,0.2513966480446927,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1233996,Gaoussou Diarra,Feyenoord,234,Linksbuiten,att,2.3,24.0,2026-12-25,Transfermarkt live,38.11111111111112,0.2,0.1,0.0,108.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,0
-255294,Florian Kastenmeier,Feyenoord,234,Keeper,gk,1.5,29.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1242183,Jivayno Zinhagel,Feyenoord,234,Linksbuiten,att,1.5,17.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-257987,Bart Nieuwkoop,Feyenoord,234,Rechtervleugelverdediger,def,1.0,30.0,2026-12-25,Transfermarkt live,32.4,0.2777777777777778,0.0,0.2777777777777778,171.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-369554,Mats Deijl,Feyenoord,234,Rechtervleugelverdediger,def,1.0,29.0,2026-12-25,Transfermarkt live,78.6,0.0,0.1145038167938931,0.1145038167938931,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1016034,Tijme Wessels,Feyenoord,234,Centrale verdediger,def,0.6,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-264176,Liam Bossin,Feyenoord,234,Keeper,gk,0.3,30.0,2026-12-25,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-746973,Mannou Berger,Feyenoord,234,Keeper,gk,0.075,22.0,2026-12-25,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-503638,Mohamed Ihattaren,Fortuna Sittard,385,Aanvallend middenveld,mid,3.5,24.0,2026-12-25,Transfermarkt live,75.625,0.2940522088965422,0.4174883040490087,0.12343609515246641,108.0,16.0,1210.0,4.0,4.0,0.0,0.0,0.0,1
-678641,Justin Hubner,Fortuna Sittard,385,Centrale verdediger,def,2.0,23.0,2026-12-25,Transfermarkt live,90.0,0.08938271604938268,0.0,0.0,108.0,15.0,1350.0,1.0,0.0,0.0,0.0,0.0,1
-900072,Philip Brittijn,Fortuna Sittard,385,Defensief middenveld,mid,2.0,22.0,2026-12-25,Transfermarkt live,85.42857142857143,0.1380304107302902,0.0,0.2086101925394814,108.0,14.0,1196.0,2.0,0.0,0.0,0.0,0.0,1
-728864,Lequincio Zeefuik,Fortuna Sittard,385,Centrumspits,att,2.0,22.0,2026-12-25,Transfermarkt live,79.1,0.5275600505689001,0.1,0.34134007585335013,129.0,0.0,0.0,3.0,1.0,0.0,0.0,0.0,1
-492313,Rodrigo Guth,Fortuna Sittard,385,Centrale verdediger,def,1.5,26.0,2026-12-25,Transfermarkt live,,0.1,0.1,0.0,,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1
-595247,Shiloh 't Zand,Fortuna Sittard,385,Aanvallend middenveld,mid,1.5,23.0,2026-12-25,Transfermarkt live,80.73333333333333,0.17750428160186568,0.08526764566556135,0.0,550.0,15.0,1211.0,2.0,2.0,0.0,0.0,0.0,1
-565434,Anthony Descotte,Fortuna Sittard,385,Centrumspits,att,1.4,23.0,2026-12-25,Transfermarkt live,72.0625,0.32889691944765875,0.0,0.06586720683197436,122.0,16.0,1153.0,6.0,0.0,0.0,0.0,0.0,1
-485586,Syb van Ottele,Fortuna Sittard,385,Centrale verdediger,def,1.2,24.0,2026-12-25,Transfermarkt live,57.3,0.1,0.0,0.1570680628272251,108.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
-205128,Mattijs Branderhorst,Fortuna Sittard,385,Keeper,gk,0.8,32.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,108.0,13.0,1170.0,0.0,0.0,0.0,0.0,0.0,1
-361070,Ole Romeny,Fortuna Sittard,385,Centrumspits,att,0.8,26.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
-296227,Iván Márquez,Fortuna Sittard,385,Centrale verdediger,def,0.375,32.0,2026-12-25,Transfermarkt live,68.9,0.1306240928882438,0.0,0.1306240928882438,122.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-659521,Edouard Michut,Fortuna Sittard,385,Centraal middenveld,mid,2.5,23.0,2026-12-25,Transfermarkt live,88.9,0.1,0.2,0.0,165.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0
-576682,Jasper Dahlhaus,Fortuna Sittard,385,Linker middenveld,mid,1.4,25.0,2026-12-25,Transfermarkt live,84.4,0.0,0.2,0.2132701421800948,108.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
-566911,Yassin Oukili,Fortuna Sittard,385,Centraal middenveld,mid,0.6,25.0,2026-12-25,Transfermarkt live,41.4,0.21739130434782597,0.0,0.4347826086956521,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-746987,Sven Simons,Fortuna Sittard,385,Centraal middenveld,mid,0.55,22.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-583920,Siebe Wylin,Fortuna Sittard,385,Rechter middenveld,mid,0.55,23.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-639974,Nick de Groot,Fortuna Sittard,385,Linker middenveld,mid,0.45,25.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-186704,Kristoffer Peterson,Fortuna Sittard,385,Linksbuiten,att,0.4,32.0,2026-12-25,Transfermarkt live,39.9,0.225563909774436,0.1,0.225563909774436,108.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
-215099,Daley Sinkgraven,Fortuna Sittard,385,Linkervleugelverdediger,def,0.25,31.0,2026-12-25,Transfermarkt live,35.2,0.0,0.1,0.7670454545454546,556.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
-1161423,Moussa Gbemou,Fortuna Sittard,385,Centraal middenveld,mid,0.2,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-82281,Ivo Pinto,Fortuna Sittard,385,Rechter middenveld,mid,0.2,36.0,2026-12-25,Transfermarkt live,82.17647058823529,0.0,0.09157884727220271,0.05239730613158451,108.0,17.0,1397.0,0.0,1.0,0.0,0.0,0.0,0
-235108,Luuk Koopmans,Fortuna Sittard,385,Keeper,gk,0.15,33.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,130.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1491843,Gani Büyükhan,Fortuna Sittard,385,Aanvallend middenveld,mid,0.15,17.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-810846,Kaylen,Fortuna Sittard,385,Keeper,gk,0.05,22.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1537558,Kevin van Burgsteden,Fortuna Sittard,385,Centrale verdediger,def,0.05,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-422760,Mathis Suray,Go Ahead Eagles,1435,Linksbuiten,att,4.0,25.0,2026-12-25,Transfermarkt live,84.11764705882354,0.2791084037103696,0.23466703585767684,0.0,108.0,17.0,1430.0,4.0,5.0,0.0,0.0,0.0,1
-541601,Søren Tengstedt,Go Ahead Eagles,1435,Rechtsbuiten,att,4.0,26.0,2026-12-25,Transfermarkt live,82.3529411764706,0.5385093167701863,0.11739130434782609,0.0,108.0,17.0,1400.0,9.0,3.0,0.0,0.0,0.0,1
-426280,Melle Meulensteen,Go Ahead Eagles,1435,Centraal middenveld,mid,2.5,27.0,2026-12-25,Transfermarkt live,90.0,0.1,0.2,0.1,108.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,1
-464454,Stefán Ingi Sigurðarson,Go Ahead Eagles,1435,Centrumspits,att,2.0,25.0,2026-12-25,Transfermarkt live,57.0,0.7157894736842105,0.1,0.0,108.0,0.0,0.0,4.0,1.0,0.0,0.0,0.0,1
-566930,Julius Dirksen,Go Ahead Eagles,1435,Centrale verdediger,def,1.5,23.0,2026-12-25,Transfermarkt live,84.14285714285714,0.08993741682055345,0.0,0.13987962293519257,108.0,14.0,1178.0,1.0,0.0,0.0,0.0,0.0,1
-529223,Dean James,Go Ahead Eagles,1435,Linkervleugelverdediger,def,1.5,26.0,2026-12-25,Transfermarkt live,43.3,0.0,0.2,0.207852193995381,115.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1
-332530,Alfons Sampsted,Go Ahead Eagles,1435,Rechtervleugelverdediger,def,1.3,28.0,2026-12-25,Transfermarkt live,77.23529411764706,0.0,0.13986091058380082,0.0,108.0,17.0,1313.0,0.0,1.0,0.0,0.0,0.0,1
-326329,Joris Kramer,Go Ahead Eagles,1435,Centrale verdediger,def,1.2,30.0,2026-12-25,Transfermarkt live,90.0,0.038986354775828444,0.0,0.038986354775828444,108.0,17.0,1530.0,0.0,0.0,0.0,0.0,0.0,1
-361112,Evert Linthorst,Go Ahead Eagles,1435,Defensief middenveld,mid,1.2,26.0,2026-12-25,Transfermarkt live,23.5,0.1,0.4829787234042553,0.0,108.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1
-265324,Victor Edvardsen,Go Ahead Eagles,1435,Aanvallend middenveld,mid,0.8,30.0,2026-12-25,Transfermarkt live,82.41176470588235,0.23582707778148512,0.23697358189934575,0.0396866810028677,122.0,17.0,1401.0,4.0,2.0,0.0,0.0,0.0,1
-328770,Kjetil Haug,Go Ahead Eagles,1435,Keeper,gk,0.4,28.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-893929,Erik Flataker,Go Ahead Eagles,1435,Centrumspits,att,0.8,21.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-741582,Tomas Galvez,Go Ahead Eagles,1435,Linkervleugelverdediger,def,0.75,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1088311,Yassir Salah Rahmouni,Go Ahead Eagles,1435,Centraal middenveld,mid,0.5,20.0,2026-12-25,Transfermarkt live,19.5,0.0,0.0,0.4615384615384615,115.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-486043,Thibo Baeten,Go Ahead Eagles,1435,Linksbuiten,att,0.5,24.0,2026-12-25,Transfermarkt live,35.4,0.0,0.3542372881355932,0.2542372881355932,108.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
-715510,Oskar Sivertsen,Go Ahead Eagles,1435,Rechtsbuiten,att,0.5,22.0,2026-12-25,Transfermarkt live,31.1,0.0,0.2893890675241157,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-465326,Richonell Margaret,Go Ahead Eagles,1435,Centrumspits,att,0.45,26.0,2026-12-25,Transfermarkt live,30.7,0.0,0.5863192182410424,0.8794788273615636,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-528211,Tino Jukić,Go Ahead Eagles,1435,Centrale verdediger,def,0.4,25.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-805149,Giovanni van Zwam,Go Ahead Eagles,1435,Centrale verdediger,def,0.4,22.0,2026-12-25,Transfermarkt live,57.6,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-921306,Eus Waayers,Go Ahead Eagles,1435,Rechtervleugelverdediger,def,0.3,20.0,2026-12-25,Transfermarkt live,14.666666666666666,0.0,1.0,0.0,164.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-146227,Jasper Cillessen,Go Ahead Eagles,1435,Keeper,gk,0.2,37.0,2026-12-25,Transfermarkt live,75.3,0.0,0.0,0.0,136.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-85904,Gerrit Nauber,Go Ahead Eagles,1435,Centrale verdediger,def,0.2,34.0,2026-12-25,Transfermarkt live,76.9,0.1170351105331599,0.0,0.2340702210663199,314.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-690665,Robbin Weijenberg,Go Ahead Eagles,1435,Centraal middenveld,mid,0.2,22.0,2026-12-25,Transfermarkt live,29.4,0.1,0.0,0.3061224489795918,305.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-158104,Nick Marsman,Go Ahead Eagles,1435,Keeper,gk,0.1,36.0,2026-12-25,Transfermarkt live,81.1,0.0,0.0,0.0,1935.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-624698,Pim Saathof,Go Ahead Eagles,1435,Centrale verdediger,def,0.075,22.0,2026-12-25,Transfermarkt live,18.75,0.0,0.0,0.0,571.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1184614,Ofosu Boakye,Go Ahead Eagles,1435,Centrumspits,att,0.075,19.0,2026-12-25,Transfermarkt live,4.0,0.0,0.0,0.0,150.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-783017,Nando Verdoni,Go Ahead Eagles,1435,Keeper,gk,0.025,23.0,2026-12-25,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1313181,Thomas Hulleman,Go Ahead Eagles,1435,Keeper,gk,,17.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1309041,Dani Tijman,Go Ahead Eagles,1435,Centrale verdediger,def,,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1106645,Terence Lantveld,Go Ahead Eagles,1435,Rechtervleugelverdediger,def,,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-542684,Jacob Trenskow,Heerenveen,306,Rechtsbuiten,att,10.0,26.0,2026-12-25,Transfermarkt live,88.05882352941177,0.4194553736782798,0.3052047968419389,0.0,108.0,17.0,1497.0,7.0,5.0,0.0,0.0,0.0,1
-899163,Marcus Linday,Heerenveen,306,Defensief middenveld,mid,8.0,23.0,2026-12-25,Transfermarkt live,83.0,0.04551825057066397,0.04551825057066397,0.091036501141328,108.0,14.0,1162.0,0.0,0.0,0.0,0.0,0.0,1
-725816,Bernt Klaverboer,Heerenveen,306,Keeper,gk,6.0,21.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.07407407407407407,108.0,17.0,1530.0,0.0,0.0,0.0,0.0,0.0,1
-805451,Maas Willemsen,Heerenveen,306,Centrale verdediger,def,6.0,23.0,2026-12-25,Transfermarkt live,89.6923076923077,0.04356243949661181,0.0,0.0,108.0,13.0,1166.0,1.0,0.0,0.0,0.0,0.0,1
-869067,Oliver Braude,Heerenveen,306,Rechtervleugelverdediger,def,6.0,22.0,2026-12-25,Transfermarkt live,87.375,0.0783289817232376,0.0783289817232376,0.1174934725848564,108.0,16.0,1398.0,2.0,2.0,0.0,0.0,0.0,1
-577455,Ringo Meerveld,Heerenveen,306,Aanvallend middenveld,mid,5.5,24.0,2026-12-25,Transfermarkt live,84.1,0.7140309155766944,0.2,0.0,108.0,0.0,0.0,5.0,2.0,0.0,0.0,0.0,1
-952414,Nolhan Courtens,Heerenveen,306,Centraal middenveld,mid,5.0,20.0,2026-12-25,Transfermarkt live,11.166666666666666,0.2,0.0,1.0,114.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,1
-613781,Vasilios Zagaritis,Heerenveen,306,Linkervleugelverdediger,def,4.0,25.0,2026-12-25,Transfermarkt live,89.47058823529412,0.0,0.08140449895530892,0.0,108.0,17.0,1521.0,0.0,0.0,0.0,0.0,0.0,1
-735700,Maxence Rivera,Heerenveen,306,Linksbuiten,att,2.5,24.0,2026-12-25,Transfermarkt live,71.6,0.7770949720670391,0.5513966480446927,0.3770949720670391,130.0,0.0,0.0,4.0,3.0,0.0,0.0,0.0,1
-430797,Sam Kersten,Heerenveen,306,Centrale verdediger,def,2.3,28.0,2026-12-25,Transfermarkt live,85.41176470588235,0.0,0.03826530612244898,0.0,108.0,17.0,1452.0,0.0,1.0,0.0,0.0,0.0,1
-369319,Dylan Vente,Heerenveen,306,Centrumspits,att,2.3,27.0,2026-12-25,Transfermarkt live,83.94117647058823,0.3023791850607493,0.07735281478298238,0.0,108.0,17.0,1427.0,6.0,2.0,0.0,0.0,0.0,1
-918365,Levi Smans,Heerenveen,306,Aanvallend middenveld,mid,4.0,23.0,2026-12-25,Transfermarkt live,83.1,0.1,1.0249097472924187,0.0,389.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0
-485587,Dirk Proper,Heerenveen,306,Defensief middenveld,mid,2.5,24.0,2026-12-25,Transfermarkt live,39.4,0.1,0.1,0.0,108.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
-562702,Mees Hilgers,Heerenveen,306,Centrale verdediger,def,1.5,25.0,2026-12-25,Transfermarkt live,82.2,0.0,0.0,0.218978102189781,472.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-663153,Marko Farji,Heerenveen,306,Linksbuiten,att,1.5,22.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-551085,Luca Oyen,Heerenveen,306,Linksbuiten,att,1.2,23.0,2026-12-25,Transfermarkt live,40.2,0.5238805970149253,0.3,0.0,108.0,0.0,0.0,3.0,3.0,0.0,0.0,0.0,0
-1096744,Lanroy Machine,Heerenveen,306,Centrumspits,att,1.0,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-628042,Hristiyan Petrov,Heerenveen,306,Centrale verdediger,def,0.45,24.0,2026-12-25,Transfermarkt live,27.2,0.0,0.0,0.3308823529411764,122.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-342152,Roberts Uldriķis,Heerenveen,306,Centrumspits,att,0.45,28.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1030525,Mats Egbring,Heerenveen,306,Rechtervleugelverdediger,def,0.4,20.0,2026-12-25,Transfermarkt live,18.8,0.0,0.4787234042553192,0.4787234042553192,143.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1052283,Darling Bladi,Heerenveen,306,Linkervleugelverdediger,def,0.3,22.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-276853,Andries Noppert,Heerenveen,306,Keeper,gk,0.25,32.0,2026-12-25,Transfermarkt live,82.6,0.0,0.0,0.0,368.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-740040,Sten Kremers,Heerenveen,306,Keeper,gk,0.05,22.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1196804,Anass Bouziane,Heerenveen,306,Defensief middenveld,mid,0.05,20.0,2026-12-25,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-946616,Timo Schreuder,Heerenveen,306,Keeper,gk,,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-662131,Ahmetcan Kaplan,NEC,467,Centrale verdediger,def,7.0,23.0,2026-12-25,Transfermarkt live,74.1,0.0,0.0,0.48582995951417,143.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-926389,Noé Lebreton,NEC,467,Centraal middenveld,mid,7.0,22.0,2026-12-25,Transfermarkt live,75.23529411764706,0.21319106265577425,0.1261348210994236,0.13058436233452597,108.0,17.0,1279.0,2.0,2.0,0.0,0.0,0.0,1
-708989,Deveron Fonville,NEC,467,Centrale verdediger,def,6.0,23.0,2026-12-25,Transfermarkt live,79.0,0.0,0.0,0.2278481012658227,69.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-631049,Gonzalo Crettaz,NEC,467,Keeper,gk,5.0,26.0,2026-12-25,Transfermarkt live,87.0,0.0,0.0,0.0,108.0,15.0,1305.0,0.0,0.0,0.0,0.0,0.0,1
-526566,Darko Nejašmić,NEC,467,Defensief middenveld,mid,5.0,27.0,2026-12-25,Transfermarkt live,82.64285714285714,0.08770140287519965,0.08770140287519965,0.08789672893950967,108.0,14.0,1157.0,1.0,1.0,0.0,0.0,0.0,1
-715836,Tobias Storm,NEC,467,Centrale verdediger,def,4.0,22.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-953893,Clement Bischoff,NEC,467,Linksbuiten,att,4.0,21.0,2026-12-25,Transfermarkt live,,0.3,0.1,0.0,,0.0,0.0,3.0,1.0,0.0,0.0,0.0,1
-670715,Gabriel Brás,NEC,467,Centrale verdediger,def,3.0,22.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-930985,Kevin Kers,NEC,467,Rechtsbuiten,att,1.5,20.0,2026-12-25,Transfermarkt live,,0.2,0.0,0.0,,0.0,0.0,2.0,0.0,0.0,0.0,0.0,1
-36139,Dušan Tadić,NEC,467,Aanvallend middenveld,mid,1.0,38.0,2026-12-25,Transfermarkt live,89.07692307692308,0.13119533527696792,0.08746355685131195,0.0,,13.0,1158.0,3.0,2.0,0.0,0.0,0.0,1
-82410,Bryan Linssen,NEC,467,Centrumspits,att,0.25,36.0,2026-12-25,Transfermarkt live,77.2,0.38596518653420764,0.0,0.052759518207895935,108.0,15.0,1158.0,4.0,0.0,0.0,0.0,0.0,1
-884820,Almugera Kabar,NEC,467,Centrale verdediger,def,2.0,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-361065,Mitchel Bakker,NEC,467,Centrale verdediger,def,1.5,26.0,2026-12-25,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
-455127,Willum Þór Willumsson,NEC,467,Aanvallend middenveld,mid,1.5,28.0,2026-12-25,Transfermarkt live,37.6,0.1,0.33936170212765965,0.2393617021276596,136.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
-315283,Kaj Sierhuis,NEC,467,Centrumspits,att,1.5,28.0,2026-12-25,Transfermarkt live,71.0,0.7070422535211267,0.1267605633802817,0.0,108.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
-340460,Philippe Sandler,NEC,467,Centrale verdediger,def,1.3,29.0,2026-12-25,Transfermarkt live,82.3,0.0,0.10935601458080188,0.4374240583232078,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-418543,Perr Schuurs,NEC,467,Centrale verdediger,def,1.3,27.0,2026-12-25,Transfermarkt live,,0.2,0.2,0.0,,0.0,0.0,2.0,2.0,0.0,0.0,0.0,0
-827260,Adam Tahaui,NEC,467,Rechtsbuiten,att,1.3,21.0,2026-12-25,Transfermarkt live,,0.2,0.0,0.0,,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
-488063,Nikolas Polster,NEC,467,Keeper,gk,1.0,24.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-251309,Dennis Geiger,NEC,467,Centraal middenveld,mid,1.0,28.0,2026-12-25,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
-763948,Dele Thomas,NEC,467,Linksbuiten,att,1.0,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-670116,Isak Hansen-Aarøen,NEC,467,Centraal middenveld,mid,0.6,22.0,2026-12-25,Transfermarkt live,42.9,0.0,0.0,0.0,178.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-272930,Jamiro Monteiro,NEC,467,Centraal middenveld,mid,0.6,33.0,2026-12-25,Transfermarkt live,53.2,0.2,0.3383458646616541,0.0,67.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
-76326,Tjaronn Chery,NEC,467,Aanvallend middenveld,mid,0.3,38.0,2026-12-25,Transfermarkt live,87.2,0.7096330275229358,0.4064220183486238,0.1032110091743119,108.0,0.0,0.0,4.0,2.0,0.0,0.0,0.0,0
-104597,Bram Nuytinck,NEC,467,Centrale verdediger,def,0.15,36.0,2026-12-25,Transfermarkt live,35.5,0.0,0.0,0.5070422535211268,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-775984,Merijn van de Wiel,NEC,467,Defensief middenveld,mid,0.1,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1052803,Sam de Laat,NEC,467,Centraal middenveld,mid,0.075,20.0,2026-12-25,Transfermarkt live,38.0,0.0,0.0,0.0,260.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-953858,Freek Entius,NEC,467,Keeper,gk,,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-986873,Joep Geneste,NEC,467,Keeper,gk,,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1235502,Yassin Moslih,NEC,467,Centrale verdediger,def,,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1009440,Jan Bürger,PEC Zwolle,1269,Rechtervleugelverdediger,def,2.5,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-502289,Dylan Mbayo,PEC Zwolle,1269,Rechtsbuiten,att,1.7,25.0,2026-12-25,Transfermarkt live,69.52941176470588,0.12968299711815562,0.21613832853025935,0.0,,17.0,1182.0,3.0,5.0,0.0,0.0,0.0,1
-361082,Jasper Schendelaar,PEC Zwolle,1269,Keeper,gk,1.5,26.0,2026-12-25,Transfermarkt live,90.0,0.0,0.037037037037037035,0.0,312.0,17.0,1530.0,0.0,0.0,0.0,0.0,0.0,1
-542858,Simon Graves,PEC Zwolle,1269,Centrale verdediger,def,1.5,27.0,2026-12-25,Transfermarkt live,89.2,0.0,0.040214477211796246,0.0463419071582799,108.0,15.0,1338.0,0.0,1.0,0.0,0.0,0.0,1
-1347762,Jadiel Pereira da Gama,PEC Zwolle,1269,Defensief middenveld,mid,1.5,17.0,2026-12-25,Transfermarkt live,19.3,0.0,0.0,1.3989637305699485,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-572051,Tobias Sommer,PEC Zwolle,1269,Centraal middenveld,mid,1.5,25.0,2026-12-25,Transfermarkt live,81.93333333333334,0.0,0.042273367778299674,0.0,,15.0,1229.0,0.0,1.0,0.0,0.0,0.0,1
-486814,Filip Krastev,PEC Zwolle,1269,Aanvallend middenveld,mid,1.5,25.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-439292,Sydney van Hooijdonk,PEC Zwolle,1269,Centrumspits,att,1.3,26.0,2026-12-25,Transfermarkt live,,0.3,0.1,0.0,,0.0,0.0,3.0,1.0,0.0,0.0,0.0,1
-453121,Koen Kostons,PEC Zwolle,1269,Centrumspits,att,1.0,27.0,2026-12-25,Transfermarkt live,83.9,0.5072705601907032,0.0,0.1072705601907032,108.0,0.0,0.0,4.0,0.0,0.0,0.0,0.0,1
-720791,Olivier Aertssen,PEC Zwolle,1269,Rechtervleugelverdediger,def,0.8,22.0,2026-12-25,Transfermarkt live,81.88235294117646,0.0,0.0,0.0,108.0,17.0,1392.0,0.0,0.0,0.0,0.0,0.0,1
-93081,Nick Viergever,PEC Zwolle,1269,Centrale verdediger,def,0.2,37.0,2026-12-25,Transfermarkt live,90.0,0.037037037037037035,0.0,0.06265664160401001,108.0,17.0,1530.0,1.0,0.0,0.0,0.0,0.0,1
-441216,Thijs Oosting,PEC Zwolle,1269,Aanvallend middenveld,mid,0.9,26.0,2026-12-25,Transfermarkt live,82.5,0.41818181818181804,0.41818181818181804,0.0,108.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,0
-575693,Ibrahim Cissoko,PEC Zwolle,1269,Linksbuiten,att,0.8,23.0,2026-12-25,Transfermarkt live,,0.2,0.1,0.0,,0.0,0.0,2.0,1.0,0.0,0.0,0.0,0
-227039,Younes Namli,PEC Zwolle,1269,Aanvallend middenveld,mid,0.75,32.0,2026-12-25,Transfermarkt live,87.7,0.1026225769669327,0.30524515393386537,0.1026225769669327,143.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
-422930,Elias Sørensen,PEC Zwolle,1269,Linksbuiten,att,0.75,27.0,2026-12-25,Transfermarkt live,,0.2,0.0,0.0,,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
-315211,Sherel Floranus,PEC Zwolle,1269,Linkervleugelverdediger,def,0.7,28.0,2026-12-25,Transfermarkt live,88.7,0.0,0.0,0.1014656144306651,69.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1146470,Gilles van der Wal,PEC Zwolle,1269,Aanvallend middenveld,mid,0.7,18.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-203357,Ryan Thomas,PEC Zwolle,1269,Defensief middenveld,mid,0.65,32.0,2026-12-25,Transfermarkt live,52.1,0.0,0.1727447216890595,0.345489443378119,67.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-729010,Tom de Graaff,PEC Zwolle,1269,Keeper,gk,0.6,22.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,115.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-640558,Damian van der Haar,PEC Zwolle,1269,Linkervleugelverdediger,def,0.6,22.0,2026-12-25,Transfermarkt live,19.1,0.4712041884816754,0.2,0.4712041884816754,165.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
-568377,Tijs Velthuis,PEC Zwolle,1269,Centrale verdediger,def,0.45,24.0,2026-12-25,Transfermarkt live,55.0,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-360520,Odysseus Velanas,PEC Zwolle,1269,Aanvallend middenveld,mid,0.4,28.0,2026-12-25,Transfermarkt live,58.4,0.3082191780821918,0.1541095890410959,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-806384,Nick Fichtinger,PEC Zwolle,1269,Defensief middenveld,mid,0.3,22.0,2026-12-25,Transfermarkt live,46.8,0.0,0.0,0.3846153846153846,115.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-827711,Gabriël Reiziger,PEC Zwolle,1269,Rechtsbuiten,att,0.25,21.0,2026-12-25,Transfermarkt live,18.0,0.5,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1146453,Givaro Rahajaän,PEC Zwolle,1269,Centraal middenveld,mid,0.1,18.0,2026-12-25,Transfermarkt live,11.0,0.0,0.0,1.0,309.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-933570,Duke Verduin,PEC Zwolle,1269,Keeper,gk,0.025,23.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-946855,Dylan Ruward,PEC Zwolle,1269,Centrale verdediger,def,,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-627207,Ricardo Pepi,PSV,383,Centrumspits,att,27.0,23.0,2026-12-25,Transfermarkt live,64.3,1.639813374805599,0.1,0.0,75.0,0.0,0.0,8.0,1.0,0.0,0.0,0.0,1
-735701,Ruben van Bommel,PSV,383,Linksbuiten,att,25.0,22.0,2026-12-25,Transfermarkt live,65.5,1.3870229007633588,0.8748091603053436,0.1374045801526717,346.0,0.0,0.0,7.0,6.0,0.0,0.0,0.0,1
-361104,Sergiño Dest,PSV,383,Rechtervleugelverdediger,def,22.0,26.0,2026-12-25,Transfermarkt live,85.0,0.07964601769911504,0.2780562299318663,0.05286240112773122,68.0,16.0,1360.0,2.0,3.0,0.0,0.0,0.0,1
-957544,Kodai Sano,PSV,383,Defensief middenveld,mid,22.0,23.0,2026-12-25,Transfermarkt live,84.25,0.0800711743772242,0.1215560135907634,0.04076021320107566,108.0,16.0,1348.0,2.0,1.0,0.0,0.0,0.0,1
-900909,Paul Wanner,PSV,383,Centraal middenveld,mid,22.0,21.0,2026-12-25,Transfermarkt live,76.8,0.1171875,0.3171875,0.3515625,77.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1
-420210,Lutsharel Geertruida,PSV,383,Centrale verdediger,def,20.0,26.0,2026-12-25,Transfermarkt live,,0.1,0.2,0.0,,0.0,0.0,1.0,2.0,0.0,0.0,0.0,1
-323910,Mauro Júnior,PSV,383,Linkervleugelverdediger,def,18.0,27.0,2026-12-25,Transfermarkt live,82.0,0.2,0.41951219512195115,0.1097560975609756,123.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,1
-372267,Guus Til,PSV,383,Aanvallend middenveld,mid,15.0,29.0,2026-12-25,Transfermarkt live,74.94117647058823,0.42923546216046093,0.22224374182927417,0.09804870963056211,74.0,17.0,1274.0,8.0,3.0,0.0,0.0,0.0,1
-925862,Esmir Bajraktarević,PSV,383,Rechtsbuiten,att,13.0,21.0,2026-12-25,Transfermarkt live,49.6,0.4629032258064516,1.1443548387096776,0.0,70.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,1
-550829,Matěj Kovář,PSV,383,Keeper,gk,10.0,26.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,76.0,17.0,1530.0,0.0,0.0,0.0,0.0,0.0,1
-339337,Armando Obispo,PSV,383,Centrale verdediger,def,7.5,27.0,2026-12-25,Transfermarkt live,87.46666666666667,0.0,0.081374321880651,0.0,69.0,15.0,1312.0,0.0,2.0,0.0,0.0,0.0,1
-578804,Sven Mijnans,PSV,383,Aanvallend middenveld,mid,18.0,26.0,2026-12-25,Transfermarkt live,90.0,1.6,0.5,0.0,108.0,0.0,0.0,10.0,4.0,0.0,0.0,0.0,0
-895334,Yarek Gasiorowski,PSV,383,Centrale verdediger,def,12.0,21.0,2026-12-25,Transfermarkt live,70.6,0.0,0.1274787535410765,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1095107,Noah Fernandez,PSV,383,Centraal middenveld,mid,12.0,18.0,2026-12-25,Transfermarkt live,47.4,0.289873417721519,0.0,0.379746835443038,108.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-586429,Ryan Flamingo,PSV,383,Centrale verdediger,def,10.0,23.0,2026-12-25,Transfermarkt live,67.4,0.2335311572700296,0.0,0.1335311572700296,108.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-347900,Jerdy Schouten,PSV,383,Defensief middenveld,mid,10.0,29.0,2026-12-25,Transfermarkt live,82.1,0.0,0.0,0.1096224116930572,151.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-397486,Dennis Man,PSV,383,Rechtsbuiten,att,9.0,28.0,2026-12-25,Transfermarkt live,64.1,0.5616224648985959,0.1404056162246489,0.2808112324492979,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-747016,Sami Ouaissa,PSV,383,Rechtsbuiten,att,7.0,22.0,2026-12-25,Transfermarkt live,87.3,0.1030927835051546,0.4123711340206185,0.1030927835051546,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-548348,Kiliann Sildillia,PSV,383,Rechtervleugelverdediger,def,5.0,24.0,2026-12-25,Transfermarkt live,78.9,0.3281368821292775,0.3281368821292775,0.11406844106463872,108.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
-1064184,Ayoni Santos,PSV,383,Linksbuiten,att,4.0,21.0,2026-12-25,Transfermarkt live,71.7,0.1255230125523012,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1146474,Amir Bouhamdi,PSV,383,Linksbuiten,att,4.0,18.0,2026-12-25,Transfermarkt live,,0.0,0.2,0.0,,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
-1189915,Mikkel Bro Hansen,PSV,383,Centrumspits,att,3.0,17.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-800976,Adamo Nagalo,PSV,383,Centrale verdediger,def,2.0,24.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1239626,Shuryjano Cornecion,PSV,383,Aanvallend middenveld,mid,2.0,18.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-386914,Sam Lammers,PSV,383,Centrumspits,att,2.0,29.0,2026-12-25,Transfermarkt live,85.2,0.3169014084507042,0.6338028169014086,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-215094,Nick Olij,PSV,383,Keeper,gk,1.5,31.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,132.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-161011,Filip Kostić,PSV,383,Linkervleugelverdediger,def,1.5,34.0,2026-12-25,Transfermarkt live,,0.2,0.1,0.0,,0.0,0.0,2.0,1.0,0.0,0.0,0.0,0
-167329,Alassane Pléa,PSV,383,Centrumspits,att,1.5,33.0,2026-12-25,Transfermarkt live,70.2,0.2564102564102564,0.22820512820512817,0.0,381.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
-1135623,Fabian Merién,PSV,383,Centrale verdediger,def,1.0,18.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-42460,Ivan Perišić,PSV,383,Rechtsbuiten,att,1.0,37.0,2026-12-25,Transfermarkt live,75.0,0.54,0.7,0.24,67.0,0.0,0.0,3.0,1.0,0.0,0.0,0.0,0
-720805,Tijn Smolenaars,PSV,383,Keeper,gk,0.25,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-961050,Ismaël Baouf,SC Cambuur,133,Centrale verdediger,def,5.0,20.0,2026-12-25,Transfermarkt live,86.625,0.07874015748031496,0.0,0.0,,16.0,1386.0,2.0,0.0,0.0,0.0,0.0,1
-1008564,Billy van Duijl,SC Cambuur,133,Centrale verdediger,def,3.0,21.0,2026-12-25,Transfermarkt live,62.5,0.144,0.0,0.0,132.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-738479,Rafik El Arguioui,SC Cambuur,133,Aanvallend middenveld,mid,3.0,21.0,2026-12-25,Transfermarkt live,86.70588235294117,0.3032855939342881,0.18955349620893008,0.0,108.0,17.0,1474.0,8.0,5.0,0.0,0.0,0.0,1
-911990,Ilyes Hamache,SC Cambuur,133,Linksbuiten,att,2.5,23.0,2026-12-25,Transfermarkt live,79.9375,0.289123451124369,0.16521340064249657,0.0,,16.0,1279.0,7.0,4.0,0.0,0.0,0.0,1
-1119911,Morgan Costarelli,SC Cambuur,133,Linkervleugelverdediger,def,1.3,21.0,2026-12-25,Transfermarkt live,75.88235294117646,0.0821917808219178,0.1232876712328767,0.0,,17.0,1290.0,2.0,3.0,0.0,0.0,0.0,1
-514287,Thijs Jansen,SC Cambuur,133,Keeper,gk,1.0,25.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,,17.0,1530.0,0.0,0.0,0.0,0.0,0.0,1
-390661,Jason Çeka,SC Cambuur,133,Rechtsbuiten,att,1.0,27.0,2026-12-25,Transfermarkt live,,0.2,0.2,0.0,,0.0,0.0,2.0,2.0,0.0,0.0,0.0,1
-500584,Nicolas Binder,SC Cambuur,133,Centrumspits,att,1.0,24.0,2026-12-25,Transfermarkt live,,0.6,0.2,0.0,,0.0,0.0,6.0,2.0,0.0,0.0,0.0,1
-457235,Devid Bouah,SC Cambuur,133,Rechtervleugelverdediger,def,0.8,25.0,2026-12-25,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1
-364246,Nicky Souren,SC Cambuur,133,Defensief middenveld,mid,0.6,27.0,2026-12-25,Transfermarkt live,87.875,0.03902862098872507,0.03902862098872507,0.0,,16.0,1406.0,1.0,1.0,0.0,0.0,0.0,1
-310131,Mathieu Maertens,SC Cambuur,133,Centraal middenveld,mid,0.6,31.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-289651,Jamal Amofa,SC Cambuur,133,Centrale verdediger,def,0.5,28.0,2026-12-25,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
-987355,Lucas Jetten,SC Cambuur,133,Linkervleugelverdediger,def,0.5,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-469084,Rik Mulders,SC Cambuur,133,Rechtervleugelverdediger,def,0.5,26.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-987359,Sami Bouhoudane,SC Cambuur,133,Centrumspits,att,0.5,18.0,2026-12-25,Transfermarkt live,,0.1,0.3,0.0,,0.0,0.0,1.0,3.0,0.0,0.0,0.0,0
-931525,Wout Asselman,SC Cambuur,133,Defensief middenveld,mid,0.4,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1242714,Fabian Kvam,SC Cambuur,133,Linksbuiten,att,0.4,21.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-1178714,Ethan Apkakou,SC Cambuur,133,Defensief middenveld,mid,0.35,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-891833,Skye Vink,SC Cambuur,133,Centrumspits,att,0.35,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-595937,Jorn Berkhout,SC Cambuur,133,Centrale verdediger,def,0.3,24.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1177948,Iwan Henstra,SC Cambuur,133,Rechtsbuiten,att,0.3,20.0,2026-12-25,Transfermarkt live,,0.2,0.0,0.0,,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
-1149884,Wiebe Kooistra,SC Cambuur,133,Rechtervleugelverdediger,def,0.25,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-335997,Luca Plogmann,SC Cambuur,133,Keeper,gk,0.2,26.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.0,472.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-963511,Daan Visser,SC Cambuur,133,Defensief middenveld,mid,0.2,22.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1177939,Danyello Look,SC Cambuur,133,Linksbuiten,att,0.05,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-704252,Jasper Meijster,SC Cambuur,133,Keeper,gk,0.025,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1197636,Matthijs Kalisvaart,SC Cambuur,133,Keeper,gk,0.025,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1259720,Damian Westerhof,SC Cambuur,133,Centraal middenveld,mid,,18.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1177941,Wiebe van der Heide,SC Cambuur,133,Aanvallend middenveld,mid,,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1255744,Lushendry Martes,Sparta Rotterdam,468,Rechtervleugelverdediger,def,6.0,18.0,2026-12-25,Transfermarkt live,79.26666666666667,0.0861656294877932,0.0,0.16223654087659806,122.0,15.0,1189.0,2.0,0.0,0.0,0.0,0.0,1
-928592,Marvin Young,Sparta Rotterdam,468,Centrale verdediger,def,5.0,21.0,2026-12-25,Transfermarkt live,88.9375,0.07748600947051226,0.03874300473525613,0.15497201894102453,108.0,16.0,1423.0,2.0,1.0,0.0,0.0,0.0,1
-987672,Andrej Kostić,Sparta Rotterdam,468,Centrumspits,att,4.0,19.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
-682568,Cedric Hatenboer,Sparta Rotterdam,468,Centraal middenveld,mid,3.0,21.0,2026-12-25,Transfermarkt live,81.5,0.1,0.3312883435582822,0.0,115.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
-813437,Isaac Babadi,Sparta Rotterdam,468,Aanvallend middenveld,mid,3.0,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-818445,Milan Zonneveld,Sparta Rotterdam,468,Centrumspits,att,3.0,23.0,2026-12-25,Transfermarkt live,21.4,2.5822429906542057,0.2,0.0,108.0,0.0,0.0,9.0,2.0,0.0,0.0,0.0,1
-566013,Shunsuke Mito,Sparta Rotterdam,468,Aanvallend middenveld,mid,2.0,24.0,2026-12-25,Transfermarkt live,71.3,0.35245441795231414,0.426227208976157,0.0,108.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,1
-393239,Mitchell van Bergen,Sparta Rotterdam,468,Rechtsbuiten,att,1.2,27.0,2026-12-25,Transfermarkt live,78.4,0.1147959183673469,0.42959183673469387,0.0,115.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1
-627069,Teo Quintero,Sparta Rotterdam,468,Centrale verdediger,def,1.0,27.0,2026-12-25,Transfermarkt live,90.0,0.0,0.1,0.6000000000000001,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-187188,Bas Kuipers,Sparta Rotterdam,468,Linkervleugelverdediger,def,0.7,32.0,2026-12-25,Transfermarkt live,88.5625,0.03884333189469141,0.11652999568407424,0.0,,16.0,1417.0,1.0,3.0,0.0,0.0,0.0,1
-231650,Michael Brouwer,Sparta Rotterdam,468,Keeper,gk,0.25,33.0,2026-12-25,Transfermarkt live,78.6,0.0,0.0,0.0,223.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-1175048,Robin van Cruijsen,Sparta Rotterdam,468,Aanvallend middenveld,mid,1.2,20.0,2026-12-25,Transfermarkt live,64.3,0.37993779160186625,0.0,0.0,115.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-891835,Nick Verschuren,Sparta Rotterdam,468,Centrale verdediger,def,1.0,21.0,2026-12-25,Transfermarkt live,89.1,0.1,0.0,0.404040404040404,108.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-616340,Julian Baas,Sparta Rotterdam,468,Defensief middenveld,mid,0.8,24.0,2026-12-25,Transfermarkt live,50.1,0.0,0.2,0.5389221556886228,108.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
-679597,Casper Terho,Sparta Rotterdam,468,Rechtsbuiten,att,0.8,23.0,2026-12-25,Transfermarkt live,24.0,0.475,0.375,0.375,115.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-670105,Alwande Roaldsøy,Sparta Rotterdam,468,Centraal middenveld,mid,0.6,22.0,2026-12-25,Transfermarkt live,12.25,0.0,0.0,0.0,115.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-393240,Boyd Reith,Sparta Rotterdam,468,Rechtervleugelverdediger,def,0.3,27.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-760508,Joel Ideho,Sparta Rotterdam,468,Linksbuiten,att,0.3,23.0,2026-12-25,Transfermarkt live,58.7,0.2533219761499148,0.2,0.4599659284497445,145.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0
-112052,Bruno Martins Indi,Sparta Rotterdam,468,Centrale verdediger,def,0.25,34.0,2026-12-25,Transfermarkt live,76.4,0.1178010471204188,0.0,0.2356020942408377,115.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1102425,Giannino Vianello,Sparta Rotterdam,468,Linkervleugelverdediger,def,0.2,19.0,2026-12-25,Transfermarkt live,62.6,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-134999,Jens Toornstra,Sparta Rotterdam,468,Centraal middenveld,mid,0.175,37.0,2026-12-25,Transfermarkt live,27.6,0.2,0.1,0.0,108.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,0
-155158,Filip Bednarek,Sparta Rotterdam,468,Keeper,gk,0.15,34.0,2026-12-25,Transfermarkt live,90.0,0.0,0.0,0.1,230.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-804775,Max de Ligt,Sparta Rotterdam,468,Centrale verdediger,def,0.075,22.0,2026-12-25,Transfermarkt live,16.0,0.0,0.0,0.0,623.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-796490,Pascal Kuiper,Sparta Rotterdam,468,Keeper,gk,0.05,22.0,2026-12-25,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1064187,Rik Suur,Sparta Rotterdam,468,Keeper,gk,,20.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-944694,Abdelnour Soualhia,Telstar,1434,Centrale verdediger,def,1.0,25.0,2026-12-25,Transfermarkt live,90.0,0.1111111111111111,0.07407407407407407,0.0,,17.0,1530.0,3.0,2.0,0.0,0.0,0.0,1
-461644,Tyrone Owusu,Telstar,1434,Centraal middenveld,mid,1.0,27.0,2026-12-25,Transfermarkt live,54.3,0.5,0.2657458563535911,0.0,123.0,0.0,0.0,5.0,1.0,0.0,0.0,0.0,1
-593824,Patrick Brouwer,Telstar,1434,Aanvallend middenveld,mid,0.9,25.0,2026-12-25,Transfermarkt live,87.375,0.25050495098280706,0.3679984235676635,0.08867431893196707,108.0,16.0,1398.0,3.0,6.0,0.0,0.0,0.0,1
-694039,Nils Rossen,Telstar,1434,Defensief middenveld,mid,0.8,22.0,2026-12-25,Transfermarkt live,86.41176470588235,0.047422527105487014,0.0,0.0,108.0,17.0,1469.0,0.0,0.0,0.0,0.0,0.0,1
-572519,Ar'jany Martha,Telstar,1434,Rechtsbuiten,att,0.8,23.0,2026-12-25,Transfermarkt live,,0.1,0.1,0.0,,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1
-271549,Ronald Koeman Jr.,Telstar,1434,Keeper,gk,0.7,31.0,2026-12-25,Transfermarkt live,90.0,0.1111111111111111,0.0,0.07407407407407407,108.0,17.0,1530.0,2.0,0.0,0.0,0.0,0.0,1
-612824,Sem Valk,Telstar,1434,Centrale verdediger,def,0.7,24.0,2026-12-25,Transfermarkt live,90.0,0.041666666666666664,0.041666666666666664,0.0,,14.0,1260.0,1.0,1.0,0.0,0.0,0.0,1
-891854,Gerald Alders,Telstar,1434,Rechtervleugelverdediger,def,0.7,21.0,2026-12-25,Transfermarkt live,48.7,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-918445,Emirhan Demircan,Telstar,1434,Rechtsbuiten,att,0.4,21.0,2026-12-25,Transfermarkt live,23.857142857142858,0.5389221556886228,0.0,0.0,259.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-381349,Nökkvi Þórisson,Telstar,1434,Centrumspits,att,0.4,27.0,2026-12-25,Transfermarkt live,59.4,0.303030303030303,0.303030303030303,0.0,151.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-125769,Marvin Peersman,Telstar,1434,Linkervleugelverdediger,def,0.2,35.0,2026-12-25,Transfermarkt live,85.58823529411765,0.07926059924296548,0.041044038733411344,0.0,108.0,17.0,1455.0,1.0,0.0,0.0,0.0,0.0,1
-936605,Harrie Kuster,Telstar,1434,Aanvallend middenveld,mid,0.5,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-263555,Jeff Hardeveld,Telstar,1434,Linkervleugelverdediger,def,0.35,31.0,2026-12-25,Transfermarkt live,90.0,0.2,0.2,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-886252,Isaiah Ahmed,Telstar,1434,Centraal middenveld,mid,0.35,20.0,2026-12-25,Transfermarkt live,3.333333333333333,0.0,0.0,0.0,172.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-648541,Gabi Caschili,Telstar,1434,Rechtervleugelverdediger,def,0.3,23.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1227404,Noach Shenkman,Telstar,1434,Defensief middenveld,mid,0.3,20.0,2026-12-25,Transfermarkt live,,0.1,0.2,0.0,,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0
-387996,Rui Mendes,Telstar,1434,Rechtsbuiten,att,0.3,27.0,2026-12-25,Transfermarkt live,14.4,0.4,0.0,1.25,108.0,0.0,0.0,4.0,0.0,0.0,0.0,0.0,0
-1104231,Rojendro Oudsten,Telstar,1434,Rechtervleugelverdediger,def,0.25,19.0,2026-12-25,Transfermarkt live,14.0,0.0,0.0,0.8035714285714286,115.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-943592,Jelani Seedorf,Telstar,1434,Centrumspits,att,0.25,22.0,2026-12-25,Transfermarkt live,11.6,0.7758620689655172,0.0,0.7758620689655172,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-646701,Prince Aning,Telstar,1434,Linkervleugelverdediger,def,0.15,22.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-738489,Fabiano Rust,Telstar,1434,Aanvallend middenveld,mid,0.125,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-671736,Fofin Turay,Telstar,1434,Linksbuiten,att,0.125,22.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-399350,Nigel Ogidi Nwankwo,Telstar,1434,Linkervleugelverdediger,def,0.1,28.0,2026-12-25,Transfermarkt live,16.833333333333332,0.0,0.0,0.0,209.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-412946,Daan Reiziger,Telstar,1434,Keeper,gk,0.075,25.0,2026-12-25,Transfermarkt live,76.2,0.0,0.0,0.1181102362204724,206.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1146456,Finn Mulder,Telstar,1434,Keeper,gk,,18.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1086915,Abdelraffie Benzzine,Telstar,1434,Centrale verdediger,def,,20.0,2026-12-25,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1086920,Yamano Olfers,Telstar,1434,Centrale verdediger,def,,20.0,2026-12-25,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1042886,Chido Obi,Willem II,403,Centrumspits,att,4.0,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-704771,Devin Haen,Willem II,403,Centrumspits,att,2.5,22.0,2026-12-25,Transfermarkt live,88.3529411764706,0.18734388009991673,0.03746877601998335,0.0,,17.0,1502.0,5.0,1.0,0.0,0.0,0.0,1
-988406,Kasper Boogaard,Willem II,403,Defensief middenveld,mid,1.5,20.0,2026-12-25,Transfermarkt live,58.9,0.0,0.1528013582342954,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-612758,Calvin Twigt,Willem II,403,Defensief middenveld,mid,1.2,23.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-409490,Maxime Delanghe,Willem II,403,Keeper,gk,1.0,25.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-1052795,Uriël van Aalst,Willem II,403,Aanvallend middenveld,mid,1.0,20.0,2026-12-25,Transfermarkt live,,0.2,0.2,0.0,,0.0,0.0,2.0,2.0,0.0,0.0,0.0,1
-312493,Vito van Crooij,Willem II,403,Linksbuiten,att,0.85,30.0,2026-12-25,Transfermarkt live,74.9,0.0,0.1201602136181575,0.3604806408544727,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-665541,Finn Stam,Willem II,403,Centrale verdediger,def,0.7,23.0,2026-12-25,Transfermarkt live,83.28571428571429,0.0,0.0,0.0,,14.0,1166.0,0.0,0.0,0.0,0.0,0.0,1
-258519,Hidde ter Avest,Willem II,403,Rechtervleugelverdediger,def,0.7,29.0,2026-12-25,Transfermarkt live,82.125,0.04065040650406504,0.08130081300813008,0.0,,16.0,1314.0,1.0,2.0,0.0,0.0,0.0,1
-646704,Maxim Dekker,Willem II,403,Centrale verdediger,def,0.65,22.0,2026-12-25,Transfermarkt live,46.2,0.0,0.0,0.0,214.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
-606023,Nathan Tjoe-A-On,Willem II,403,Linkervleugelverdediger,def,0.6,25.0,2026-12-25,Transfermarkt live,83.625,0.09209422262243412,0.08042895442359249,0.09209422262243412,258.0,16.0,1338.0,0.0,2.0,0.0,0.0,0.0,1
-727480,Jaden Slory,Willem II,403,Linksbuiten,att,0.7,21.0,2026-12-25,Transfermarkt live,47.3,0.1,0.19027484143763213,0.0,115.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-182891,Thomas Didillon-Hödl,Willem II,403,Keeper,gk,0.6,31.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1130803,Eser Gürbüz,Willem II,403,Rechtsbuiten,att,0.6,19.0,2026-12-25,Transfermarkt live,22.1,0.4072398190045249,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-411287,Justin Hoogma,Willem II,403,Centrale verdediger,def,0.45,28.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-805696,Mats Lemmens,Willem II,403,Centrale verdediger,def,0.45,24.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-182581,Tonny Vilhena,Willem II,403,Centraal middenveld,mid,0.45,31.0,2026-12-25,Transfermarkt live,,0.1,0.1,0.0,,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
-1054634,Anass Zarrouk,Willem II,403,Defensief middenveld,mid,0.35,20.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-1152029,Thijs Muller,Willem II,403,Aanvallend middenveld,mid,0.35,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1101894,Armin Ćulum,Willem II,403,Linksbuiten,att,0.35,23.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-565401,Amine Et-Taïbi,Willem II,403,Rechtervleugelverdediger,def,0.3,23.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1003716,Per van Loon,Willem II,403,Linkervleugelverdediger,def,0.25,21.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-338680,Alessandro Ciranni,Willem II,403,Rechtervleugelverdediger,def,0.25,30.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-928330,Amine Lachkar,Willem II,403,Defensief middenveld,mid,0.25,23.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-264857,Jari Schuurman,Willem II,403,Aanvallend middenveld,mid,0.25,29.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-1175838,Jens Mathijsen,Willem II,403,Centrale verdediger,def,0.2,19.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-297365,Thomas Verheydt,Willem II,403,Centrumspits,att,0.1,34.0,2026-12-25,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
-159896,Wouter van der Steen,Willem II,403,Keeper,gk,0.075,36.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
-928390,Karst de Leeuw,Willem II,403,Keeper,gk,0.05,22.0,2026-12-25,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+930998,Yannick Eduardo,ADO Den Haag,1268,Centrumspits,att,2.5,20.0,2027-01-01,Transfermarkt live,,0.5,0.2,0.0,,0.0,0.0,5.0,2.0,0.0,0.0,0.0,1
+559319,Kilian Nikièma,ADO Den Haag,1268,Keeper,gk,2.0,23.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.0,,16.0,1440.0,0.0,0.0,0.0,0.0,0.0,1
+724025,Matěj Šín,ADO Den Haag,1268,Aanvallend middenveld,mid,2.0,22.0,2027-01-01,Transfermarkt live,42.5,0.2117647058823529,0.0,0.0,132.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+538642,Juho Kilo,ADO Den Haag,1268,Centraal middenveld,mid,1.5,24.0,2027-01-01,Transfermarkt live,86.625,0.07874015748031496,0.11811023622047244,0.0,,16.0,1386.0,2.0,3.0,0.0,0.0,0.0,1
+595240,Milan Hokke,ADO Den Haag,1268,Centrale verdediger,def,1.4,23.0,2027-01-01,Transfermarkt live,78.86666666666666,0.0,0.04320691310609698,0.0,,15.0,1183.0,0.0,1.0,0.0,0.0,0.0,1
+548937,Evan Rottier,ADO Den Haag,1268,Aanvallend middenveld,mid,1.3,24.0,2027-01-01,Transfermarkt live,83.375,0.12085944494180842,0.20143240823634737,0.0,,16.0,1334.0,3.0,5.0,0.0,0.0,0.0,1
+341272,Álex Pozo,ADO Den Haag,1268,Rechtsbuiten,att,1.2,27.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+719382,Matteo Waem,ADO Den Haag,1268,Centrale verdediger,def,0.8,26.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+997478,Othniël Raterink,ADO Den Haag,1268,Rechtervleugelverdediger,def,0.8,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+633057,Donát Bárány,ADO Den Haag,1268,Centrumspits,att,0.75,26.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
+460619,Pascal Mulder,ADO Den Haag,1268,Centrale verdediger,def,0.6,27.0,2027-01-01,Transfermarkt live,81.625,0.0,0.0,0.0,,16.0,1306.0,0.0,0.0,0.0,0.0,0.0,1
+412952,Nigel Thomas,ADO Den Haag,1268,Linksbuiten,att,0.7,25.0,2027-01-01,Transfermarkt live,,0.4,0.1,0.0,,0.0,0.0,4.0,1.0,0.0,0.0,0.0,0
+658530,Jonas Jensen-Abbew,ADO Den Haag,1268,Rechtervleugelverdediger,def,0.65,24.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+629039,Luka Reischl,ADO Den Haag,1268,Centrumspits,att,0.6,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+617754,Mylian Jiménez,ADO Den Haag,1268,Centraal middenveld,mid,0.45,23.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+703626,Cameron Peupion,ADO Den Haag,1268,Linksbuiten,att,0.45,24.0,2027-01-01,Transfermarkt live,,0.0,0.2,0.0,,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
+692020,Lasse Wilhelm,ADO Den Haag,1268,Centrale verdediger,def,0.4,23.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+487924,Jan Žambůrek,ADO Den Haag,1268,Centraal middenveld,mid,0.4,25.0,2027-01-01,Transfermarkt live,63.4,0.0,0.0,0.1419558359621451,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+848089,Illaijh de Ruijter,ADO Den Haag,1268,Linksbuiten,att,0.4,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+433091,Jalen Hawkins,ADO Den Haag,1268,Rechtsbuiten,att,0.4,25.0,2027-01-01,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
+953857,Jesse Bal,ADO Den Haag,1268,Centrumspits,att,0.4,20.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+587333,Sekou Sylla,ADO Den Haag,1268,Linkervleugelverdediger,def,0.35,27.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+348778,Niclas Thiede,ADO Den Haag,1268,Keeper,gk,0.25,27.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+928630,Finn de Bruin,ADO Den Haag,1268,Centraal middenveld,mid,0.2,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+177821,Daryl van Mieghem,ADO Den Haag,1268,Rechtsbuiten,att,0.15,37.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+1104230,Sanyika Bergtop,ADO Den Haag,1268,Rechtervleugelverdediger,def,0.05,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+981969,Sem Eekhout,ADO Den Haag,1268,Keeper,gk,,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+989995,Caleb Kramer,ADO Den Haag,1268,Keeper,gk,,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1088642,Dani van Loenen,ADO Den Haag,1268,Linksbuiten,att,,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+859035,Kees Smit,AZ,1090,Aanvallend middenveld,mid,22.0,20.0,2027-01-01,Transfermarkt live,73.4,0.2452316076294278,0.5678474114441417,0.3678474114441417,122.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1
+678546,Mexx Meerdink,AZ,1090,Centrumspits,att,18.0,23.0,2027-01-01,Transfermarkt live,78.52941176470588,0.5738255033557047,0.12080536912751678,0.12583892617449666,108.0,17.0,1335.0,8.0,3.0,0.0,0.0,0.0,1
+646707,Wouter Goes,AZ,1090,Centrale verdediger,def,15.0,22.0,2027-01-01,Transfermarkt live,80.1875,0.0,0.04122766834631241,0.0,108.0,16.0,1283.0,0.0,1.0,0.0,0.0,0.0,1
+361074,Peer Koopmeiners,AZ,1090,Defensief middenveld,mid,15.0,26.0,2027-01-01,Transfermarkt live,89.29411764705883,0.11952737759189372,0.07444168734491315,0.0,108.0,17.0,1518.0,1.0,2.0,0.0,0.0,0.0,1
+800995,Ro-Zangelo Daal,AZ,1090,Linksbuiten,att,13.0,22.0,2027-01-01,Transfermarkt live,83.3529411764706,0.23305999136814848,0.11652999568407424,0.05233383039703933,108.0,17.0,1417.0,6.0,3.0,0.0,0.0,0.0,1
+957241,Elijah Dijkstra,AZ,1090,Rechtervleugelverdediger,def,10.0,20.0,2027-01-01,Transfermarkt live,81.05882352941177,0.0,0.0,0.0,108.0,17.0,1378.0,0.0,0.0,0.0,0.0,0.0,1
+801031,Lewis Schouten,AZ,1090,Centrale verdediger,def,8.0,22.0,2027-01-01,Transfermarkt live,82.0,0.1,0.0,0.0,108.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
+1066953,Mateo Chávez,AZ,1090,Linkervleugelverdediger,def,8.0,22.0,2027-01-01,Transfermarkt live,73.76470588235294,0.28849116913093126,0.2904851388830144,0.1631429797158895,69.0,17.0,1254.0,3.0,5.0,0.0,0.0,0.0,1
+747017,Dave Kwakman,AZ,1090,Centraal middenveld,mid,8.0,22.0,2027-01-01,Transfermarkt live,77.0625,0.08438818565400844,0.1955239052535337,0.051109937475509785,108.0,16.0,1233.0,2.0,1.0,0.0,0.0,0.0,1
+1078350,Ayoub Oufkir,AZ,1090,Rechtsbuiten,att,6.0,20.0,2027-01-01,Transfermarkt live,24.8,0.3,0.1,0.3629032258064516,108.0,0.0,0.0,3.0,1.0,0.0,0.0,0.0,1
+426849,Jari De Busser,AZ,1090,Keeper,gk,5.0,27.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.0,122.0,17.0,1530.0,0.0,0.0,0.0,0.0,0.0,1
+747487,Valdemar Byskov,AZ,1090,Aanvallend middenveld,mid,6.0,21.0,2027-01-01,Transfermarkt live,,0.0,0.2,0.0,,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
+793099,Stije Resink,AZ,1090,Defensief middenveld,mid,5.5,23.0,2027-01-01,Transfermarkt live,83.0,0.4337349397590361,0.0,0.108433734939759,185.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+577394,Denso Kasius,AZ,1090,Rechtervleugelverdediger,def,4.5,24.0,2027-01-01,Transfermarkt live,45.8,0.0,0.3930131004366812,0.1965065502183406,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+959106,Weslley Patati,AZ,1090,Rechtsbuiten,att,4.5,23.0,2027-01-01,Transfermarkt live,39.3,0.1,0.3290076335877862,0.0,108.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
+315254,Mees de Wit,AZ,1090,Linkervleugelverdediger,def,4.0,28.0,2027-01-01,Transfermarkt live,80.8,0.3227722772277227,0.3227722772277227,0.2227722772277227,115.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
+409344,Calvin Stengs,AZ,1090,Rechtsbuiten,att,4.0,28.0,2027-01-01,Transfermarkt live,,0.2,0.3,0.0,,0.0,0.0,2.0,3.0,0.0,0.0,0.0,0
+704772,Rome-Jayden Owusu-Oduro,AZ,1090,Keeper,gk,3.0,22.0,2027-01-01,Transfermarkt live,93.0,0.0,0.0967741935483871,0.0967741935483871,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1129402,Bendegúz Kovács,AZ,1090,Centrumspits,att,2.5,19.0,2027-01-01,Transfermarkt live,,0.1,0.1,0.0,,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
+1058353,Andrea Natali,AZ,1090,Centrale verdediger,def,2.0,18.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+185817,Jizz Hornkamp,AZ,1090,Centrumspits,att,2.0,28.0,2027-01-01,Transfermarkt live,36.4,0.6945054945054945,0.2472527472527472,0.0,179.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
+733438,Seiya Maikuma,AZ,1090,Rechtervleugelverdediger,def,1.5,29.0,2027-01-01,Transfermarkt live,30.2,0.1,0.0,0.0,115.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+253765,Wesley Hoedt,AZ,1090,Centrale verdediger,def,1.0,32.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+936294,Rion Ichihara,AZ,1090,Centrale verdediger,def,1.0,21.0,2027-01-01,Transfermarkt live,47.0,0.0,0.0,0.0,132.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+104223,Jordy Clasie,AZ,1090,Defensief middenveld,mid,0.65,35.0,2027-01-01,Transfermarkt live,63.3,0.3421800947867298,0.1421800947867298,0.4265402843601895,108.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
+1024701,Hessel de Wit,AZ,1090,Aanvallend middenveld,mid,0.6,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1142631,Jerolldino Bergraaf,AZ,1090,Rechtsbuiten,att,0.45,20.0,2027-01-01,Transfermarkt live,35.9,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+990008,Wassim Bouziane,AZ,1090,Linksbuiten,att,0.4,20.0,2027-01-01,Transfermarkt live,17.75,0.0,1.0,0.0,228.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+79045,Jeroen Zoet,AZ,1090,Keeper,gk,0.2,35.0,2027-01-01,Transfermarkt live,82.8,0.0,0.10869565217391298,0.0,151.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+116471,Hobie Verhulst,AZ,1090,Keeper,gk,0.15,33.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.0,171.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+683571,Tolu Arokodare,Ajax,610,Centrumspits,att,25.0,26.0,2027-01-01,Transfermarkt live,,0.9,0.1,0.0,,0.0,0.0,9.0,1.0,0.0,0.0,0.0,1
+1194905,Abdellah Ouazane,Ajax,610,Linksbuiten,att,20.0,17.0,2027-01-01,Transfermarkt live,,0.2,0.1,0.0,,0.0,0.0,2.0,1.0,0.0,0.0,0.0,1
+559327,Youri Baas,Ajax,610,Centrale verdediger,def,18.0,23.0,2027-01-01,Transfermarkt live,83.66666666666667,0.04176334106728538,0.04176334106728538,0.04176334106728538,108.0,15.0,1255.0,1.0,1.0,0.0,0.0,0.0,1
+658536,Simon Adingra,Ajax,610,Linksbuiten,att,17.0,25.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+987366,Aaron Bouwman,Ajax,610,Centrale verdediger,def,15.0,19.0,2027-01-01,Transfermarkt live,65.2,0.1,0.0,0.2760736196319018,144.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
+1105532,Jorthy Mokio,Ajax,610,Defensief middenveld,mid,15.0,18.0,2027-01-01,Transfermarkt live,80.2,0.4,0.212219451371571,0.112219451371571,108.0,0.0,0.0,4.0,1.0,0.0,0.0,0.0,1
+930571,Oscar Gloukh,Ajax,610,Aanvallend middenveld,mid,13.0,22.0,2027-01-01,Transfermarkt live,47.2,0.29067796610169494,1.090677966101695,0.1906779661016949,115.0,0.0,0.0,1.0,9.0,0.0,0.0,0.0,1
+420064,Caio Henrique,Ajax,610,Linkervleugelverdediger,def,10.0,29.0,2027-01-01,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1
+187492,Julian Brandt,Ajax,610,Aanvallend middenveld,mid,10.0,30.0,2027-01-01,Transfermarkt live,,0.9,0.3,0.0,,0.0,0.0,9.0,3.0,0.0,0.0,0.0,1
+765743,Dies Janse,Ajax,610,Centrale verdediger,def,8.0,20.0,2027-01-01,Transfermarkt live,90.0,0.1,0.2,0.1,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+74857,Marc Ter Stegen,Ajax,610,Keeper,gk,4.0,34.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+668267,Marcos Leonardo,Ajax,610,Centrumspits,att,15.0,23.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+264372,Viktor Tsygankov,Ajax,610,Rechtsbuiten,att,10.0,29.0,2027-01-01,Transfermarkt live,,0.1,0.1,0.0,,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
+598491,Rayane Bounida,Ajax,610,Aanvallend middenveld,mid,8.0,20.0,2027-01-01,Transfermarkt live,36.4,0.44725274725274716,0.2472527472527472,0.4945054945054945,108.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
+228948,Thilo Kehrer,Ajax,610,Centrale verdediger,def,7.0,30.0,2027-01-01,Transfermarkt live,,0.1,0.1,0.0,,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
+287579,Sofyan Amrabat,Ajax,610,Defensief middenveld,mid,7.0,30.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+748601,Gastón Ávila,Ajax,610,Centrale verdediger,def,6.0,25.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+468309,Lucas Rosa,Ajax,610,Rechtervleugelverdediger,def,6.0,26.0,2027-01-01,Transfermarkt live,90.0,0.0,0.2,0.2,108.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
+701055,Anton Gaaei,Ajax,610,Rechtervleugelverdediger,def,5.0,24.0,2027-01-01,Transfermarkt live,83.0,0.108433734939759,0.108433734939759,0.108433734939759,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+410425,Yves Bissouma,Ajax,610,Centraal middenveld,mid,5.0,30.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+283196,Kasper Dolberg,Ajax,610,Centrumspits,att,5.0,29.0,2027-01-01,Transfermarkt live,38.5,0.2,0.7675324675324676,0.0,108.0,0.0,0.0,2.0,3.0,0.0,0.0,0.0,0
+1242209,Mohamed Abdalla,Ajax,610,Centraal middenveld,mid,3.0,17.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+339328,Owen Wijndal,Ajax,610,Linkervleugelverdediger,def,2.5,27.0,2027-01-01,Transfermarkt live,69.0,0.1304347826086956,0.1,0.1304347826086956,164.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
+182932,Davy Klaassen,Ajax,610,Centraal middenveld,mid,2.0,33.0,2027-01-01,Transfermarkt live,70.0,0.7571428571428571,0.2,0.0,108.0,0.0,0.0,5.0,2.0,0.0,0.0,0.0,0
+374326,Oliver Edvardsen,Ajax,610,Linksbuiten,att,2.0,27.0,2027-01-01,Transfermarkt live,15.4,0.6844155844155844,0.5844155844155844,0.5844155844155844,115.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+396077,Maarten Paes,Ajax,610,Keeper,gk,1.5,28.0,2027-01-01,Transfermarkt live,84.4,0.0,0.0,0.0,123.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+129554,Steven Berghuis,Ajax,610,Rechtsbuiten,att,1.5,35.0,2027-01-01,Transfermarkt live,67.4,0.500593471810089,0.3,0.400593471810089,108.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,0
+1009765,Jofre Torrents,Ajax,610,Linkervleugelverdediger,def,1.0,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+12282,Daley Blind,Ajax,610,Centrale verdediger,def,0.8,36.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+923667,Joeri Heerkens,Ajax,610,Keeper,gk,0.7,20.0,2027-01-01,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+806245,Irakli Yegoian,Excelsior,798,Aanvallend middenveld,mid,3.5,22.0,2027-01-01,Transfermarkt live,87.375,0.23907158532092457,0.2741514360313316,0.04324913101283056,108.0,16.0,1398.0,5.0,7.0,0.0,0.0,0.0,1
+775257,Aymen Sliti,Excelsior,798,Rechtsbuiten,att,2.0,20.0,2027-01-01,Transfermarkt live,27.9,0.5,0.3,0.0,143.0,0.0,0.0,5.0,3.0,0.0,0.0,0.0,1
+745625,Jan Plug,Excelsior,798,Centrale verdediger,def,1.5,21.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.0,,16.0,1440.0,0.0,0.0,0.0,0.0,0.0,1
+578544,Noah Naujoks,Excelsior,798,Aanvallend middenveld,mid,1.5,24.0,2027-01-01,Transfermarkt live,85.7,0.5150525087514585,0.1050175029171528,0.1050175029171528,108.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,1
+605395,Casper Widell,Excelsior,798,Centrale verdediger,def,1.3,23.0,2027-01-01,Transfermarkt live,85.0,0.12413793103448276,0.041379310344827586,0.0,108.0,15.0,1275.0,2.0,0.0,0.0,0.0,0.0,1
+595238,Lennard Hartjes,Excelsior,798,Centraal middenveld,mid,1.2,23.0,2027-01-01,Transfermarkt live,88.6875,0.08130234841975052,0.0,0.0,108.0,16.0,1419.0,1.0,0.0,0.0,0.0,0.0,1
+596178,Rick Meissen,Excelsior,798,Centrale verdediger,def,1.0,24.0,2027-01-01,Transfermarkt live,86.1875,0.03949100482667837,0.048620936175117,0.0,108.0,16.0,1379.0,1.0,0.0,0.0,0.0,0.0,1
+301696,Stijn van Gassel,Excelsior,798,Keeper,gk,0.9,30.0,2027-01-01,Transfermarkt live,90.0,0.0,0.07692307692307693,0.0,108.0,16.0,1440.0,0.0,1.0,0.0,0.0,0.0,1
+897481,Eric da Silva Moreira,Excelsior,798,Rechtervleugelverdediger,def,0.7,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+908857,Ágúst Orri Þorsteinsson,Excelsior,798,Linksbuiten,att,0.6,21.0,2027-01-01,Transfermarkt live,,0.0,0.4,0.0,,0.0,0.0,0.0,4.0,0.0,0.0,0.0,1
+746838,Zach Booth,Excelsior,798,Linksbuiten,att,0.5,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+804034,Valentin Sulzbacher,Excelsior,798,Centraal middenveld,mid,0.75,21.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+942960,Daniel van Vianen,Excelsior,798,Centraal middenveld,mid,0.7,23.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+457092,Simon Janssen,Excelsior,798,Linkervleugelverdediger,def,0.6,26.0,2027-01-01,Transfermarkt live,40.1,0.0,0.5244389027431421,0.0,129.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,0
+1131926,Osman Turay,Excelsior,798,Linkervleugelverdediger,def,0.6,18.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1154876,Kasey Bos,Excelsior,798,Linkervleugelverdediger,def,0.5,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+806281,David Garden,Excelsior,798,Centrumspits,att,0.5,22.0,2027-01-01,Transfermarkt live,,0.3,0.0,0.0,,0.0,0.0,3.0,0.0,0.0,0.0,0.0,0
+203961,Glenn Bijl,Excelsior,798,Rechtervleugelverdediger,def,0.4,31.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+941867,Mario Domínguez,Excelsior,798,Centrumspits,att,0.4,22.0,2027-01-01,Transfermarkt live,,0.2,0.0,0.0,,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
+461963,Celton Biai,Excelsior,798,Keeper,gk,0.35,26.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1235199,Yacqub Finey,Excelsior,798,Aanvallend middenveld,mid,0.35,23.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1021770,Ilano Silva Timas,Excelsior,798,Linksbuiten,att,0.3,24.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+213268,Alireza Jahanbakhsh,Excelsior,798,Rechtsbuiten,att,0.3,33.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+775044,Nesto Groen,Excelsior,798,Centrumspits,att,0.25,22.0,2027-01-01,Transfermarkt live,18.0,0.1,0.0,0.0,382.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+1152022,Marlon van de Wetering,Excelsior,798,Rechtervleugelverdediger,def,0.15,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1088035,Tijmen Holla,Excelsior,798,Keeper,gk,0.075,20.0,2027-01-01,Transfermarkt live,60.0,0.0,0.0,0.0,389.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1175060,Guilliano Cairo,Excelsior,798,Centrale verdediger,def,0.075,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+671738,Thom van Bergen,FC Groningen,202,Aanvallend middenveld,mid,9.0,22.0,2027-01-01,Transfermarkt live,88.82352941176471,0.6724068697815461,0.2241079299729067,0.03738593827166191,108.0,17.0,1510.0,13.0,5.0,0.0,0.0,0.0,1
+671737,David van der Werff,FC Groningen,202,Rechtsbuiten,att,6.0,22.0,2027-01-01,Transfermarkt live,74.9,0.3201602136181575,0.540320427236315,0.0,108.0,0.0,0.0,2.0,3.0,0.0,0.0,0.0,1
+663237,Jacob Ondrejka,FC Groningen,202,Linksbuiten,att,5.0,24.0,2027-01-01,Transfermarkt live,,0.4,0.2,0.0,,0.0,0.0,4.0,2.0,0.0,0.0,0.0,1
+719209,Thijmen Blokzijl,FC Groningen,202,Centrale verdediger,def,4.0,21.0,2027-01-01,Transfermarkt live,90.0,0.0,0.037579857196542624,0.037579857196542624,108.0,17.0,1530.0,0.0,0.0,0.0,0.0,0.0,1
+653725,Tika de Jonge,FC Groningen,202,Defensief middenveld,mid,4.0,23.0,2027-01-01,Transfermarkt live,87.70588235294117,0.0900013380935851,0.1652836467510506,0.05236018376485235,108.0,17.0,1491.0,1.0,3.0,0.0,0.0,0.0,1
+671735,Jorg Schreuders,FC Groningen,202,Rechtervleugelverdediger,def,3.5,22.0,2027-01-01,Transfermarkt live,86.29411764705883,0.07842485892952535,0.19487253154726364,0.040402045241312426,108.0,17.0,1467.0,1.0,3.0,0.0,0.0,0.0,1
+464444,Brynjólfur Willumsson,FC Groningen,202,Centrumspits,att,3.0,26.0,2027-01-01,Transfermarkt live,80.82352941176471,0.47493403693931396,0.0395778364116095,0.1290581622117701,123.0,17.0,1374.0,12.0,1.0,0.0,0.0,0.0,1
+387197,Etienne Vaessen,FC Groningen,202,Keeper,gk,2.0,31.0,2027-01-01,Transfermarkt live,89.86666666666666,0.0,0.0800711743772242,0.08428544671286754,108.0,15.0,1348.0,0.0,2.0,0.0,0.0,0.0,1
+705121,Márk Csinger,FC Groningen,202,Centrale verdediger,def,1.5,23.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+1126894,Malcolm Jeng,FC Groningen,202,Centrale verdediger,def,1.5,21.0,2027-01-01,Transfermarkt live,42.8,0.0,0.0,0.0,339.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+297693,Pelle Clement,FC Groningen,202,Centraal middenveld,mid,0.7,30.0,2027-01-01,Transfermarkt live,85.41176470588235,0.0,0.2220768066745736,0.13803116436955543,108.0,17.0,1452.0,0.0,4.0,0.0,0.0,0.0,1
+816974,Tygo Land,FC Groningen,202,Defensief middenveld,mid,3.0,20.0,2027-01-01,Transfermarkt live,82.5,0.5272727272727272,0.209090909090909,0.0,108.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,0
+275303,Hans Hateboer,FC Groningen,202,Rechtervleugelverdediger,def,1.4,32.0,2027-01-01,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
+237244,Marco Rente,FC Groningen,202,Centrale verdediger,def,1.3,29.0,2027-01-01,Transfermarkt live,79.9,0.3126408010012515,0.42528160200250315,0.1126408010012515,108.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,0
+671734,Wouter Prins,FC Groningen,202,Linkervleugelverdediger,def,0.7,22.0,2027-01-01,Transfermarkt live,26.2,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+913289,Tyrique Mercera,FC Groningen,202,Rechtervleugelverdediger,def,0.6,23.0,2027-01-01,Transfermarkt live,40.6,0.0,0.4433497536945813,0.6650246305418719,123.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1331451,Alvin Nordin,FC Groningen,202,Centraal middenveld,mid,0.6,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1143430,Ryan Metu,FC Groningen,202,Linksbuiten,att,0.6,18.0,2027-01-01,Transfermarkt live,13.0,0.0,0.0,0.0,115.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+930390,Nikolas Brandis,FC Groningen,202,Linkervleugelverdediger,def,0.5,21.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1172424,Elvis van der Laan,FC Groningen,202,Centrale verdediger,def,0.4,18.0,2027-01-01,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+232015,Oskar Zawada,FC Groningen,202,Centrumspits,att,0.4,30.0,2027-01-01,Transfermarkt live,18.3,0.9836065573770492,0.0,0.0,179.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1053908,Travis Hernes,FC Groningen,202,Centraal middenveld,mid,0.35,21.0,2027-01-01,Transfermarkt live,26.7,0.0,0.0,0.3370786516853932,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+847498,Nils Eggens,FC Groningen,202,Centrumspits,att,0.35,21.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+406889,Pelle Boevink,FC Groningen,202,Keeper,gk,0.25,28.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+728516,Lovro Štubljar,FC Groningen,202,Keeper,gk,0.15,22.0,2027-01-01,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1024694,Jismerai Dillema,FC Groningen,202,Centraal middenveld,mid,0.075,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+593163,Rijk Janse,FC Groningen,202,Keeper,gk,0.05,24.0,2027-01-01,Transfermarkt live,84.0,0.0,0.0,0.0,164.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1052786,Jesper Mosselaar,FC Groningen,202,Centrale verdediger,def,0.05,21.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1174487,Jahelille Hall,FC Groningen,202,Centraal middenveld,mid,,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1189172,Ruud Nijstad,FC Twente,317,Centrale verdediger,def,20.0,18.0,2027-01-01,Transfermarkt live,82.9,0.20856453558504218,0.0,0.0,108.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
+1002305,Sondre Ørjasæter,FC Twente,317,Linksbuiten,att,18.0,23.0,2027-01-01,Transfermarkt live,76.4,0.6534031413612564,1.1356020942408378,0.0,108.0,0.0,0.0,3.0,9.0,0.0,0.0,0.0,1
+547499,Bart van Rooij,FC Twente,317,Rechtervleugelverdediger,def,10.0,25.0,2027-01-01,Transfermarkt live,80.93333333333334,0.043294902426118054,0.1291631255712522,0.0,108.0,15.0,1214.0,0.0,1.0,0.0,0.0,0.0,1
+808578,Daouda Weidmann,FC Twente,317,Centraal middenveld,mid,10.0,23.0,2027-01-01,Transfermarkt live,21.4,0.5,0.7205607476635515,0.0,108.0,0.0,0.0,5.0,3.0,0.0,0.0,0.0,1
+866328,Younes Taha,FC Twente,317,Aanvallend middenveld,mid,8.0,24.0,2027-01-01,Transfermarkt live,81.4,0.41056511056511047,1.0528255528255528,0.22113022113022107,108.0,0.0,0.0,3.0,5.0,0.0,0.0,0.0,1
+416660,Ramiz Zerrouki,FC Twente,317,Defensief middenveld,mid,7.0,28.0,2027-01-01,Transfermarkt live,89.1875,0.16417412764106007,0.07735281478298238,0.048144905466586514,71.0,16.0,1427.0,3.0,2.0,0.0,0.0,0.0,1
+761326,Stav Lemkin,FC Twente,317,Centrale verdediger,def,5.0,23.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.2,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+1045990,Filip Thorvaldsen,FC Twente,317,Rechtsbuiten,att,5.0,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+333640,Joël Drommel,FC Twente,317,Keeper,gk,2.5,30.0,2027-01-01,Transfermarkt live,90.0,0.0,0.2,0.0,108.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1
+228645,Wout Weghorst,FC Twente,317,Centrumspits,att,1.7,34.0,2027-01-01,Transfermarkt live,85.4,0.48891752128567206,0.30008879912245573,0.11752825030905578,108.0,15.0,1281.0,9.0,3.0,0.0,0.0,0.0,1
+202788,Robin Pröpper,FC Twente,317,Centrale verdediger,def,1.2,33.0,2027-01-01,Transfermarkt live,79.4375,0.08291110087517273,0.0,0.0,108.0,16.0,1271.0,2.0,0.0,0.0,0.0,0.0,1
+591363,Daan Rots,FC Twente,317,Rechtsbuiten,att,4.5,25.0,2027-01-01,Transfermarkt live,82.9,0.6256936067551266,0.3085645355850422,0.1085645355850422,108.0,0.0,0.0,3.0,2.0,0.0,0.0,0.0,0
+656132,Aske Adelgaard,FC Twente,317,Linkervleugelverdediger,def,4.0,23.0,2027-01-01,Transfermarkt live,88.2,0.1020408163265306,0.2020408163265306,0.0,115.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
+694186,Kristian Hlynsson,FC Twente,317,Aanvallend middenveld,mid,3.0,22.0,2027-01-01,Transfermarkt live,86.9,0.6178365937859609,0.30713463751438425,0.0,108.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
+618086,Max Bruns,FC Twente,317,Centrale verdediger,def,2.5,24.0,2027-01-01,Transfermarkt live,52.2,0.1724137931034483,0.1,0.1724137931034483,145.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
+412941,Thomas van den Belt,FC Twente,317,Centraal middenveld,mid,2.5,25.0,2027-01-01,Transfermarkt live,78.6,0.3290076335877862,0.1,0.2290076335877862,115.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
+1024739,Jordy Bawuah,FC Twente,317,Defensief middenveld,mid,2.0,20.0,2027-01-01,Transfermarkt live,,0.1,0.1,0.0,,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
+205940,Marko Pjaca,FC Twente,317,Linksbuiten,att,1.5,31.0,2027-01-01,Transfermarkt live,20.7,0.8347826086956521,0.0,0.0,108.0,0.0,0.0,4.0,0.0,0.0,0.0,0.0,0
+742943,Michal Rosiak,FC Twente,317,Rechtervleugelverdediger,def,1.0,21.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+508639,Naci Ünüvar,FC Twente,317,Linksbuiten,att,0.7,23.0,2027-01-01,Transfermarkt live,65.7,0.0,0.136986301369863,0.136986301369863,129.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+53696,Lars Unnerstall,FC Twente,317,Keeper,gk,0.5,36.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.0,122.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+997646,Lucas Vennegoor of Hesselink,FC Twente,317,Centrumspits,att,0.5,20.0,2027-01-01,Transfermarkt live,10.7,0.1,0.0,0.0,171.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+964757,Krzysztof Kurowski,FC Twente,317,Linkervleugelverdediger,def,0.45,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+704075,Gijs Besselink,FC Twente,317,Centraal middenveld,mid,0.3,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+895089,Juliën Mesbahi,FC Twente,317,Centrale verdediger,def,0.1,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+25520,Remko Pasveer,FC Twente,317,Keeper,gk,0.05,43.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.0,129.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1014172,Yannick Gerritsen,FC Twente,317,Keeper,gk,0.05,20.0,2027-01-01,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+987360,Benjamin Nagel,FC Twente,317,Centraal middenveld,mid,,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1045344,Artem Stepanov,FC Utrecht,200,Centrumspits,att,10.0,19.0,2027-01-01,Transfermarkt live,71.1,1.3063291139240507,0.0,0.0,123.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,1
+565436,Alonzo Engwanda,FC Utrecht,200,Defensief middenveld,mid,6.0,23.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+782476,Yoann Cathline,FC Utrecht,200,Linksbuiten,att,6.0,24.0,2027-01-01,Transfermarkt live,73.70588235294117,0.295335805000316,0.21445238101781744,0.044522985678439576,108.0,17.0,1253.0,6.0,3.0,0.0,0.0,0.0,1
+646739,Ángel Alarcón,FC Utrecht,200,Rechtsbuiten,att,5.0,22.0,2027-01-01,Transfermarkt live,77.2,0.633160621761658,0.333160621761658,0.0,123.0,0.0,0.0,4.0,1.0,0.0,0.0,0.0,1
+570597,Matisse Didden,FC Utrecht,200,Centrale verdediger,def,3.0,25.0,2027-01-01,Transfermarkt live,84.1,0.3070154577883472,0.0,0.1070154577883472,129.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,1
+340459,Dani de Wit,FC Utrecht,200,Aanvallend middenveld,mid,3.0,28.0,2027-01-01,Transfermarkt live,87.8125,0.23545651745217908,0.15697101163478602,0.15775981068822714,108.0,16.0,1405.0,3.0,2.0,0.0,0.0,0.0,1
+314915,Siebe Horemans,FC Utrecht,200,Rechtervleugelverdediger,def,2.0,28.0,2027-01-01,Transfermarkt live,73.9375,0.0,0.0,0.0,108.0,16.0,1183.0,0.0,0.0,0.0,0.0,0.0,1
+400548,Victor Jensen,FC Utrecht,200,Aanvallend middenveld,mid,2.0,26.0,2027-01-01,Transfermarkt live,61.9,0.8723747980613894,0.0,0.1453957996768982,227.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+248658,Vasilios Barkas,FC Utrecht,200,Keeper,gk,1.5,32.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.043478260869565216,108.0,13.0,1170.0,0.0,0.0,0.0,0.0,0.0,1
+536477,Arthur Zagré,FC Utrecht,200,Linkervleugelverdediger,def,1.5,25.0,2027-01-01,Transfermarkt live,87.5,0.2057142857142857,0.4057142857142857,0.10285714285714281,108.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1
+422932,Niklas Vesterlund,FC Utrecht,200,Rechtervleugelverdediger,def,1.3,27.0,2027-01-01,Transfermarkt live,82.1,0.1096224116930572,0.3096224116930572,0.1096224116930572,108.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1
+903359,Marius Broholm,FC Utrecht,200,Rechtsbuiten,att,4.0,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+875581,Adrian Blake,FC Utrecht,200,Linksbuiten,att,2.0,21.0,2027-01-01,Transfermarkt live,24.7,0.928744939271255,0.3,0.0,108.0,0.0,0.0,2.0,3.0,0.0,0.0,0.0,0
+711517,Kevin Paredes,FC Utrecht,200,Linker middenveld,mid,1.5,23.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+361066,Davy van den Berg,FC Utrecht,200,Centraal middenveld,mid,1.3,26.0,2027-01-01,Transfermarkt live,,0.0,0.2,0.0,,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
+562665,Nikolas Panagiotou,FC Utrecht,200,Centrale verdediger,def,1.0,26.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+488755,Jakov Medić,FC Utrecht,200,Centrale verdediger,def,1.0,28.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+182582,Joris van Overeem,FC Utrecht,200,Defensief middenveld,mid,0.85,32.0,2027-01-01,Transfermarkt live,86.5,0.1040462427745664,0.716184971098266,0.1040462427745664,108.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,0
+738475,Oualid Agougil,FC Utrecht,200,Defensief middenveld,mid,0.8,21.0,2027-01-01,Transfermarkt live,16.833333333333332,0.0,0.0,0.8910891089108911,192.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+926491,Sem van Duijn,FC Utrecht,200,Centrumspits,att,0.8,22.0,2027-01-01,Transfermarkt live,80.9,0.4449938195302843,0.2224969097651421,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+590777,Guus Offerhaus,FC Utrecht,200,Centrale verdediger,def,0.6,25.0,2027-01-01,Transfermarkt live,90.0,0.1,0.0,0.3,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+723008,Miliano Jonathans,FC Utrecht,200,Rechtsbuiten,att,0.6,22.0,2027-01-01,Transfermarkt live,25.3,0.7114624505928854,0.0,0.3557312252964427,179.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+951398,Neville Ogidi Nwankwo,FC Utrecht,200,Centrale verdediger,def,0.5,24.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.1,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1136980,Emmanuel Chigozie Owen,FC Utrecht,200,Rechtsbuiten,att,0.5,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+557410,Noah Ohio,FC Utrecht,200,Centrumspits,att,0.5,23.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+937571,Per Kloosterboer,FC Utrecht,200,Centrale verdediger,def,0.4,21.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+933914,Mees Eppink,FC Utrecht,200,Keeper,gk,0.25,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+607133,Kevin Gadellaa,FC Utrecht,200,Keeper,gk,0.25,23.0,2027-01-01,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+79573,Sergio Padt,FC Utrecht,200,Keeper,gk,0.175,36.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+55619,Nordin Amrabat,FC Utrecht,200,Rechtsbuiten,att,0.1,39.0,2027-01-01,Transfermarkt live,,0.1,0.2,0.0,,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0
+917911,Anis Hadj Moussa,Feyenoord,234,Rechtsbuiten,att,32.0,24.0,2027-01-01,Transfermarkt live,89.06666666666666,0.4581893015185549,0.17129137692173182,0.09079048246734901,71.0,15.0,1336.0,8.0,2.0,0.0,0.0,0.0,1
+997903,Givairo Read,Feyenoord,234,Rechtervleugelverdediger,def,30.0,20.0,2027-01-01,Transfermarkt live,85.58823529411765,0.14104138699265942,0.37034075004998424,0.05141241324155262,108.0,17.0,1455.0,1.0,7.0,0.0,0.0,0.0,1
+601495,Luciano Valente,Feyenoord,234,Aanvallend middenveld,mid,24.0,23.0,2027-01-01,Transfermarkt live,76.23529411764706,0.2890422778257118,0.1682484900776531,0.08628127696289901,108.0,17.0,1296.0,6.0,2.0,0.0,0.0,0.0,1
+571149,Gjivai Zechiël,Feyenoord,234,Centraal middenveld,mid,22.0,22.0,2027-01-01,Transfermarkt live,81.5625,0.4118059122962686,0.37220380142903847,0.08406108438798858,108.0,16.0,1305.0,7.0,5.0,0.0,0.0,0.0,1
+667965,Oussama Targhalline,Feyenoord,234,Defensief middenveld,mid,18.0,24.0,2027-01-01,Transfermarkt live,77.3,0.0,0.2328589909443725,0.1164294954721862,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+617060,Mika Mármol,Feyenoord,234,Centrale verdediger,def,15.0,25.0,2027-01-01,Transfermarkt live,87.82352941176471,0.03760969494358546,0.07521938988717092,0.0,,17.0,1493.0,1.0,2.0,0.0,0.0,0.0,1
+867357,Nacho Ferri,Feyenoord,234,Centrumspits,att,13.0,22.0,2027-01-01,Transfermarkt live,,0.7,0.3,0.0,,0.0,0.0,7.0,3.0,0.0,0.0,0.0,1
+855731,Jordan Bos,Feyenoord,234,Linkervleugelverdediger,def,10.0,24.0,2027-01-01,Transfermarkt live,86.7,0.1038062283737024,0.2076124567474048,0.1038062283737024,68.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+987370,Thijs Kraaijeveld,Feyenoord,234,Centrale verdediger,def,8.0,19.0,2027-01-01,Transfermarkt live,61.3,0.0,0.0,0.29363784665579123,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+340325,Reiss Nelson,Feyenoord,234,Linksbuiten,att,6.0,27.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+553282,Tjark Ernst,Feyenoord,234,Keeper,gk,5.0,23.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.0,,13.0,1170.0,0.0,0.0,0.0,0.0,0.0,1
+593519,Sem Steijn,Feyenoord,234,Aanvallend middenveld,mid,8.0,25.0,2027-01-01,Transfermarkt live,35.4,0.6542372881355931,0.3542372881355932,0.0,108.0,0.0,0.0,4.0,1.0,0.0,0.0,0.0,0
+569845,Charles Vanhoutte,Feyenoord,234,Defensief middenveld,mid,7.0,28.0,2027-01-01,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
+598791,Tsuyoshi Watanabe,Feyenoord,234,Centrale verdediger,def,6.0,29.0,2027-01-01,Transfermarkt live,86.9,0.1035673187571921,0.2,0.1035673187571921,80.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
+568158,Javi López,Feyenoord,234,Linkervleugelverdediger,def,6.0,24.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+1353447,Jerayno Schaken,Feyenoord,234,Rechtsbuiten,att,6.0,17.0,2027-01-01,Transfermarkt live,,0.1,0.1,0.0,,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
+384461,Jakub Moder,Feyenoord,234,Centraal middenveld,mid,5.0,27.0,2027-01-01,Transfermarkt live,80.3,0.212079701120797,0.112079701120797,0.336239103362391,143.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+517811,Shaqueel van Persie,Feyenoord,234,Centrumspits,att,5.0,20.0,2027-01-01,Transfermarkt live,12.142857142857142,2.0,2.0,1.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+288253,Jeremiah St. Juste,Feyenoord,234,Centrale verdediger,def,4.0,30.0,2027-01-01,Transfermarkt live,28.6,0.0,0.0,0.3146853146853147,122.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+374212,Gijs Smal,Feyenoord,234,Linkervleugelverdediger,def,4.0,29.0,2027-01-01,Transfermarkt live,50.2,0.0,0.35856573705179284,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+479649,Gonçalo Borges,Feyenoord,234,Rechtsbuiten,att,3.0,25.0,2027-01-01,Transfermarkt live,55.2,0.3260869565217391,0.0,0.1630434782608695,143.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+593862,Thomas Beelen,Feyenoord,234,Centrale verdediger,def,2.5,25.0,2027-01-01,Transfermarkt live,73.6,0.0,0.0,0.0,487.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1087982,Tobias van den Elshout,Feyenoord,234,Aanvallend middenveld,mid,2.5,19.0,2027-01-01,Transfermarkt live,35.8,0.0,0.2513966480446927,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1233996,Gaoussou Diarra,Feyenoord,234,Linksbuiten,att,2.3,24.0,2027-01-01,Transfermarkt live,38.11111111111112,0.2,0.1,0.0,108.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,0
+255294,Florian Kastenmeier,Feyenoord,234,Keeper,gk,1.5,29.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1242183,Jivayno Zinhagel,Feyenoord,234,Linksbuiten,att,1.5,17.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+257987,Bart Nieuwkoop,Feyenoord,234,Rechtervleugelverdediger,def,1.0,30.0,2027-01-01,Transfermarkt live,32.4,0.2777777777777778,0.0,0.2777777777777778,171.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+369554,Mats Deijl,Feyenoord,234,Rechtervleugelverdediger,def,1.0,29.0,2027-01-01,Transfermarkt live,78.6,0.0,0.1145038167938931,0.1145038167938931,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1016034,Tijme Wessels,Feyenoord,234,Centrale verdediger,def,0.6,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+264176,Liam Bossin,Feyenoord,234,Keeper,gk,0.3,30.0,2027-01-01,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+746973,Mannou Berger,Feyenoord,234,Keeper,gk,0.075,22.0,2027-01-01,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+503638,Mohamed Ihattaren,Fortuna Sittard,385,Aanvallend middenveld,mid,3.5,24.0,2027-01-01,Transfermarkt live,75.625,0.2940522088965422,0.4174883040490087,0.12343609515246641,108.0,16.0,1210.0,4.0,4.0,0.0,0.0,0.0,1
+678641,Justin Hubner,Fortuna Sittard,385,Centrale verdediger,def,2.0,23.0,2027-01-01,Transfermarkt live,90.0,0.08938271604938268,0.0,0.0,108.0,15.0,1350.0,1.0,0.0,0.0,0.0,0.0,1
+900072,Philip Brittijn,Fortuna Sittard,385,Defensief middenveld,mid,2.0,22.0,2027-01-01,Transfermarkt live,85.42857142857143,0.1380304107302902,0.0,0.2086101925394814,108.0,14.0,1196.0,2.0,0.0,0.0,0.0,0.0,1
+728864,Lequincio Zeefuik,Fortuna Sittard,385,Centrumspits,att,2.0,22.0,2027-01-01,Transfermarkt live,79.1,0.5275600505689001,0.1,0.34134007585335013,129.0,0.0,0.0,3.0,1.0,0.0,0.0,0.0,1
+492313,Rodrigo Guth,Fortuna Sittard,385,Centrale verdediger,def,1.5,26.0,2027-01-01,Transfermarkt live,,0.1,0.1,0.0,,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1
+595247,Shiloh 't Zand,Fortuna Sittard,385,Aanvallend middenveld,mid,1.5,23.0,2027-01-01,Transfermarkt live,80.73333333333333,0.17750428160186568,0.08526764566556135,0.0,550.0,15.0,1211.0,2.0,2.0,0.0,0.0,0.0,1
+565434,Anthony Descotte,Fortuna Sittard,385,Centrumspits,att,1.4,23.0,2027-01-01,Transfermarkt live,72.0625,0.32889691944765875,0.0,0.06586720683197436,122.0,16.0,1153.0,6.0,0.0,0.0,0.0,0.0,1
+485586,Syb van Ottele,Fortuna Sittard,385,Centrale verdediger,def,1.2,24.0,2027-01-01,Transfermarkt live,57.3,0.1,0.0,0.1570680628272251,108.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
+205128,Mattijs Branderhorst,Fortuna Sittard,385,Keeper,gk,0.8,33.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.0,108.0,13.0,1170.0,0.0,0.0,0.0,0.0,0.0,1
+361070,Ole Romeny,Fortuna Sittard,385,Centrumspits,att,0.8,26.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
+296227,Iván Márquez,Fortuna Sittard,385,Centrale verdediger,def,0.375,32.0,2027-01-01,Transfermarkt live,68.9,0.1306240928882438,0.0,0.1306240928882438,122.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+659521,Edouard Michut,Fortuna Sittard,385,Centraal middenveld,mid,2.5,23.0,2027-01-01,Transfermarkt live,88.9,0.1,0.2,0.0,165.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0
+576682,Jasper Dahlhaus,Fortuna Sittard,385,Linker middenveld,mid,1.4,25.0,2027-01-01,Transfermarkt live,84.4,0.0,0.2,0.2132701421800948,108.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
+566911,Yassin Oukili,Fortuna Sittard,385,Centraal middenveld,mid,0.6,25.0,2027-01-01,Transfermarkt live,41.4,0.21739130434782597,0.0,0.4347826086956521,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+746987,Sven Simons,Fortuna Sittard,385,Centraal middenveld,mid,0.55,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+583920,Siebe Wylin,Fortuna Sittard,385,Rechter middenveld,mid,0.55,23.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+639974,Nick de Groot,Fortuna Sittard,385,Linker middenveld,mid,0.45,25.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+186704,Kristoffer Peterson,Fortuna Sittard,385,Linksbuiten,att,0.4,32.0,2027-01-01,Transfermarkt live,39.9,0.225563909774436,0.1,0.225563909774436,108.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
+215099,Daley Sinkgraven,Fortuna Sittard,385,Linkervleugelverdediger,def,0.25,31.0,2027-01-01,Transfermarkt live,35.2,0.0,0.1,0.7670454545454546,556.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
+1161423,Moussa Gbemou,Fortuna Sittard,385,Centraal middenveld,mid,0.2,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+82281,Ivo Pinto,Fortuna Sittard,385,Rechter middenveld,mid,0.2,36.0,2027-01-01,Transfermarkt live,82.17647058823529,0.0,0.09157884727220271,0.05239730613158451,108.0,17.0,1397.0,0.0,1.0,0.0,0.0,0.0,0
+235108,Luuk Koopmans,Fortuna Sittard,385,Keeper,gk,0.15,33.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.0,130.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1491843,Gani Büyükhan,Fortuna Sittard,385,Aanvallend middenveld,mid,0.15,17.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+810846,Kaylen,Fortuna Sittard,385,Keeper,gk,0.05,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1537558,Kevin van Burgsteden,Fortuna Sittard,385,Centrale verdediger,def,0.05,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+422760,Mathis Suray,Go Ahead Eagles,1435,Linksbuiten,att,4.0,25.0,2027-01-01,Transfermarkt live,84.11764705882354,0.2791084037103696,0.23466703585767684,0.0,108.0,17.0,1430.0,4.0,5.0,0.0,0.0,0.0,1
+541601,Søren Tengstedt,Go Ahead Eagles,1435,Rechtsbuiten,att,4.0,26.0,2027-01-01,Transfermarkt live,82.3529411764706,0.5385093167701863,0.11739130434782609,0.0,108.0,17.0,1400.0,9.0,3.0,0.0,0.0,0.0,1
+426280,Melle Meulensteen,Go Ahead Eagles,1435,Centraal middenveld,mid,2.5,27.0,2027-01-01,Transfermarkt live,90.0,0.1,0.2,0.1,108.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,1
+464454,Stefán Ingi Sigurðarson,Go Ahead Eagles,1435,Centrumspits,att,2.0,25.0,2027-01-01,Transfermarkt live,57.0,0.7157894736842105,0.1,0.0,108.0,0.0,0.0,4.0,1.0,0.0,0.0,0.0,1
+566930,Julius Dirksen,Go Ahead Eagles,1435,Centrale verdediger,def,1.5,23.0,2027-01-01,Transfermarkt live,84.14285714285714,0.08993741682055345,0.0,0.13987962293519257,108.0,14.0,1178.0,1.0,0.0,0.0,0.0,0.0,1
+529223,Dean James,Go Ahead Eagles,1435,Linkervleugelverdediger,def,1.5,26.0,2027-01-01,Transfermarkt live,43.3,0.0,0.2,0.207852193995381,115.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1
+332530,Alfons Sampsted,Go Ahead Eagles,1435,Rechtervleugelverdediger,def,1.3,28.0,2027-01-01,Transfermarkt live,77.23529411764706,0.0,0.13986091058380082,0.0,108.0,17.0,1313.0,0.0,1.0,0.0,0.0,0.0,1
+326329,Joris Kramer,Go Ahead Eagles,1435,Centrale verdediger,def,1.2,30.0,2027-01-01,Transfermarkt live,90.0,0.038986354775828444,0.0,0.038986354775828444,108.0,17.0,1530.0,0.0,0.0,0.0,0.0,0.0,1
+361112,Evert Linthorst,Go Ahead Eagles,1435,Defensief middenveld,mid,1.2,26.0,2027-01-01,Transfermarkt live,23.5,0.1,0.4829787234042553,0.0,108.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1
+265324,Victor Edvardsen,Go Ahead Eagles,1435,Aanvallend middenveld,mid,0.8,30.0,2027-01-01,Transfermarkt live,82.41176470588235,0.23582707778148512,0.23697358189934575,0.0396866810028677,122.0,17.0,1401.0,4.0,2.0,0.0,0.0,0.0,1
+328770,Kjetil Haug,Go Ahead Eagles,1435,Keeper,gk,0.4,28.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+893929,Erik Flataker,Go Ahead Eagles,1435,Centrumspits,att,0.8,22.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+741582,Tomas Galvez,Go Ahead Eagles,1435,Linkervleugelverdediger,def,0.75,21.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1088311,Yassir Salah Rahmouni,Go Ahead Eagles,1435,Centraal middenveld,mid,0.5,20.0,2027-01-01,Transfermarkt live,19.5,0.0,0.0,0.4615384615384615,115.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+486043,Thibo Baeten,Go Ahead Eagles,1435,Linksbuiten,att,0.5,24.0,2027-01-01,Transfermarkt live,35.4,0.0,0.3542372881355932,0.2542372881355932,108.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
+715510,Oskar Sivertsen,Go Ahead Eagles,1435,Rechtsbuiten,att,0.5,22.0,2027-01-01,Transfermarkt live,31.1,0.0,0.2893890675241157,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+465326,Richonell Margaret,Go Ahead Eagles,1435,Centrumspits,att,0.45,26.0,2027-01-01,Transfermarkt live,30.7,0.0,0.5863192182410424,0.8794788273615636,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+528211,Tino Jukić,Go Ahead Eagles,1435,Centrale verdediger,def,0.4,25.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+805149,Giovanni van Zwam,Go Ahead Eagles,1435,Centrale verdediger,def,0.4,22.0,2027-01-01,Transfermarkt live,57.6,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+921306,Eus Waayers,Go Ahead Eagles,1435,Rechtervleugelverdediger,def,0.3,20.0,2027-01-01,Transfermarkt live,14.666666666666666,0.0,1.0,0.0,164.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+146227,Jasper Cillessen,Go Ahead Eagles,1435,Keeper,gk,0.2,37.0,2027-01-01,Transfermarkt live,75.3,0.0,0.0,0.0,136.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+85904,Gerrit Nauber,Go Ahead Eagles,1435,Centrale verdediger,def,0.2,34.0,2027-01-01,Transfermarkt live,76.9,0.1170351105331599,0.0,0.2340702210663199,314.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+690665,Robbin Weijenberg,Go Ahead Eagles,1435,Centraal middenveld,mid,0.2,22.0,2027-01-01,Transfermarkt live,29.4,0.1,0.0,0.3061224489795918,305.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+158104,Nick Marsman,Go Ahead Eagles,1435,Keeper,gk,0.1,36.0,2027-01-01,Transfermarkt live,81.1,0.0,0.0,0.0,1935.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+624698,Pim Saathof,Go Ahead Eagles,1435,Centrale verdediger,def,0.075,23.0,2027-01-01,Transfermarkt live,18.75,0.0,0.0,0.0,571.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1184614,Ofosu Boakye,Go Ahead Eagles,1435,Centrumspits,att,0.075,19.0,2027-01-01,Transfermarkt live,4.0,0.0,0.0,0.0,150.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+783017,Nando Verdoni,Go Ahead Eagles,1435,Keeper,gk,0.025,23.0,2027-01-01,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1313181,Thomas Hulleman,Go Ahead Eagles,1435,Keeper,gk,,17.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1309041,Dani Tijman,Go Ahead Eagles,1435,Centrale verdediger,def,,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1106645,Terence Lantveld,Go Ahead Eagles,1435,Rechtervleugelverdediger,def,,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+542684,Jacob Trenskow,Heerenveen,306,Rechtsbuiten,att,10.0,26.0,2027-01-01,Transfermarkt live,88.05882352941177,0.4194553736782798,0.3052047968419389,0.0,108.0,17.0,1497.0,7.0,5.0,0.0,0.0,0.0,1
+899163,Marcus Linday,Heerenveen,306,Defensief middenveld,mid,8.0,23.0,2027-01-01,Transfermarkt live,83.0,0.04551825057066397,0.04551825057066397,0.091036501141328,108.0,14.0,1162.0,0.0,0.0,0.0,0.0,0.0,1
+725816,Bernt Klaverboer,Heerenveen,306,Keeper,gk,6.0,21.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.07407407407407407,108.0,17.0,1530.0,0.0,0.0,0.0,0.0,0.0,1
+805451,Maas Willemsen,Heerenveen,306,Centrale verdediger,def,6.0,23.0,2027-01-01,Transfermarkt live,89.6923076923077,0.04356243949661181,0.0,0.0,108.0,13.0,1166.0,1.0,0.0,0.0,0.0,0.0,1
+869067,Oliver Braude,Heerenveen,306,Rechtervleugelverdediger,def,6.0,22.0,2027-01-01,Transfermarkt live,87.375,0.0783289817232376,0.0783289817232376,0.1174934725848564,108.0,16.0,1398.0,2.0,2.0,0.0,0.0,0.0,1
+577455,Ringo Meerveld,Heerenveen,306,Aanvallend middenveld,mid,5.5,24.0,2027-01-01,Transfermarkt live,84.1,0.7140309155766944,0.2,0.0,108.0,0.0,0.0,5.0,2.0,0.0,0.0,0.0,1
+952414,Nolhan Courtens,Heerenveen,306,Centraal middenveld,mid,5.0,20.0,2027-01-01,Transfermarkt live,11.166666666666666,0.2,0.0,1.0,114.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,1
+613781,Vasilios Zagaritis,Heerenveen,306,Linkervleugelverdediger,def,4.0,25.0,2027-01-01,Transfermarkt live,89.47058823529412,0.0,0.08140449895530892,0.0,108.0,17.0,1521.0,0.0,0.0,0.0,0.0,0.0,1
+735700,Maxence Rivera,Heerenveen,306,Linksbuiten,att,2.5,24.0,2027-01-01,Transfermarkt live,71.6,0.7770949720670391,0.5513966480446927,0.3770949720670391,130.0,0.0,0.0,4.0,3.0,0.0,0.0,0.0,1
+430797,Sam Kersten,Heerenveen,306,Centrale verdediger,def,2.3,28.0,2027-01-01,Transfermarkt live,85.41176470588235,0.0,0.03826530612244898,0.0,108.0,17.0,1452.0,0.0,1.0,0.0,0.0,0.0,1
+369319,Dylan Vente,Heerenveen,306,Centrumspits,att,2.3,27.0,2027-01-01,Transfermarkt live,83.94117647058823,0.3023791850607493,0.07735281478298238,0.0,108.0,17.0,1427.0,6.0,2.0,0.0,0.0,0.0,1
+918365,Levi Smans,Heerenveen,306,Aanvallend middenveld,mid,4.0,23.0,2027-01-01,Transfermarkt live,83.1,0.1,1.0249097472924187,0.0,389.0,0.0,0.0,1.0,7.0,0.0,0.0,0.0,0
+485587,Dirk Proper,Heerenveen,306,Defensief middenveld,mid,2.5,24.0,2027-01-01,Transfermarkt live,39.4,0.1,0.1,0.0,108.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
+562702,Mees Hilgers,Heerenveen,306,Centrale verdediger,def,1.5,25.0,2027-01-01,Transfermarkt live,82.2,0.0,0.0,0.218978102189781,472.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+663153,Marko Farji,Heerenveen,306,Linksbuiten,att,1.5,22.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+551085,Luca Oyen,Heerenveen,306,Linksbuiten,att,1.2,23.0,2027-01-01,Transfermarkt live,40.2,0.5238805970149253,0.3,0.0,108.0,0.0,0.0,3.0,3.0,0.0,0.0,0.0,0
+1096744,Lanroy Machine,Heerenveen,306,Centrumspits,att,1.0,21.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+628042,Hristiyan Petrov,Heerenveen,306,Centrale verdediger,def,0.45,24.0,2027-01-01,Transfermarkt live,27.2,0.0,0.0,0.3308823529411764,122.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+342152,Roberts Uldrikis,Heerenveen,306,Centrumspits,att,0.45,28.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1030525,Mats Egbring,Heerenveen,306,Rechtervleugelverdediger,def,0.4,20.0,2027-01-01,Transfermarkt live,18.8,0.0,0.4787234042553192,0.4787234042553192,143.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1052283,Darling Bladi,Heerenveen,306,Linkervleugelverdediger,def,0.3,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+276853,Andries Noppert,Heerenveen,306,Keeper,gk,0.25,32.0,2027-01-01,Transfermarkt live,82.6,0.0,0.0,0.0,368.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+740040,Sten Kremers,Heerenveen,306,Keeper,gk,0.05,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1196804,Anass Bouziane,Heerenveen,306,Defensief middenveld,mid,0.05,20.0,2027-01-01,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+946616,Timo Schreuder,Heerenveen,306,Keeper,gk,,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+662131,Ahmetcan Kaplan,NEC,467,Centrale verdediger,def,7.0,23.0,2027-01-01,Transfermarkt live,74.1,0.0,0.0,0.48582995951417,143.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+926389,Noé Lebreton,NEC,467,Centraal middenveld,mid,7.0,22.0,2027-01-01,Transfermarkt live,75.23529411764706,0.21319106265577425,0.1261348210994236,0.13058436233452597,108.0,17.0,1279.0,2.0,2.0,0.0,0.0,0.0,1
+708989,Deveron Fonville,NEC,467,Centrale verdediger,def,6.0,23.0,2027-01-01,Transfermarkt live,79.0,0.0,0.0,0.2278481012658227,69.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+631049,Gonzalo Crettaz,NEC,467,Keeper,gk,5.0,26.0,2027-01-01,Transfermarkt live,87.0,0.0,0.0,0.0,108.0,15.0,1305.0,0.0,0.0,0.0,0.0,0.0,1
+526566,Darko Nejašmić,NEC,467,Defensief middenveld,mid,5.0,27.0,2027-01-01,Transfermarkt live,82.64285714285714,0.08770140287519965,0.08770140287519965,0.08789672893950967,108.0,14.0,1157.0,1.0,1.0,0.0,0.0,0.0,1
+715836,Tobias Storm,NEC,467,Centrale verdediger,def,4.0,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+953893,Clement Bischoff,NEC,467,Linksbuiten,att,4.0,21.0,2027-01-01,Transfermarkt live,,0.3,0.1,0.0,,0.0,0.0,3.0,1.0,0.0,0.0,0.0,1
+670715,Gabriel Brás,NEC,467,Centrale verdediger,def,3.0,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+930985,Kevin Kers,NEC,467,Rechtsbuiten,att,1.5,20.0,2027-01-01,Transfermarkt live,,0.2,0.0,0.0,,0.0,0.0,2.0,0.0,0.0,0.0,0.0,1
+36139,Dušan Tadić,NEC,467,Aanvallend middenveld,mid,1.0,38.0,2027-01-01,Transfermarkt live,89.07692307692308,0.13119533527696792,0.08746355685131195,0.0,,13.0,1158.0,3.0,2.0,0.0,0.0,0.0,1
+82410,Bryan Linssen,NEC,467,Centrumspits,att,0.25,36.0,2027-01-01,Transfermarkt live,77.2,0.38596518653420764,0.0,0.052759518207895935,108.0,15.0,1158.0,4.0,0.0,0.0,0.0,0.0,1
+884820,Almugera Kabar,NEC,467,Centrale verdediger,def,2.0,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+361065,Mitchel Bakker,NEC,467,Centrale verdediger,def,1.5,26.0,2027-01-01,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
+455127,Willum Þór Willumsson,NEC,467,Aanvallend middenveld,mid,1.5,28.0,2027-01-01,Transfermarkt live,37.6,0.1,0.33936170212765965,0.2393617021276596,136.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
+315283,Kaj Sierhuis,NEC,467,Centrumspits,att,1.5,28.0,2027-01-01,Transfermarkt live,71.0,0.7070422535211267,0.1267605633802817,0.0,108.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
+340460,Philippe Sandler,NEC,467,Centrale verdediger,def,1.3,29.0,2027-01-01,Transfermarkt live,82.3,0.0,0.10935601458080188,0.4374240583232078,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+418543,Perr Schuurs,NEC,467,Centrale verdediger,def,1.3,27.0,2027-01-01,Transfermarkt live,,0.2,0.2,0.0,,0.0,0.0,2.0,2.0,0.0,0.0,0.0,0
+827260,Adam Tahaui,NEC,467,Rechtsbuiten,att,1.3,21.0,2027-01-01,Transfermarkt live,,0.2,0.0,0.0,,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
+488063,Nikolas Polster,NEC,467,Keeper,gk,1.0,24.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+251309,Dennis Geiger,NEC,467,Centraal middenveld,mid,1.0,28.0,2027-01-01,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
+763948,Dele Thomas,NEC,467,Linksbuiten,att,1.0,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+670116,Isak Hansen-Aarøen,NEC,467,Centraal middenveld,mid,0.6,22.0,2027-01-01,Transfermarkt live,42.9,0.0,0.0,0.0,178.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+272930,Jamiro Monteiro,NEC,467,Centraal middenveld,mid,0.6,33.0,2027-01-01,Transfermarkt live,53.2,0.2,0.3383458646616541,0.0,67.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
+76326,Tjaronn Chery,NEC,467,Aanvallend middenveld,mid,0.3,38.0,2027-01-01,Transfermarkt live,87.2,0.7096330275229358,0.4064220183486238,0.1032110091743119,108.0,0.0,0.0,4.0,2.0,0.0,0.0,0.0,0
+104597,Bram Nuytinck,NEC,467,Centrale verdediger,def,0.15,36.0,2027-01-01,Transfermarkt live,35.5,0.0,0.0,0.5070422535211268,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+775984,Merijn van de Wiel,NEC,467,Defensief middenveld,mid,0.1,21.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1052803,Sam de Laat,NEC,467,Centraal middenveld,mid,0.075,20.0,2027-01-01,Transfermarkt live,38.0,0.0,0.0,0.0,260.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+953858,Freek Entius,NEC,467,Keeper,gk,,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+986873,Joep Geneste,NEC,467,Keeper,gk,,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1235502,Yassin Moslih,NEC,467,Centrale verdediger,def,,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1009440,Jan Bürger,PEC Zwolle,1269,Rechtervleugelverdediger,def,2.5,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+502289,Dylan Mbayo,PEC Zwolle,1269,Rechtsbuiten,att,1.7,25.0,2027-01-01,Transfermarkt live,69.52941176470588,0.12968299711815562,0.21613832853025935,0.0,,17.0,1182.0,3.0,5.0,0.0,0.0,0.0,1
+361082,Jasper Schendelaar,PEC Zwolle,1269,Keeper,gk,1.5,26.0,2027-01-01,Transfermarkt live,90.0,0.0,0.037037037037037035,0.0,312.0,17.0,1530.0,0.0,0.0,0.0,0.0,0.0,1
+542858,Simon Graves,PEC Zwolle,1269,Centrale verdediger,def,1.5,27.0,2027-01-01,Transfermarkt live,89.2,0.0,0.040214477211796246,0.0463419071582799,108.0,15.0,1338.0,0.0,1.0,0.0,0.0,0.0,1
+1347762,Jadiel Pereira da Gama,PEC Zwolle,1269,Defensief middenveld,mid,1.5,17.0,2027-01-01,Transfermarkt live,19.3,0.0,0.0,1.3989637305699485,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+572051,Tobias Sommer,PEC Zwolle,1269,Centraal middenveld,mid,1.5,25.0,2027-01-01,Transfermarkt live,81.93333333333334,0.0,0.042273367778299674,0.0,,15.0,1229.0,0.0,1.0,0.0,0.0,0.0,1
+486814,Filip Krastev,PEC Zwolle,1269,Aanvallend middenveld,mid,1.5,25.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+439292,Sydney van Hooijdonk,PEC Zwolle,1269,Centrumspits,att,1.3,26.0,2027-01-01,Transfermarkt live,,0.3,0.1,0.0,,0.0,0.0,3.0,1.0,0.0,0.0,0.0,1
+453121,Koen Kostons,PEC Zwolle,1269,Centrumspits,att,1.0,27.0,2027-01-01,Transfermarkt live,83.9,0.5072705601907032,0.0,0.1072705601907032,108.0,0.0,0.0,4.0,0.0,0.0,0.0,0.0,1
+720791,Olivier Aertssen,PEC Zwolle,1269,Rechtervleugelverdediger,def,0.8,22.0,2027-01-01,Transfermarkt live,81.88235294117646,0.0,0.0,0.0,108.0,17.0,1392.0,0.0,0.0,0.0,0.0,0.0,1
+93081,Nick Viergever,PEC Zwolle,1269,Centrale verdediger,def,0.2,37.0,2027-01-01,Transfermarkt live,90.0,0.037037037037037035,0.0,0.06265664160401001,108.0,17.0,1530.0,1.0,0.0,0.0,0.0,0.0,1
+441216,Thijs Oosting,PEC Zwolle,1269,Aanvallend middenveld,mid,0.9,26.0,2027-01-01,Transfermarkt live,82.5,0.41818181818181804,0.41818181818181804,0.0,108.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,0
+575693,Ibrahim Cissoko,PEC Zwolle,1269,Linksbuiten,att,0.8,23.0,2027-01-01,Transfermarkt live,,0.2,0.1,0.0,,0.0,0.0,2.0,1.0,0.0,0.0,0.0,0
+227039,Younes Namli,PEC Zwolle,1269,Aanvallend middenveld,mid,0.75,32.0,2027-01-01,Transfermarkt live,87.7,0.1026225769669327,0.30524515393386537,0.1026225769669327,143.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
+422930,Elias Sørensen,PEC Zwolle,1269,Linksbuiten,att,0.75,27.0,2027-01-01,Transfermarkt live,,0.2,0.0,0.0,,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
+315211,Sherel Floranus,PEC Zwolle,1269,Linkervleugelverdediger,def,0.7,28.0,2027-01-01,Transfermarkt live,88.7,0.0,0.0,0.1014656144306651,69.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1146470,Gilles van der Wal,PEC Zwolle,1269,Aanvallend middenveld,mid,0.7,18.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+203357,Ryan Thomas,PEC Zwolle,1269,Defensief middenveld,mid,0.65,32.0,2027-01-01,Transfermarkt live,52.1,0.0,0.1727447216890595,0.345489443378119,67.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+729010,Tom de Graaff,PEC Zwolle,1269,Keeper,gk,0.6,22.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.0,115.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+640558,Damian van der Haar,PEC Zwolle,1269,Linkervleugelverdediger,def,0.6,22.0,2027-01-01,Transfermarkt live,19.1,0.4712041884816754,0.2,0.4712041884816754,165.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
+568377,Tijs Velthuis,PEC Zwolle,1269,Centrale verdediger,def,0.45,24.0,2027-01-01,Transfermarkt live,55.0,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+360520,Odysseus Velanas,PEC Zwolle,1269,Aanvallend middenveld,mid,0.4,28.0,2027-01-01,Transfermarkt live,58.4,0.3082191780821918,0.1541095890410959,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+806384,Nick Fichtinger,PEC Zwolle,1269,Defensief middenveld,mid,0.3,22.0,2027-01-01,Transfermarkt live,46.8,0.0,0.0,0.3846153846153846,115.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+827711,Gabriël Reiziger,PEC Zwolle,1269,Rechtsbuiten,att,0.25,21.0,2027-01-01,Transfermarkt live,18.0,0.5,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1146453,Givaro Rahajaän,PEC Zwolle,1269,Centraal middenveld,mid,0.1,18.0,2027-01-01,Transfermarkt live,11.0,0.0,0.0,1.0,309.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+933570,Duke Verduin,PEC Zwolle,1269,Keeper,gk,0.025,23.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+946855,Dylan Ruward,PEC Zwolle,1269,Centrale verdediger,def,,21.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+627207,Ricardo Pepi,PSV,383,Centrumspits,att,27.0,23.0,2027-01-01,Transfermarkt live,64.3,1.639813374805599,0.1,0.0,75.0,0.0,0.0,8.0,1.0,0.0,0.0,0.0,1
+735701,Ruben van Bommel,PSV,383,Linksbuiten,att,25.0,22.0,2027-01-01,Transfermarkt live,65.5,1.3870229007633588,0.8748091603053436,0.1374045801526717,346.0,0.0,0.0,7.0,6.0,0.0,0.0,0.0,1
+361104,Sergiño Dest,PSV,383,Rechtervleugelverdediger,def,22.0,26.0,2027-01-01,Transfermarkt live,85.0,0.07964601769911504,0.2780562299318663,0.05286240112773122,68.0,16.0,1360.0,2.0,3.0,0.0,0.0,0.0,1
+957544,Kodai Sano,PSV,383,Defensief middenveld,mid,22.0,23.0,2027-01-01,Transfermarkt live,84.25,0.0800711743772242,0.1215560135907634,0.04076021320107566,108.0,16.0,1348.0,2.0,1.0,0.0,0.0,0.0,1
+900909,Paul Wanner,PSV,383,Centraal middenveld,mid,22.0,21.0,2027-01-01,Transfermarkt live,76.8,0.1171875,0.3171875,0.3515625,77.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1
+420210,Lutsharel Geertruida,PSV,383,Centrale verdediger,def,20.0,26.0,2027-01-01,Transfermarkt live,,0.1,0.2,0.0,,0.0,0.0,1.0,2.0,0.0,0.0,0.0,1
+323910,Mauro Júnior,PSV,383,Linkervleugelverdediger,def,18.0,27.0,2027-01-01,Transfermarkt live,82.0,0.2,0.41951219512195115,0.1097560975609756,123.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,1
+372267,Guus Til,PSV,383,Aanvallend middenveld,mid,15.0,29.0,2027-01-01,Transfermarkt live,74.94117647058823,0.42923546216046093,0.22224374182927417,0.09804870963056211,74.0,17.0,1274.0,8.0,3.0,0.0,0.0,0.0,1
+925862,Esmir Bajraktarević,PSV,383,Rechtsbuiten,att,13.0,21.0,2027-01-01,Transfermarkt live,49.6,0.4629032258064516,1.1443548387096776,0.0,70.0,0.0,0.0,1.0,6.0,0.0,0.0,0.0,1
+550829,Matěj Kovář,PSV,383,Keeper,gk,10.0,26.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.0,76.0,17.0,1530.0,0.0,0.0,0.0,0.0,0.0,1
+339337,Armando Obispo,PSV,383,Centrale verdediger,def,7.5,27.0,2027-01-01,Transfermarkt live,87.46666666666667,0.0,0.081374321880651,0.0,69.0,15.0,1312.0,0.0,2.0,0.0,0.0,0.0,1
+578804,Sven Mijnans,PSV,383,Aanvallend middenveld,mid,18.0,26.0,2027-01-01,Transfermarkt live,90.0,1.6,0.5,0.0,108.0,0.0,0.0,10.0,4.0,0.0,0.0,0.0,0
+895334,Yarek Gasiorowski,PSV,383,Centrale verdediger,def,12.0,21.0,2027-01-01,Transfermarkt live,70.6,0.0,0.1274787535410765,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1095107,Noah Fernandez,PSV,383,Centraal middenveld,mid,12.0,18.0,2027-01-01,Transfermarkt live,47.4,0.289873417721519,0.0,0.379746835443038,108.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+586429,Ryan Flamingo,PSV,383,Centrale verdediger,def,10.0,24.0,2027-01-01,Transfermarkt live,67.4,0.2335311572700296,0.0,0.1335311572700296,108.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+347900,Jerdy Schouten,PSV,383,Defensief middenveld,mid,10.0,29.0,2027-01-01,Transfermarkt live,82.1,0.0,0.0,0.1096224116930572,151.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+397486,Dennis Man,PSV,383,Rechtsbuiten,att,9.0,28.0,2027-01-01,Transfermarkt live,64.1,0.5616224648985959,0.1404056162246489,0.2808112324492979,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+747016,Sami Ouaissa,PSV,383,Rechtsbuiten,att,7.0,22.0,2027-01-01,Transfermarkt live,87.3,0.1030927835051546,0.4123711340206185,0.1030927835051546,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+548348,Kiliann Sildillia,PSV,383,Rechtervleugelverdediger,def,5.0,24.0,2027-01-01,Transfermarkt live,78.9,0.3281368821292775,0.3281368821292775,0.11406844106463872,108.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
+1064184,Ayoni Santos,PSV,383,Linksbuiten,att,4.0,21.0,2027-01-01,Transfermarkt live,71.7,0.1255230125523012,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1146474,Amir Bouhamdi,PSV,383,Linksbuiten,att,4.0,18.0,2027-01-01,Transfermarkt live,,0.0,0.2,0.0,,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
+1189915,Mikkel Bro Hansen,PSV,383,Centrumspits,att,3.0,17.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+800976,Adamo Nagalo,PSV,383,Centrale verdediger,def,2.0,24.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1239626,Shuryjano Cornecion,PSV,383,Aanvallend middenveld,mid,2.0,18.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+386914,Sam Lammers,PSV,383,Centrumspits,att,2.0,29.0,2027-01-01,Transfermarkt live,85.2,0.3169014084507042,0.6338028169014086,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+215094,Nick Olij,PSV,383,Keeper,gk,1.5,31.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.0,132.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+161011,Filip Kostić,PSV,383,Linkervleugelverdediger,def,1.5,34.0,2027-01-01,Transfermarkt live,,0.2,0.1,0.0,,0.0,0.0,2.0,1.0,0.0,0.0,0.0,0
+167329,Alassane Pléa,PSV,383,Centrumspits,att,1.5,33.0,2027-01-01,Transfermarkt live,70.2,0.2564102564102564,0.22820512820512817,0.0,381.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
+1135623,Fabian Merién,PSV,383,Centrale verdediger,def,1.0,18.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+42460,Ivan Perišić,PSV,383,Rechtsbuiten,att,1.0,37.0,2027-01-01,Transfermarkt live,75.0,0.54,0.7,0.24,67.0,0.0,0.0,3.0,1.0,0.0,0.0,0.0,0
+720805,Tijn Smolenaars,PSV,383,Keeper,gk,0.25,21.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+961050,Ismaël Baouf,SC Cambuur,133,Centrale verdediger,def,5.0,20.0,2027-01-01,Transfermarkt live,86.625,0.07874015748031496,0.0,0.0,,16.0,1386.0,2.0,0.0,0.0,0.0,0.0,1
+1008564,Billy van Duijl,SC Cambuur,133,Centrale verdediger,def,3.0,21.0,2027-01-01,Transfermarkt live,62.5,0.144,0.0,0.0,132.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+738479,Rafik El Arguioui,SC Cambuur,133,Aanvallend middenveld,mid,3.0,21.0,2027-01-01,Transfermarkt live,86.70588235294117,0.3032855939342881,0.18955349620893008,0.0,108.0,17.0,1474.0,8.0,5.0,0.0,0.0,0.0,1
+911990,Ilyes Hamache,SC Cambuur,133,Linksbuiten,att,2.5,23.0,2027-01-01,Transfermarkt live,79.9375,0.289123451124369,0.16521340064249657,0.0,,16.0,1279.0,7.0,4.0,0.0,0.0,0.0,1
+1119911,Morgan Costarelli,SC Cambuur,133,Linkervleugelverdediger,def,1.3,21.0,2027-01-01,Transfermarkt live,75.88235294117646,0.0821917808219178,0.1232876712328767,0.0,,17.0,1290.0,2.0,3.0,0.0,0.0,0.0,1
+514287,Thijs Jansen,SC Cambuur,133,Keeper,gk,1.0,25.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.0,,17.0,1530.0,0.0,0.0,0.0,0.0,0.0,1
+390661,Jason Çeka,SC Cambuur,133,Rechtsbuiten,att,1.0,27.0,2027-01-01,Transfermarkt live,,0.2,0.2,0.0,,0.0,0.0,2.0,2.0,0.0,0.0,0.0,1
+500584,Nicolas Binder,SC Cambuur,133,Centrumspits,att,1.0,24.0,2027-01-01,Transfermarkt live,,0.6,0.2,0.0,,0.0,0.0,6.0,2.0,0.0,0.0,0.0,1
+457235,Devid Bouah,SC Cambuur,133,Rechtervleugelverdediger,def,0.8,25.0,2027-01-01,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1
+364246,Nicky Souren,SC Cambuur,133,Defensief middenveld,mid,0.6,27.0,2027-01-01,Transfermarkt live,87.875,0.03902862098872507,0.03902862098872507,0.0,,16.0,1406.0,1.0,1.0,0.0,0.0,0.0,1
+310131,Mathieu Maertens,SC Cambuur,133,Centraal middenveld,mid,0.6,31.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+289651,Jamal Amofa,SC Cambuur,133,Centrale verdediger,def,0.5,28.0,2027-01-01,Transfermarkt live,,0.0,0.1,0.0,,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0
+987355,Lucas Jetten,SC Cambuur,133,Linkervleugelverdediger,def,0.5,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+469084,Rik Mulders,SC Cambuur,133,Rechtervleugelverdediger,def,0.5,26.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+987359,Sami Bouhoudane,SC Cambuur,133,Centrumspits,att,0.5,18.0,2027-01-01,Transfermarkt live,,0.1,0.3,0.0,,0.0,0.0,1.0,3.0,0.0,0.0,0.0,0
+931525,Wout Asselman,SC Cambuur,133,Defensief middenveld,mid,0.4,21.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1242714,Fabian Kvam,SC Cambuur,133,Linksbuiten,att,0.4,21.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+1178714,Ethan Apkakou,SC Cambuur,133,Defensief middenveld,mid,0.35,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+891833,Skye Vink,SC Cambuur,133,Centrumspits,att,0.35,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+595937,Jorn Berkhout,SC Cambuur,133,Centrale verdediger,def,0.3,24.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1177948,Iwan Henstra,SC Cambuur,133,Rechtsbuiten,att,0.3,20.0,2027-01-01,Transfermarkt live,,0.2,0.0,0.0,,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0
+1149884,Wiebe Kooistra,SC Cambuur,133,Rechtervleugelverdediger,def,0.25,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+335997,Luca Plogmann,SC Cambuur,133,Keeper,gk,0.2,26.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.0,472.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+963511,Daan Visser,SC Cambuur,133,Defensief middenveld,mid,0.2,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1177939,Danyello Look,SC Cambuur,133,Linksbuiten,att,0.05,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+704252,Jasper Meijster,SC Cambuur,133,Keeper,gk,0.025,21.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1197636,Matthijs Kalisvaart,SC Cambuur,133,Keeper,gk,0.025,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1259720,Damian Westerhof,SC Cambuur,133,Centraal middenveld,mid,,18.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1177941,Wiebe van der Heide,SC Cambuur,133,Aanvallend middenveld,mid,,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1255744,Lushendry Martes,Sparta Rotterdam,468,Rechtervleugelverdediger,def,6.0,18.0,2027-01-01,Transfermarkt live,79.26666666666667,0.0861656294877932,0.0,0.16223654087659806,122.0,15.0,1189.0,2.0,0.0,0.0,0.0,0.0,1
+928592,Marvin Young,Sparta Rotterdam,468,Centrale verdediger,def,5.0,21.0,2027-01-01,Transfermarkt live,88.9375,0.07748600947051226,0.03874300473525613,0.15497201894102453,108.0,16.0,1423.0,2.0,1.0,0.0,0.0,0.0,1
+987672,Andrej Kostić,Sparta Rotterdam,468,Centrumspits,att,4.0,19.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
+682568,Cedric Hatenboer,Sparta Rotterdam,468,Centraal middenveld,mid,3.0,21.0,2027-01-01,Transfermarkt live,81.5,0.1,0.3312883435582822,0.0,115.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
+813437,Isaac Babadi,Sparta Rotterdam,468,Aanvallend middenveld,mid,3.0,21.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+818445,Milan Zonneveld,Sparta Rotterdam,468,Centrumspits,att,3.0,23.0,2027-01-01,Transfermarkt live,21.4,2.5822429906542057,0.2,0.0,108.0,0.0,0.0,9.0,2.0,0.0,0.0,0.0,1
+566013,Shunsuke Mito,Sparta Rotterdam,468,Aanvallend middenveld,mid,2.0,24.0,2027-01-01,Transfermarkt live,71.3,0.35245441795231414,0.426227208976157,0.0,108.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,1
+393239,Mitchell van Bergen,Sparta Rotterdam,468,Rechtsbuiten,att,1.2,27.0,2027-01-01,Transfermarkt live,78.4,0.1147959183673469,0.42959183673469387,0.0,115.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1
+627069,Teo Quintero,Sparta Rotterdam,468,Centrale verdediger,def,1.0,27.0,2027-01-01,Transfermarkt live,90.0,0.0,0.1,0.6000000000000001,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+187188,Bas Kuipers,Sparta Rotterdam,468,Linkervleugelverdediger,def,0.7,32.0,2027-01-01,Transfermarkt live,88.5625,0.03884333189469141,0.11652999568407424,0.0,,16.0,1417.0,1.0,3.0,0.0,0.0,0.0,1
+231650,Michael Brouwer,Sparta Rotterdam,468,Keeper,gk,0.25,33.0,2027-01-01,Transfermarkt live,78.6,0.0,0.0,0.0,223.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+1175048,Robin van Cruijsen,Sparta Rotterdam,468,Aanvallend middenveld,mid,1.2,20.0,2027-01-01,Transfermarkt live,64.3,0.37993779160186625,0.0,0.0,115.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+891835,Nick Verschuren,Sparta Rotterdam,468,Centrale verdediger,def,1.0,21.0,2027-01-01,Transfermarkt live,89.1,0.1,0.0,0.404040404040404,108.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+616340,Julian Baas,Sparta Rotterdam,468,Defensief middenveld,mid,0.8,24.0,2027-01-01,Transfermarkt live,50.1,0.0,0.2,0.5389221556886228,108.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0
+679597,Casper Terho,Sparta Rotterdam,468,Rechtsbuiten,att,0.8,23.0,2027-01-01,Transfermarkt live,24.0,0.475,0.375,0.375,115.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+670105,Alwande Roaldsøy,Sparta Rotterdam,468,Centraal middenveld,mid,0.6,22.0,2027-01-01,Transfermarkt live,12.25,0.0,0.0,0.0,115.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+393240,Boyd Reith,Sparta Rotterdam,468,Rechtervleugelverdediger,def,0.3,27.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+760508,Joel Ideho,Sparta Rotterdam,468,Linksbuiten,att,0.3,23.0,2027-01-01,Transfermarkt live,58.7,0.2533219761499148,0.2,0.4599659284497445,145.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0
+112052,Bruno Martins Indi,Sparta Rotterdam,468,Centrale verdediger,def,0.25,34.0,2027-01-01,Transfermarkt live,76.4,0.1178010471204188,0.0,0.2356020942408377,115.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1102425,Giannino Vianello,Sparta Rotterdam,468,Linkervleugelverdediger,def,0.2,19.0,2027-01-01,Transfermarkt live,62.6,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+134999,Jens Toornstra,Sparta Rotterdam,468,Centraal middenveld,mid,0.175,37.0,2027-01-01,Transfermarkt live,27.6,0.2,0.1,0.0,108.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,0
+155158,Filip Bednarek,Sparta Rotterdam,468,Keeper,gk,0.15,34.0,2027-01-01,Transfermarkt live,90.0,0.0,0.0,0.1,230.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+804775,Max de Ligt,Sparta Rotterdam,468,Centrale verdediger,def,0.075,22.0,2027-01-01,Transfermarkt live,16.0,0.0,0.0,0.0,623.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+796490,Pascal Kuiper,Sparta Rotterdam,468,Keeper,gk,0.05,22.0,2027-01-01,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1064187,Rik Suur,Sparta Rotterdam,468,Keeper,gk,,20.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+944694,Abdelnour Soualhia,Telstar,1434,Centrale verdediger,def,1.0,25.0,2027-01-01,Transfermarkt live,90.0,0.1111111111111111,0.07407407407407407,0.0,,17.0,1530.0,3.0,2.0,0.0,0.0,0.0,1
+461644,Tyrone Owusu,Telstar,1434,Centraal middenveld,mid,1.0,27.0,2027-01-01,Transfermarkt live,54.3,0.5,0.2657458563535911,0.0,123.0,0.0,0.0,5.0,1.0,0.0,0.0,0.0,1
+593824,Patrick Brouwer,Telstar,1434,Aanvallend middenveld,mid,0.9,25.0,2027-01-01,Transfermarkt live,87.375,0.25050495098280706,0.3679984235676635,0.08867431893196707,108.0,16.0,1398.0,3.0,6.0,0.0,0.0,0.0,1
+694039,Nils Rossen,Telstar,1434,Defensief middenveld,mid,0.8,22.0,2027-01-01,Transfermarkt live,86.41176470588235,0.047422527105487014,0.0,0.0,108.0,17.0,1469.0,0.0,0.0,0.0,0.0,0.0,1
+572519,Ar'jany Martha,Telstar,1434,Rechtsbuiten,att,0.8,23.0,2027-01-01,Transfermarkt live,,0.1,0.1,0.0,,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1
+271549,Ronald Koeman Jr.,Telstar,1434,Keeper,gk,0.7,31.0,2027-01-01,Transfermarkt live,90.0,0.1111111111111111,0.0,0.07407407407407407,108.0,17.0,1530.0,2.0,0.0,0.0,0.0,0.0,1
+612824,Sem Valk,Telstar,1434,Centrale verdediger,def,0.7,24.0,2027-01-01,Transfermarkt live,90.0,0.041666666666666664,0.041666666666666664,0.0,,14.0,1260.0,1.0,1.0,0.0,0.0,0.0,1
+891854,Gerald Alders,Telstar,1434,Rechtervleugelverdediger,def,0.7,21.0,2027-01-01,Transfermarkt live,48.7,0.0,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+918445,Emirhan Demircan,Telstar,1434,Rechtsbuiten,att,0.4,21.0,2027-01-01,Transfermarkt live,23.857142857142858,0.5389221556886228,0.0,0.0,259.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+381349,Nökkvi Þórisson,Telstar,1434,Centrumspits,att,0.4,27.0,2027-01-01,Transfermarkt live,59.4,0.303030303030303,0.303030303030303,0.0,151.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+125769,Marvin Peersman,Telstar,1434,Linkervleugelverdediger,def,0.2,35.0,2027-01-01,Transfermarkt live,85.58823529411765,0.07926059924296548,0.041044038733411344,0.0,108.0,17.0,1455.0,1.0,0.0,0.0,0.0,0.0,1
+936605,Harrie Kuster,Telstar,1434,Aanvallend middenveld,mid,0.5,21.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+263555,Jeff Hardeveld,Telstar,1434,Linkervleugelverdediger,def,0.35,31.0,2027-01-01,Transfermarkt live,90.0,0.2,0.2,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+886252,Isaiah Ahmed,Telstar,1434,Centraal middenveld,mid,0.35,21.0,2027-01-01,Transfermarkt live,3.333333333333333,0.0,0.0,0.0,172.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+648541,Gabi Caschili,Telstar,1434,Rechtervleugelverdediger,def,0.3,23.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1227404,Noach Shenkman,Telstar,1434,Defensief middenveld,mid,0.3,20.0,2027-01-01,Transfermarkt live,,0.1,0.2,0.0,,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0
+387996,Rui Mendes,Telstar,1434,Rechtsbuiten,att,0.3,27.0,2027-01-01,Transfermarkt live,14.4,0.4,0.0,1.25,108.0,0.0,0.0,4.0,0.0,0.0,0.0,0.0,0
+1104231,Rojendro Oudsten,Telstar,1434,Rechtervleugelverdediger,def,0.25,19.0,2027-01-01,Transfermarkt live,14.0,0.0,0.0,0.8035714285714286,115.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+943592,Jelani Seedorf,Telstar,1434,Centrumspits,att,0.25,22.0,2027-01-01,Transfermarkt live,11.6,0.7758620689655172,0.0,0.7758620689655172,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+646701,Prince Aning,Telstar,1434,Linkervleugelverdediger,def,0.15,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+738489,Fabiano Rust,Telstar,1434,Aanvallend middenveld,mid,0.125,21.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+671736,Fofin Turay,Telstar,1434,Linksbuiten,att,0.125,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+399350,Nigel Ogidi Nwankwo,Telstar,1434,Linkervleugelverdediger,def,0.1,28.0,2027-01-01,Transfermarkt live,16.833333333333332,0.0,0.0,0.0,209.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+412946,Daan Reiziger,Telstar,1434,Keeper,gk,0.075,25.0,2027-01-01,Transfermarkt live,76.2,0.0,0.0,0.1181102362204724,206.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1146456,Finn Mulder,Telstar,1434,Keeper,gk,,18.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1086915,Abdelraffie Benzzine,Telstar,1434,Centrale verdediger,def,,20.0,2027-01-01,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1086920,Yamano Olfers,Telstar,1434,Centrale verdediger,def,,20.0,2027-01-01,Transfermarkt live,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+704771,Devin Haen,Willem II,403,Centrumspits,att,2.5,22.0,2027-01-01,Transfermarkt live,88.3529411764706,0.18734388009991673,0.03746877601998335,0.0,,17.0,1502.0,5.0,1.0,0.0,0.0,0.0,1
+988406,Kasper Boogaard,Willem II,403,Defensief middenveld,mid,1.5,20.0,2027-01-01,Transfermarkt live,58.9,0.0,0.1528013582342954,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+612758,Calvin Twigt,Willem II,403,Defensief middenveld,mid,1.2,23.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+409490,Maxime Delanghe,Willem II,403,Keeper,gk,1.0,25.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+1052795,Uriël van Aalst,Willem II,403,Aanvallend middenveld,mid,1.0,20.0,2027-01-01,Transfermarkt live,,0.2,0.2,0.0,,0.0,0.0,2.0,2.0,0.0,0.0,0.0,1
+312493,Vito van Crooij,Willem II,403,Linksbuiten,att,0.85,30.0,2027-01-01,Transfermarkt live,74.9,0.0,0.1201602136181575,0.3604806408544727,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+665541,Finn Stam,Willem II,403,Centrale verdediger,def,0.7,23.0,2027-01-01,Transfermarkt live,83.28571428571429,0.0,0.0,0.0,,14.0,1166.0,0.0,0.0,0.0,0.0,0.0,1
+258519,Hidde ter Avest,Willem II,403,Rechtervleugelverdediger,def,0.7,29.0,2027-01-01,Transfermarkt live,82.125,0.04065040650406504,0.08130081300813008,0.0,,16.0,1314.0,1.0,2.0,0.0,0.0,0.0,1
+727480,Jaden Slory,Willem II,403,Linksbuiten,att,0.7,21.0,2027-01-01,Transfermarkt live,47.3,0.1,0.19027484143763213,0.0,115.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1
+646704,Maxim Dekker,Willem II,403,Centrale verdediger,def,0.65,22.0,2027-01-01,Transfermarkt live,46.2,0.0,0.0,0.0,214.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1
+606023,Nathan Tjoe-A-On,Willem II,403,Linkervleugelverdediger,def,0.6,25.0,2027-01-01,Transfermarkt live,83.625,0.09209422262243412,0.08042895442359249,0.09209422262243412,258.0,16.0,1338.0,0.0,2.0,0.0,0.0,0.0,1
+182891,Thomas Didillon-Hödl,Willem II,403,Keeper,gk,0.6,31.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1130803,Eser Gürbüz,Willem II,403,Rechtsbuiten,att,0.6,19.0,2027-01-01,Transfermarkt live,22.1,0.4072398190045249,0.0,0.0,108.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+411287,Justin Hoogma,Willem II,403,Centrale verdediger,def,0.45,28.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+805696,Mats Lemmens,Willem II,403,Centrale verdediger,def,0.45,24.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+182581,Tonny Vilhena,Willem II,403,Centraal middenveld,mid,0.45,31.0,2027-01-01,Transfermarkt live,,0.1,0.1,0.0,,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0
+1054634,Anass Zarrouk,Willem II,403,Defensief middenveld,mid,0.35,20.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+1152029,Thijs Muller,Willem II,403,Aanvallend middenveld,mid,0.35,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1101894,Armin Ćulum,Willem II,403,Linksbuiten,att,0.35,23.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+565401,Amine Et-Taïbi,Willem II,403,Rechtervleugelverdediger,def,0.3,23.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1003716,Per van Loon,Willem II,403,Linkervleugelverdediger,def,0.25,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+338680,Alessandro Ciranni,Willem II,403,Rechtervleugelverdediger,def,0.25,30.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+928330,Amine Lachkar,Willem II,403,Defensief middenveld,mid,0.25,23.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+264857,Jari Schuurman,Willem II,403,Aanvallend middenveld,mid,0.25,29.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+1175838,Jens Mathijsen,Willem II,403,Centrale verdediger,def,0.2,19.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+297365,Thomas Verheydt,Willem II,403,Centrumspits,att,0.1,34.0,2027-01-01,Transfermarkt live,,0.1,0.0,0.0,,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0
+159896,Wouter van der Steen,Willem II,403,Keeper,gk,0.075,36.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+928390,Karst de Leeuw,Willem II,403,Keeper,gk,0.05,22.0,2027-01-01,Transfermarkt live,,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0

@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2027-01-01T15:54:04.376375+00:00",
-  "active_absences": 69,
-  "unavailable_players_matched": 69,
+  "updated_at_utc": "2027-01-01T22:47:41.670151+00:00",
+  "active_absences": 68,
+  "unavailable_players_matched": 68,
   "unavailable_players_unmatched": 0,
-  "likely_starters_affected": 27,
+  "likely_starters_affected": 25,
   "teams_affected": 18,
-  "live_squad_players": 510,
+  "live_squad_players": 511,
   "live_squad_teams": 18
 }
