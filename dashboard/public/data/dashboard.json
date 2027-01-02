@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2027-01-01T22:47:42+00:00",
+    "generated_at_utc": "2027-01-02T14:38:44+00:00",
     "season": "2026/27",
     "historical_matches": 9887,
     "latest_result": "2026-12-20",
@@ -11,9 +11,9 @@
     "odds_weight": 1.0,
     "draw_multiplier": 1.3,
     "espn_status": "ok:308",
-    "injury_status": "ok:68",
-    "suspension_status": "ok:0",
-    "current_squad_status": "ok:511:18clubs:performance=ok:263",
+    "injury_status": "unavailable:ValueError:Transfermarkt injury table was not found",
+    "suspension_status": "unavailable:ValueError:Transfermarkt suspension table was not found",
+    "current_squad_status": "unavailable:ValueError:Transfermarkt Eredivisie club table was not found",
     "absences_total": 68,
     "injuries_matched": 68,
     "injuries_unmatched": 0,
